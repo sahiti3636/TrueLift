@@ -1,0 +1,9 @@
+{
+  "seed": 20261216,
+  "evaluation_share": 0.5,
+  "n": {
+    "evaluation": 30630,
+    "train": 30663
+  },
+  "sha256": "651b939d25334399c4be6dc10afae1b4f1a4937a3ec46022508e67344192fb29"
+}

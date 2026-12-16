@@ -5,6 +5,7 @@ paths:
   raw: data/raw/Data_April21/Data
   panel: data/processed/panel.parquet
   participants: data/processed/participants.parquet
+  split: data/processed/split.parquet
   results: results
 
 control_arm: Placebo Control
@@ -46,3 +47,32 @@ cohorts:
   1250wave2: 25
   1238wave3: 26
   1255wave2: 27
+
+# Everything below was fixed in docs/analysis_plan.md before any Phase 2-6 result.
+# Log any later change in that file.
+
+split:
+  evaluation_share: 0.5      # stratified by arm x cohort
+
+covariates:                  # all pre-treatment
+  recent_weeks: [-4, -1]     # CUPED covariate window; missing weeks count as 0
+  recent_weeks_sensitivity: [-5, -2]
+
+winners:
+  repeated_splits: 1000
+  simulations: 100000
+
+hte:
+  n_top_arms: 4              # chosen on the training split only
+  excluded_arms:             # absent from cohorts 1-9, so no common comparison group
+    - Exercise Advice Solicited
+    - Exercise Advice Solicited, Shared with Others
+  cross_fitting_folds: 5
+  groups: 5
+  repeated_splits: 50        # sensitivity check
+
+policy:
+  budget_per_person: 1.08    # USD over 4 weeks; the paper's expected earnings in a typical arm
+  budget_grid: [0.50, 1.08, 2.00, 5.00]
+  cost_bound: high           # primary; "low" is the sensitivity check
+  bootstrap_draws: 2000

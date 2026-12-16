@@ -1,0 +1,14 @@
+{
+  "control_variance": 2.2618147349741315,
+  "share_of_variance_removed": {
+    "recent_visits_only": 0.5005553409955289,
+    "all_covariates": 0.5897681482775234
+  },
+  "median_se": {
+    "length_weights": 0.06309597680972531,
+    "people_weights": 0.047965410646337185,
+    "precision_weights": 0.04203140240174842
+  },
+  "detectable_gap_between_halves_one_arm": 0.37981775530248774,
+  "detectable_gap_between_halves_any_programme": 0.11939085361792438
+}
