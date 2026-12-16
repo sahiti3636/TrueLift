@@ -1,0 +1,1001 @@
+winner,winner_second_half,shrunk_winner,raw,shrunk,check,raw_covered,shrunk_covered,check_of_shrunk_winner,rank_in_second_half,top_five_shared,mse_raw,mse_shrunk,coverage_all_raw,coverage_all_shrunk,tau
+Loss-Framed Micro-Incentives,Higher Incentives a,Loss-Framed Micro-Incentives,0.338051,0.165831,0.190680,True,True,0.190680,15,2,0.003812,0.001675,0.962264,0.905660,0.045150
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.452763,0.255921,0.188399,False,True,0.188399,16,2,0.007080,0.002727,0.905660,0.943396,0.057477
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.315384,0.186933,0.221563,True,True,0.221563,8,2,0.001720,-0.000006,0.981132,0.962264,0.046064
+Higher Incentives a,Free Audiobook Provided,Higher Incentives a,0.393242,0.276625,0.198456,True,True,0.198456,7,2,0.010113,0.005175,0.905660,0.924528,0.068347
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Free Audiobook Provided,0.378121,0.229627,0.151371,False,True,0.083130,15,2,0.006554,0.001403,0.924528,0.981132,0.063413
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.437861,0.288497,0.177788,False,True,0.177788,8,1,0.012411,0.006804,0.886792,0.924528,0.066359
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.314115,0.161869,0.281367,True,True,0.281367,4,2,0.002567,0.002360,0.981132,0.905660,0.027294
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.319192,0.152426,0.218344,True,True,0.218344,10,2,0.007635,0.005607,0.943396,0.924528,0.043968
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.389264,0.244417,0.231793,True,True,0.231793,5,1,0.004940,-0.000047,0.924528,0.981132,0.066375
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.324744,0.142799,0.306989,True,False,0.306989,4,4,0.003880,0.003227,0.981132,0.924528,0.031064
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.347453,0.197320,0.295655,True,True,0.295655,3,1,0.004539,0.000474,0.943396,0.981132,0.054375
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.388828,0.203232,0.247074,True,True,0.247074,4,3,0.001616,-0.000453,0.962264,0.962264,0.043989
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.371274,0.198139,0.258079,True,True,0.258079,6,1,0.005771,0.002790,0.962264,0.924528,0.049256
+Values Affirmation,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.321096,0.166941,0.099535,False,True,0.287600,37,3,0.006729,0.003838,0.924528,0.943396,0.052659
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.403570,0.272366,0.241584,True,True,0.241584,3,2,0.009165,0.004187,0.886792,0.886792,0.067147
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.367382,0.202528,0.270175,True,True,0.270175,4,2,0.005700,0.002291,0.924528,0.962264,0.049616
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.404677,0.233610,0.196088,False,True,0.196088,13,3,0.004855,0.001732,0.943396,0.962264,0.051666
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.358509,0.235089,0.230874,True,True,0.230874,5,3,0.004854,0.000556,0.981132,0.981132,0.058234
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.402411,0.208049,0.235657,True,True,0.235657,4,2,0.000842,-0.001107,0.981132,0.981132,0.044804
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.383934,0.237222,0.193122,True,True,0.193122,7,1,0.006930,0.002556,0.924528,0.962264,0.055689
+Fun Workouts Encouraged,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.298630,0.135891,0.091564,True,True,0.323430,37,2,0.005502,0.003562,0.943396,0.924528,0.037075
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.380167,0.208297,0.231185,True,True,0.231185,12,3,0.005052,0.001406,0.943396,0.981132,0.053882
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.313529,0.179727,0.339159,True,True,0.339159,2,3,0.004435,0.001347,0.943396,0.943396,0.044388
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.403893,0.211890,0.135038,False,True,0.135038,20,2,0.009166,0.005678,0.867925,0.867925,0.042545
+Free Audiobook Provided,Rigidity Rewarded a,Free Audiobook Provided,0.301668,0.183239,0.151884,True,True,0.151884,27,1,0.006406,0.003472,0.905660,0.924528,0.057679
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.418620,0.211804,0.233649,True,True,0.233649,6,1,0.002882,0.000365,0.981132,0.981132,0.047463
+Higher Incentives a,Free Audiobook Provided,Rigidity Rewarded a,0.333086,0.181853,0.258341,True,True,0.285676,6,2,0.004397,0.001960,0.943396,0.981132,0.046252
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.320908,0.195701,0.308000,True,True,0.308000,3,2,0.006254,0.002198,0.886792,0.924528,0.052773
+Rigidity Rewarded a,Rigidity Rewarded a,Choice of Gain- or Loss-Framed Micro-Incentives,0.303770,0.194429,0.329384,True,True,0.125005,1,2,0.005662,0.001760,0.924528,0.962264,0.059950
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.369275,0.224040,0.225041,True,True,0.225041,5,4,0.003950,0.001264,0.943396,0.981132,0.051109
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.364602,0.217240,0.278700,True,True,0.278700,2,2,0.003043,0.000126,0.943396,0.962264,0.053652
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.332570,0.129720,0.317892,True,False,0.317892,4,2,0.006352,0.005992,0.924528,0.886792,0.024934
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.360338,0.230691,0.280829,True,True,0.280829,5,2,0.007397,0.002490,0.886792,0.943396,0.060600
+Planning Revision Encouraged,Higher Incentives a,Planning Revision Encouraged,0.342558,0.225973,0.027662,False,False,0.027662,46,2,0.007519,0.002267,0.905660,0.924528,0.059990
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.396300,0.214517,0.193215,False,True,0.193215,14,0,0.007209,0.002861,0.924528,0.924528,0.049402
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.352389,0.179489,0.245529,True,True,0.245529,10,1,0.009847,0.007174,0.867925,0.886792,0.048744
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.352062,0.229651,0.273164,True,True,0.273164,3,2,0.006369,0.001549,0.943396,0.962264,0.064331
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.367534,0.215846,0.206161,True,True,0.206161,8,1,0.002139,0.000181,0.981132,0.981132,0.048657
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.302333,0.150306,0.335132,True,False,0.335132,4,1,0.006400,0.005872,0.943396,0.886792,0.039319
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Asked Questions about Workouts,0.388803,0.159013,0.160902,False,True,0.175366,10,1,0.007977,0.007258,0.924528,0.754717,0.000000
+"Free Audiobook Provided, Temptation Bundling Explained",Rigidity Rewarded a,Choice of Gain- or Loss-Framed Micro-Incentives,0.258629,0.144304,0.075148,True,True,0.170502,42,2,0.005623,0.003646,0.962264,0.943396,0.035013
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.342312,0.197238,0.252163,True,True,0.252163,7,1,0.007439,0.003276,0.943396,0.943396,0.047068
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.379503,0.250038,0.239241,True,True,0.239241,6,2,0.008030,0.003055,0.943396,0.962264,0.060074
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.325841,0.179597,0.260505,True,True,0.260505,4,2,0.004855,0.002417,0.943396,0.962264,0.041834
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.355361,0.176770,0.286961,True,True,0.286961,3,3,0.002073,0.002147,0.981132,0.962264,0.029879
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.309285,0.186008,0.232491,True,True,0.286568,4,3,0.004514,0.002752,0.981132,0.924528,0.037937
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.357962,0.125893,0.260550,True,True,0.260550,7,2,0.002095,0.003138,0.981132,0.886792,0.014542
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.341071,0.167651,0.301294,True,True,0.301294,4,3,0.004723,0.004074,0.962264,0.905660,0.047457
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Rigidity Rewarded a,0.310888,0.171793,0.216157,True,True,0.346413,7,2,0.006074,0.004213,0.962264,0.886792,0.034376
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.333186,0.199145,0.269208,True,True,0.269208,3,2,0.004750,0.001129,0.962264,0.981132,0.059269
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.397224,0.209791,0.148385,False,True,0.148385,16,1,0.004919,0.001119,0.962264,0.981132,0.047499
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.337063,0.208831,0.261928,True,True,0.261928,4,3,0.005333,0.001491,0.962264,0.962264,0.053680
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.407775,0.279483,0.212818,True,True,0.212818,7,2,0.009787,0.004256,0.924528,0.924528,0.071119
+Higher Incentives b,Rigidity Rewarded a,Higher Incentives b,0.288284,0.162979,0.192549,True,True,0.192549,17,2,0.003838,0.002100,1.000000,0.943396,0.043743
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Rigidity Rewarded a,0.374346,0.190556,0.158049,True,True,0.275189,19,2,0.004756,0.001788,0.962264,0.924528,0.043281
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.439224,0.243104,0.198829,False,True,0.198829,9,2,0.007754,0.003202,0.943396,0.924528,0.050929
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.367380,0.198896,0.273275,True,True,0.273275,3,2,0.002208,0.001147,0.981132,0.943396,0.041935
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Choice of Gain- or Loss-Framed Micro-Incentives,0.320456,0.172772,0.279738,True,True,0.153250,4,2,0.002353,0.001319,0.981132,0.981132,0.039857
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.365432,0.249522,0.227014,True,True,0.227014,7,2,0.006148,0.001371,0.924528,1.000000,0.066328
+Loss-Framed Micro-Incentives,Higher Incentives a,Loss-Framed Micro-Incentives,0.392985,0.154056,0.154647,False,True,0.154647,31,1,0.012916,0.010252,0.849057,0.830189,0.044781
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.344703,0.198489,0.317132,True,True,0.317132,2,2,0.006640,0.003295,0.924528,0.924528,0.057632
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.346661,0.192165,0.272317,True,True,0.268580,2,4,0.002283,-0.000340,0.981132,0.981132,0.048810
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.273972,0.138680,0.351880,True,False,0.351880,2,3,0.003397,0.003505,0.981132,0.924528,0.030268
+Rigidity Rewarded a,Values Affirmation,Higher Incentives a,0.361901,0.225565,0.260628,True,True,0.228742,4,1,0.006691,0.001134,0.981132,0.981132,0.064955
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.314615,0.165647,0.282589,True,True,0.282589,6,2,0.008522,0.005378,0.905660,0.886792,0.040383
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.377905,0.180312,0.261867,True,True,0.261867,4,1,0.007585,0.005991,0.924528,0.811321,0.027488
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Rigidity Rewarded a,0.320751,0.180501,0.221329,True,True,0.314638,10,3,0.003716,0.000835,0.962264,0.962264,0.042368
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.342408,0.192754,0.288906,True,True,0.288906,3,2,0.003506,0.000702,0.962264,0.981132,0.046011
+Rigidity Rewarded a,Asked Questions about Workouts,Rigidity Rewarded a,0.384456,0.241035,0.250417,True,True,0.250417,4,3,0.002700,-0.000395,0.981132,0.962264,0.057724
+Higher Incentives a,Loss-Framed Micro-Incentives,Higher Incentives a,0.341541,0.179458,0.249401,True,True,0.249401,5,3,0.008089,0.006884,0.924528,0.773585,0.023795
+Exercise Encouraged with Typed Pledge,Free Audiobook Provided,Exercise Encouraged with Typed Pledge,0.417816,0.238466,0.143280,False,True,0.143280,16,2,0.007974,0.003018,0.886792,0.905660,0.058105
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.429599,0.229229,0.193860,False,True,0.193860,10,2,0.005203,0.001412,0.943396,0.981132,0.051386
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.393824,0.223677,0.244144,True,True,0.244144,6,1,0.005210,0.000824,0.962264,0.962264,0.056992
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.369361,0.193069,0.162111,True,True,0.251509,17,1,0.009835,0.004637,0.905660,0.905660,0.042463
+Higher Incentives b,Exercise Encouraged with Typed Pledge,Higher Incentives b,0.314542,0.173285,0.153268,True,True,0.153268,26,2,0.005720,0.002807,0.962264,0.943396,0.043064
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.419963,0.227109,0.144091,False,True,0.144091,22,2,0.005134,0.001110,0.924528,0.981132,0.051403
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.355122,0.174689,0.232233,True,True,0.232233,8,2,0.002417,0.001022,0.981132,0.962264,0.036700
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.320733,0.140402,0.312826,True,False,0.312826,2,2,0.005292,0.004066,0.962264,0.905660,0.028162
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.309484,0.161119,0.231293,True,True,0.231293,11,3,0.004235,0.003679,0.943396,0.849057,0.045679
+Fun Workouts Encouraged,Rigidity Rewarded a,Fun Workouts Encouraged,0.389480,0.199990,-0.046349,False,False,-0.046349,53,3,0.005509,0.001765,0.981132,0.962264,0.054692
+Exercise Fun Facts Shared,Higher Incentives a,Rigidity Rewarded a,0.289767,0.151063,0.016399,False,True,0.337251,50,2,0.005987,0.003490,0.943396,0.886792,0.037693
+Fun Workouts Encouraged,Rigidity Rewarded a,Values Affirmation,0.306821,0.146522,0.074522,True,True,0.123367,38,1,0.007479,0.004796,0.943396,0.943396,0.037855
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.347135,0.220128,0.273263,True,True,0.273263,2,3,0.006438,0.002310,0.943396,0.924528,0.051964
+Asked Questions about Workouts,Higher Incentives a,Choice of Gain- or Loss-Framed Micro-Incentives,0.279771,0.149694,0.117346,True,True,0.146741,26,0,0.006549,0.003474,0.924528,0.924528,0.038394
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.427438,0.236293,0.213597,False,True,0.213597,6,1,0.003665,0.000262,0.943396,1.000000,0.052632
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.371010,0.215624,0.232576,True,True,0.232576,9,1,0.004789,0.001213,0.943396,0.962264,0.053464
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.385023,0.212195,0.169076,True,True,0.169076,16,2,0.005988,0.002964,0.962264,0.943396,0.046451
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.320294,0.182048,0.268643,True,True,0.268643,3,3,0.003919,0.001644,0.924528,0.962264,0.041224
+Higher Incentives a,Free Audiobook Provided,Higher Incentives a,0.390858,0.227111,0.205158,True,True,0.205158,14,2,0.008467,0.004208,0.924528,0.962264,0.059602
+Higher Incentives a,Free Audiobook Provided,Higher Incentives a,0.310696,0.188118,0.292990,True,True,0.292990,4,2,0.008398,0.003744,0.924528,0.924528,0.053645
+Values Affirmation,Rigidity Rewarded a,Values Affirmation,0.319660,0.182430,0.107180,False,True,0.107180,32,2,0.005269,0.001608,0.924528,1.000000,0.051574
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.361291,0.167162,0.221087,True,True,0.221087,14,2,0.005475,0.003344,0.962264,0.943396,0.041901
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.330091,0.199024,0.302625,True,True,0.271199,3,3,0.003547,0.000321,0.962264,0.962264,0.052749
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.359569,0.199443,0.189970,True,True,0.189970,9,2,0.006005,0.002874,0.962264,0.943396,0.044602
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.340350,0.184968,0.297872,True,True,0.297872,3,3,0.007528,0.004448,0.943396,0.905660,0.037286
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.385089,0.196631,0.231247,True,True,0.231247,6,3,0.000719,-0.001319,1.000000,1.000000,0.044063
+Exercise Social Norms Shared (High and Increasing),Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.296080,0.168202,0.016548,False,True,0.268154,48,1,0.006708,0.003044,0.924528,0.943396,0.045208
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.418625,0.245747,0.224236,True,True,0.224236,4,1,0.006132,0.001578,0.943396,0.943396,0.056598
+Loss-Framed Micro-Incentives,Free Audiobook Provided,Rigidity Rewarded a,0.348684,0.213328,0.168676,True,True,0.288171,12,2,0.005311,0.000623,0.962264,0.962264,0.062518
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Rigidity Rewarded a,0.322009,0.143637,0.215920,True,True,0.318217,12,2,0.004792,0.003488,0.943396,0.924528,0.034831
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.319589,0.202697,0.297461,True,True,0.297461,3,1,0.008126,0.003320,0.943396,0.943396,0.047973
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.456508,0.282291,0.184759,False,True,0.184759,10,0,0.007126,0.001920,0.886792,0.962264,0.065591
+Free Audiobook Provided,Rigidity Rewarded a,Free Audiobook Provided,0.313257,0.169246,0.150970,True,True,0.150970,20,1,0.002720,0.002120,0.962264,0.943396,0.037370
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.300209,0.146047,0.246560,True,True,0.301028,9,2,0.005971,0.003738,0.943396,0.943396,0.034703
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.416206,0.207874,0.124585,False,True,0.124585,38,3,0.008550,0.004081,0.905660,0.924528,0.059794
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.359697,0.181929,0.273231,True,True,0.273231,6,1,0.006291,0.004013,0.962264,0.924528,0.043199
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.303214,0.179898,0.323755,True,True,0.323755,2,2,0.003422,0.000833,0.962264,1.000000,0.049643
+Free Audiobook Provided,Rigidity Rewarded a,Higher Incentives a,0.373455,0.245784,0.090534,False,True,0.230085,41,2,0.005860,0.000675,0.924528,0.981132,0.071025
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.319476,0.178233,0.321868,True,True,0.321868,3,2,0.005059,0.002206,0.962264,0.962264,0.044216
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.371048,0.220858,0.263395,True,True,0.263395,3,3,0.004353,0.000586,0.943396,0.962264,0.053725
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.318475,0.160529,0.324831,True,False,0.291436,3,2,0.002741,0.001647,1.000000,0.943396,0.035422
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.344011,0.193191,0.295156,True,True,0.295156,3,3,0.006977,0.003203,0.943396,0.962264,0.050341
+Free Audiobook Provided,Rigidity Rewarded a,Free Audiobook Provided,0.319469,0.162815,0.134247,True,True,0.134247,28,3,0.006433,0.004324,0.962264,0.943396,0.044937
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.313421,0.180308,0.277473,True,True,0.277473,6,1,0.005194,0.002003,0.962264,0.981132,0.049589
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Higher Incentives a,0.366999,0.185678,0.270796,True,True,0.235513,4,2,0.003322,0.001951,0.962264,0.943396,0.035174
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.316484,0.188328,0.236233,True,True,0.282812,6,2,0.003716,0.001072,0.943396,0.962264,0.051031
+Rigidity Rewarded a,Asked Questions about Workouts,Rigidity Rewarded a,0.334258,0.175419,0.298139,True,True,0.298139,4,2,0.004917,0.002843,0.962264,0.981132,0.040523
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.388770,0.147958,0.149009,False,True,0.149009,21,3,0.004091,0.003228,0.962264,0.924528,0.017825
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.396825,0.196360,0.216733,True,True,0.216733,6,2,0.003185,0.000765,0.981132,0.924528,0.041088
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.411303,0.242972,0.203505,False,True,0.203505,7,1,0.007891,0.004074,0.886792,0.905660,0.050472
+Fitness Questionnaire,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.306268,0.153002,0.020694,False,True,0.292931,49,3,0.007536,0.005097,0.924528,0.867925,0.040956
+Higher Incentives b,Loss-Framed Micro-Incentives,Higher Incentives b,0.311129,0.170311,0.149526,True,True,0.149526,24,2,0.002893,0.002104,1.000000,0.924528,0.040564
+Rigidity Rewarded a,Values Affirmation,Rigidity Rewarded a,0.358757,0.220518,0.277958,True,True,0.277958,4,2,0.004412,0.000861,0.981132,0.981132,0.056578
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.399520,0.202169,0.229908,True,True,0.229908,6,2,0.003234,0.001430,1.000000,0.962264,0.040861
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.348791,0.231644,0.255934,True,True,0.255934,3,2,0.005872,0.002247,0.943396,0.943396,0.058604
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.334351,0.224159,0.297496,True,True,0.297496,2,2,0.006456,0.001672,0.962264,0.943396,0.061478
+Rigidity Rewarded a,Fun Workouts Encouraged,Rigidity Rewarded a,0.406158,0.231938,0.220817,True,True,0.220817,6,1,0.006087,0.003039,0.924528,0.981132,0.048794
+Higher Incentives a,Planning Revision Encouraged,Higher Incentives a,0.420833,0.243302,0.172594,False,True,0.172594,16,2,0.008970,0.004645,0.886792,0.905660,0.050485
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.327095,0.166552,0.223000,True,True,0.223000,10,1,0.004475,0.002397,0.981132,0.924528,0.046412
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.307423,0.177176,0.305472,True,True,0.305472,4,2,0.004216,0.001838,0.924528,0.943396,0.049356
+Free Audiobook Provided,Higher Incentives a,Free Audiobook Provided,0.294196,0.128452,0.174946,True,True,0.174946,24,3,0.007390,0.007632,0.905660,0.849057,0.036840
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.387537,0.215327,0.171286,True,True,0.171286,14,3,0.002912,0.000035,0.981132,1.000000,0.048286
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.313031,0.180053,0.277492,True,True,0.277492,2,4,0.002028,0.000136,0.981132,0.981132,0.042732
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.388406,0.216483,0.143092,False,True,0.143092,18,3,0.004837,0.002807,0.943396,0.943396,0.042711
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.319437,0.177371,0.328292,True,True,0.328292,3,3,0.005164,0.002559,0.943396,0.962264,0.045060
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.370977,0.219940,0.257933,True,True,0.257933,5,2,0.003118,-0.000353,0.962264,1.000000,0.060651
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.424268,0.253316,0.158399,False,True,0.158399,19,1,0.006976,0.002196,0.924528,0.962264,0.060148
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.333432,0.207794,0.253104,True,True,0.253104,5,2,0.003640,0.000669,0.943396,0.962264,0.058714
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.295420,0.168188,0.281904,True,True,0.281904,2,3,0.004010,0.002111,0.962264,0.962264,0.037113
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.342565,0.201520,0.264662,True,True,0.264662,3,2,0.003100,0.001074,0.981132,0.981132,0.048103
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.339852,0.203039,0.261542,True,True,0.261542,5,2,0.003221,0.000833,0.943396,0.981132,0.045541
+Asked Questions about Workouts,Rigidity Rewarded a,Higher Incentives a,0.324798,0.148631,0.108327,True,True,0.267054,29,1,0.004867,0.003490,0.962264,0.905660,0.027652
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.297459,0.124090,0.243223,True,True,0.243223,7,1,0.006957,0.006411,0.905660,0.905660,0.032388
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.299153,0.177584,0.288458,True,True,0.288458,3,2,0.006173,0.002619,0.924528,0.943396,0.048060
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.330045,0.188808,0.268013,True,True,0.268013,6,2,0.006062,0.002683,0.924528,0.867925,0.054317
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.376844,0.207320,0.246785,True,True,0.246785,6,1,0.007189,0.004951,0.962264,0.924528,0.041914
+Exercise Encouraged with Typed Pledge,Free Audiobook Provided,Higher Incentives a,0.335064,0.158688,0.211183,True,True,0.267436,11,2,0.001844,0.001281,0.981132,0.943396,0.030900
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.354329,0.200138,0.276485,True,True,0.276485,7,0,0.009699,0.004784,0.905660,0.905660,0.054326
+Higher Incentives b,Exercise Encouraged with Typed Pledge,Higher Incentives b,0.317900,0.211629,0.150987,True,True,0.150987,28,2,0.009868,0.004592,0.867925,0.905660,0.067720
+Rigidity Rewarded a,Gain-Framed Micro-Incentives,Rigidity Rewarded a,0.350048,0.216992,0.278360,True,True,0.278360,3,2,0.004099,0.000115,0.981132,0.981132,0.056641
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.317205,0.197187,0.332424,True,True,0.332424,3,2,0.003046,0.000710,1.000000,0.962264,0.047509
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.372208,0.196175,0.262153,True,True,0.262153,6,2,0.007874,0.004967,0.886792,0.924528,0.050935
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Free Audiobook Provided,0.308396,0.167409,0.205067,True,True,0.166582,11,2,0.000792,-0.000402,1.000000,0.981132,0.042896
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.376843,0.231179,0.207323,True,True,0.207323,9,1,0.004491,-0.000044,0.943396,0.962264,0.058199
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.313363,0.183658,0.285024,True,True,0.285024,3,3,0.007896,0.003503,0.962264,0.943396,0.047637
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.365676,0.193780,0.217171,True,True,0.217171,8,2,0.004108,0.001090,0.981132,0.962264,0.047993
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.402383,0.259857,0.192290,False,True,0.192290,10,1,0.005687,0.002041,0.924528,0.981132,0.061168
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.374118,0.214596,0.266886,True,True,0.266886,5,2,0.003939,0.000181,0.943396,0.981132,0.052139
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.355955,0.196834,0.275133,True,True,0.275133,3,2,0.003535,0.001178,0.981132,0.962264,0.045531
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.336602,0.193275,0.295337,True,True,0.295337,2,3,0.004867,0.001084,0.943396,0.962264,0.051656
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.283248,0.131927,0.356309,True,False,0.356309,2,3,0.007947,0.007202,0.905660,0.830189,0.039251
+Free Audiobook Provided,Rigidity Rewarded a,Free Audiobook Provided,0.347439,0.213811,0.106848,False,True,0.106848,29,1,0.001658,-0.001303,0.981132,1.000000,0.052537
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.409479,0.241551,0.160728,False,True,0.160728,20,1,0.006399,0.002232,0.943396,0.962264,0.056711
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.343995,0.173762,0.310712,True,True,0.310712,1,3,0.004500,0.002622,0.962264,0.981132,0.046271
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.296057,0.181002,0.310541,True,True,0.310541,2,3,0.008277,0.005309,0.905660,0.849057,0.036230
+Higher Incentives b,Exercise Encouraged with Typed Pledge,Higher Incentives b,0.330178,0.198650,0.113410,False,True,0.113410,24,3,0.004816,0.001700,0.943396,0.962264,0.049434
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.340944,0.179680,0.186046,True,True,0.186046,13,1,0.005501,0.001599,0.924528,0.962264,0.046652
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.346064,0.153326,0.280279,True,True,0.280279,6,2,0.006067,0.003854,0.924528,0.886792,0.035340
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.304978,0.149090,0.342864,True,False,0.342864,2,2,0.005609,0.003474,0.943396,0.867925,0.031808
+Rigidity Rewarded a,Asked Questions about Workouts,Rigidity Rewarded a,0.356270,0.208514,0.290273,True,True,0.290273,3,3,0.003371,-0.000293,0.981132,0.981132,0.054778
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.303689,0.151347,0.250511,True,True,0.250511,4,2,0.002473,0.002223,1.000000,0.962264,0.025080
+Rigidity Rewarded a,Rigidity Rewarded a,Higher Incentives b,0.323606,0.187965,0.297649,True,True,0.163272,1,2,0.002200,0.000110,1.000000,1.000000,0.043843
+Free Audiobook Provided,Rigidity Rewarded a,Free Audiobook Provided,0.341822,0.188414,0.102405,False,True,0.102405,32,2,0.001463,-0.000458,0.962264,0.981132,0.046760
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.347812,0.216126,0.239798,True,True,0.239798,8,1,0.004767,0.000179,0.962264,1.000000,0.058372
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.325795,0.193125,0.231753,True,True,0.283269,7,2,0.002812,-0.000493,0.962264,1.000000,0.056267
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Higher Incentives a,0.314522,0.168244,0.312481,True,True,0.283484,3,2,0.006283,0.003485,0.962264,0.943396,0.048555
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.377467,0.231868,0.218822,True,True,0.218822,6,1,0.006624,0.001753,0.943396,0.962264,0.060579
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.338021,0.209669,0.292459,True,True,0.292459,2,2,0.005390,0.001177,0.962264,1.000000,0.062268
+Rigidity Rewarded a,Asked Questions about Workouts,Rigidity Rewarded a,0.396611,0.208417,0.236556,True,True,0.236556,5,3,0.002745,-0.000254,0.981132,0.981132,0.048926
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.319053,0.161698,0.212960,True,True,0.289744,13,2,0.008009,0.003982,0.905660,0.924528,0.048979
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.350399,0.173861,0.280315,True,True,0.280315,4,3,0.004905,0.002432,1.000000,0.943396,0.035956
+Higher Incentives a,Free Audiobook Provided,Higher Incentives a,0.422301,0.274025,0.169289,False,True,0.169289,20,3,0.006310,0.001339,0.905660,0.943396,0.070979
+Loss-Framed Micro-Incentives,Higher Incentives a,Free Audiobook Provided,0.359583,0.221009,0.176430,True,True,0.089400,17,1,0.009175,0.002903,0.905660,0.981132,0.067925
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.346209,0.174300,0.244699,True,True,0.244699,9,3,0.006966,0.004845,0.962264,0.924528,0.046925
+Rigidity Rewarded a,Higher Incentives a,Higher Incentives b,0.333627,0.173844,0.289148,True,True,0.152781,4,2,0.002840,0.001862,0.981132,0.943396,0.036790
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.297877,0.193248,0.277312,True,True,0.277312,3,2,0.005345,0.001968,0.943396,0.962264,0.050533
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.357432,0.211056,0.243344,True,True,0.243344,6,3,0.001717,-0.001212,0.981132,1.000000,0.056059
+Higher Incentives a,Rigidity Rewarded a,Planning Revision Encouraged,0.346267,0.223884,0.230759,True,True,0.039498,6,2,0.004467,0.000711,0.943396,0.962264,0.057936
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.430341,0.248232,0.196158,False,True,0.196158,12,1,0.005246,0.000818,0.943396,0.962264,0.059415
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.358634,0.223529,0.184641,True,True,0.184641,8,1,0.009359,0.004124,0.867925,0.924528,0.060066
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.404690,0.179705,0.232802,True,True,0.232802,13,2,0.008115,0.005011,0.943396,0.924528,0.042797
+Exercise Encouraged with Typed Pledge,Free Audiobook Provided,Rigidity Rewarded a,0.339624,0.193743,0.189767,True,True,0.290633,13,3,0.004406,0.001524,0.981132,0.981132,0.048149
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.277525,0.147519,0.325858,True,False,0.325858,5,2,0.006346,0.005123,0.886792,0.905660,0.043108
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.332647,0.184647,0.288784,True,True,0.288784,2,3,0.003266,0.001134,0.962264,0.962264,0.041290
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.407459,0.218738,0.134044,False,True,0.187595,21,1,0.006424,0.002816,0.962264,0.943396,0.045110
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.339283,0.176498,0.284080,True,True,0.284080,5,1,0.004455,0.001967,0.943396,0.924528,0.044863
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Higher Incentives a,0.360857,0.196825,0.288720,True,True,0.237975,2,1,0.007813,0.005397,0.905660,0.830189,0.036671
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.328984,0.201163,0.312850,True,True,0.312850,1,2,0.002728,0.000084,0.981132,0.962264,0.050172
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.294284,0.152708,0.210692,True,True,0.301426,10,3,0.004611,0.002655,0.943396,0.924528,0.037329
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.297055,0.165391,0.326241,True,True,0.326241,4,2,0.007427,0.004403,0.924528,0.924528,0.049471
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.352677,0.170722,0.223127,True,True,0.223127,8,2,0.000808,0.000935,1.000000,0.962264,0.030374
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Values Affirmation,0.323991,0.195268,0.224322,True,True,0.093773,5,2,0.005444,0.003349,0.905660,0.924528,0.045700
+Fun Workouts Encouraged,Rigidity Rewarded a,Rigidity Rewarded a,0.313765,0.180437,0.006060,False,True,0.350337,48,2,0.005133,0.002497,0.905660,0.924528,0.047081
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.411345,0.263421,0.197686,False,True,0.197686,5,2,0.006254,0.002304,0.943396,0.943396,0.057762
+Higher Incentives a,Rigidity Rewarded a,Asked Questions about Workouts,0.295975,0.108700,0.287582,True,False,0.178645,4,2,0.002451,0.004134,1.000000,0.905660,0.000000
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Free Audiobook Provided,0.318360,0.193553,0.177844,True,True,0.152333,10,1,0.005217,0.001167,0.943396,0.943396,0.050948
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.334361,0.173678,0.286270,True,True,0.286270,3,3,0.003902,0.001219,1.000000,0.962264,0.039322
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.365364,0.222687,0.236940,True,True,0.236940,6,1,0.006473,0.002610,0.962264,0.981132,0.054288
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.365019,0.223039,0.270683,True,True,0.270683,2,2,0.005801,0.001231,0.962264,0.981132,0.058612
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.371680,0.188910,0.251122,True,True,0.251122,4,3,0.002783,0.000790,0.981132,0.981132,0.045284
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.352205,0.188978,0.257254,True,True,0.257254,4,4,0.001861,0.000096,1.000000,0.962264,0.042585
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.384778,0.223061,0.130664,False,True,0.130664,25,2,0.005403,0.000635,0.943396,0.981132,0.060251
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.385095,0.242276,0.205470,True,True,0.205470,6,1,0.003794,0.000064,1.000000,1.000000,0.059073
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.294103,0.169099,0.248049,True,True,0.312568,6,3,0.003408,0.000879,0.962264,0.943396,0.052538
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Rigidity Rewarded a,0.317469,0.157255,0.219456,True,True,0.365969,10,2,0.007041,0.003927,0.962264,0.886792,0.048313
+Free Audiobook Provided,Higher Incentives a,Free Audiobook Provided,0.323086,0.134994,0.119417,True,True,0.119417,32,2,0.006123,0.004244,0.981132,0.867925,0.025218
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.360920,0.174275,0.268597,True,True,0.268597,5,3,0.004798,0.002845,0.981132,0.924528,0.031347
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.343867,0.199571,0.238188,True,True,0.238188,4,3,0.002928,0.000788,0.981132,0.981132,0.045357
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Free Audiobook Provided,0.310926,0.171068,0.203039,True,True,0.170070,13,1,0.007544,0.003027,0.943396,0.905660,0.049553
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.308937,0.186673,0.303074,True,True,0.303074,3,2,0.005129,0.002164,0.962264,0.943396,0.047202
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.360036,0.213857,0.259559,True,True,0.259559,3,3,0.004802,0.000994,0.962264,1.000000,0.060017
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.453982,0.265826,0.077317,False,False,0.077317,29,2,0.009518,0.004612,0.924528,0.943396,0.058209
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.332139,0.185443,0.294626,True,True,0.294626,4,1,0.007878,0.004727,0.962264,0.962264,0.036914
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.351281,0.187505,0.275750,True,True,0.275750,4,1,0.005146,0.002198,0.924528,0.943396,0.047445
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.363819,0.203373,0.277723,True,True,0.277723,4,2,0.008010,0.004114,0.886792,0.962264,0.055673
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.389850,0.224290,0.212490,True,True,0.212490,11,2,0.006740,0.002480,0.943396,0.962264,0.051571
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.350976,0.205239,0.188303,True,True,0.188303,19,2,0.012741,0.006769,0.849057,0.867925,0.064587
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.386117,0.230249,0.200955,True,True,0.200955,10,1,0.007847,0.003378,0.924528,0.924528,0.048664
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.358291,0.224539,0.261799,True,True,0.261799,3,2,0.005966,0.001756,0.943396,0.981132,0.056884
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.311501,0.170244,0.298911,True,True,0.298911,4,2,0.005891,0.003658,0.962264,0.924528,0.041874
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.391068,0.219110,0.249867,True,True,0.249867,4,2,0.004149,0.000906,0.981132,0.981132,0.052614
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.310604,0.140727,0.244532,True,True,0.244532,6,2,0.002264,0.002833,0.981132,0.924528,0.026164
+Free Audiobook Provided,Exercise Encouraged with Typed Pledge,Free Audiobook Provided,0.411794,0.241941,0.056072,False,False,0.056072,41,2,0.004695,0.001128,0.962264,0.962264,0.054395
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.348908,0.156928,0.206983,True,True,0.206983,11,2,0.003676,0.002729,0.962264,0.905660,0.024900
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.330554,0.230674,0.263308,True,True,0.263308,5,2,0.006715,0.001147,0.943396,0.981132,0.071625
+Higher Incentives a,Rigidity Rewarded a,Choice of Gain- or Loss-Framed Micro-Incentives,0.277126,0.151454,0.322209,True,False,0.152465,2,3,0.002321,0.002367,0.981132,0.924528,0.025809
+Asked Questions about Workouts,Rigidity Rewarded a,Free Audiobook Provided,0.340833,0.187935,0.077728,False,True,0.118469,30,2,0.009771,0.006554,0.886792,0.849057,0.033689
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.370400,0.195807,0.255677,True,True,0.255677,5,2,0.005176,0.001483,0.943396,0.962264,0.050814
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.325744,0.153863,0.216940,True,True,0.216940,9,2,0.004022,0.003049,0.962264,0.867925,0.025924
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.392594,0.225692,0.143430,False,True,0.242086,20,0,0.007398,0.001617,0.943396,0.981132,0.065260
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.331656,0.215728,0.280130,True,True,0.280130,4,2,0.004312,0.000201,0.924528,1.000000,0.060939
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.352325,0.231785,0.281841,True,True,0.281841,2,1,0.006298,0.001062,0.962264,0.981132,0.063189
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.302136,0.173059,0.303719,True,True,0.303719,2,2,0.005391,0.002389,0.905660,0.962264,0.047095
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.308763,0.183323,0.288908,True,True,0.288908,5,2,0.007347,0.004225,0.905660,0.924528,0.054104
+Exercise Encouraged with Typed Pledge,Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,0.385623,0.190769,0.167423,False,True,0.167423,24,1,0.008629,0.005814,0.943396,0.905660,0.052394
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.407481,0.212348,0.128845,False,True,0.128845,30,2,0.004246,0.000601,0.943396,0.981132,0.053939
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.389215,0.214409,0.134843,False,True,0.134843,21,1,0.007218,0.002164,0.924528,0.905660,0.054880
+Loss-Framed Micro-Incentives,Higher Incentives a,Free Audiobook Provided,0.348087,0.203440,0.186706,True,True,0.121463,11,1,0.006203,0.002513,0.924528,0.924528,0.049690
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.359221,0.208982,0.239831,True,True,0.239831,4,3,0.003176,-0.000737,0.981132,1.000000,0.056692
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.289925,0.163219,0.300865,True,True,0.300865,3,3,0.004535,0.002483,0.943396,0.943396,0.037979
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.352829,0.236189,0.287958,True,True,0.287958,3,3,0.004977,0.001185,0.943396,0.981132,0.062285
+Rigidity Rewarded a,Rigidity Rewarded a,Higher Incentives a,0.279245,0.155540,0.353470,True,False,0.320404,1,4,0.001239,0.000944,0.981132,0.943396,0.034067
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.320570,0.175863,0.289072,True,True,0.289072,4,2,0.007556,0.004380,0.981132,0.943396,0.033926
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.322189,0.177701,0.226429,True,True,0.226429,6,2,0.007470,0.002819,0.943396,0.924528,0.044667
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.340661,0.196063,0.206078,True,True,0.206078,6,1,0.004319,0.001014,0.981132,0.924528,0.046337
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.404218,0.210909,0.226158,True,True,0.226158,9,1,0.004995,0.001607,0.943396,1.000000,0.045191
+Rigidity Rewarded a,Fun Workouts Encouraged,Rigidity Rewarded a,0.370087,0.202508,0.268098,True,True,0.268098,5,2,0.004379,0.001570,0.981132,0.962264,0.044032
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.333015,0.170688,0.296102,True,True,0.296102,3,4,0.001423,0.001316,1.000000,0.943396,0.038010
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.316025,0.172155,0.309814,True,True,0.309814,3,2,0.005318,0.003133,0.981132,0.943396,0.032343
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Choice of Gain- or Loss-Framed Micro-Incentives,0.309775,0.160337,0.224080,True,True,0.150081,5,2,0.002841,0.001756,0.962264,0.924528,0.038035
+Planning Revision Encouraged,Rigidity Rewarded a,Planning Revision Encouraged,0.333960,0.213591,0.036965,False,False,0.036965,44,2,0.005758,0.003011,0.962264,0.943396,0.048139
+Exercise Encouraged with Typed Pledge,Free Audiobook Provided,Higher Incentives a,0.323339,0.178503,0.226422,True,True,0.288671,8,2,0.002791,0.000723,0.962264,0.981132,0.044568
+Higher Incentives a,Loss-Framed Micro-Incentives,Higher Incentives a,0.332546,0.217905,0.252819,True,True,0.252819,6,1,0.008403,0.003293,0.943396,0.981132,0.067058
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.368546,0.229599,0.263859,True,True,0.263859,3,2,0.005240,0.001073,0.962264,0.943396,0.058511
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.376515,0.259602,0.251052,True,True,0.251052,5,2,0.006446,0.000634,0.962264,0.981132,0.076006
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.383163,0.242173,0.242031,True,True,0.242031,4,2,0.004419,0.000579,0.943396,0.943396,0.062455
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.313864,0.186406,0.316221,True,True,0.316221,2,2,0.005322,0.002250,0.962264,0.962264,0.051330
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.403377,0.268585,0.184102,False,True,0.184102,9,1,0.008740,0.004643,0.905660,0.962264,0.063132
+Free Audiobook Provided,Higher Incentives a,Free Audiobook Provided,0.332321,0.200450,0.120803,False,True,0.120803,29,2,0.004920,0.000981,0.962264,0.981132,0.056257
+Fun Workouts Encouraged,Rigidity Rewarded a,Fun Workouts Encouraged,0.379415,0.227522,0.030928,False,False,0.030928,43,3,0.010875,0.006176,0.924528,0.905660,0.054224
+Exercise Encouraged with Typed Pledge,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.320961,0.182535,0.210591,True,True,0.330859,9,2,0.004512,0.001721,0.962264,0.981132,0.047785
+Higher Incentives a,Loss-Framed Micro-Incentives,Higher Incentives a,0.347494,0.221919,0.232505,True,True,0.232505,6,1,0.005340,0.001747,0.962264,0.905660,0.055431
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.397573,0.241010,0.219129,True,True,0.219129,8,0,0.004232,-0.000147,0.962264,0.962264,0.062333
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.457089,0.208252,0.127258,False,True,0.127258,21,2,0.005785,0.002764,0.943396,0.943396,0.037382
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.426624,0.250270,0.163250,False,True,0.163250,17,1,0.008711,0.003207,0.905660,0.943396,0.053293
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.369986,0.199608,0.277439,True,True,0.277439,3,2,0.004494,0.001149,0.962264,0.981132,0.049886
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.340742,0.224722,0.193983,True,True,0.193983,13,2,0.007754,0.002030,0.943396,0.962264,0.068730
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.276697,0.161320,0.344064,True,False,0.344064,2,2,0.005342,0.003426,0.943396,0.962264,0.048021
+Rigidity Rewarded a,Free Audiobook Provided,Higher Incentives b,0.330183,0.209463,0.295716,True,True,0.167394,5,2,0.006618,0.002209,0.924528,0.924528,0.059202
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.308056,0.159011,0.209628,True,True,0.317621,13,2,0.002334,0.000447,1.000000,0.962264,0.042199
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.376766,0.190581,0.155809,True,True,0.155809,21,2,0.006169,0.002455,0.962264,0.924528,0.051751
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.341270,0.194957,0.268353,True,True,0.268353,3,2,0.000064,-0.000234,1.000000,1.000000,0.039943
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.324996,0.184206,0.203276,True,True,0.203276,10,2,0.006362,0.001836,0.924528,0.943396,0.050904
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.310144,0.188197,0.288605,True,True,0.288605,4,2,0.006380,0.003056,0.924528,0.962264,0.052566
+Rigidity Rewarded a,Planning Revision Encouraged,Rigidity Rewarded a,0.365807,0.243991,0.247200,True,True,0.247200,5,2,0.005801,0.000487,0.962264,0.962264,0.064830
+Rigidity Rewarded a,Values Affirmation,Rigidity Rewarded a,0.307226,0.156709,0.303534,True,True,0.303534,3,3,0.003713,0.001991,0.962264,0.943396,0.040315
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.337087,0.211632,0.297714,True,True,0.297714,2,2,0.002718,-0.000683,0.981132,1.000000,0.057065
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.375588,0.228092,0.216592,True,True,0.216592,6,1,0.006469,0.002160,0.943396,0.981132,0.052854
+Gain-Framed Micro-Incentives,Rigidity Rewarded a,Bonus for Consistent Exercise Schedule,0.297746,0.188909,0.019906,False,True,0.036083,51,2,0.004847,0.000568,0.924528,1.000000,0.060675
+Asked Questions about Workouts,Loss-Framed Micro-Incentives,Higher Incentives a,0.355406,0.202331,0.056497,False,True,0.247359,41,2,0.004520,0.001291,0.943396,0.943396,0.051532
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.295204,0.161787,0.311312,True,True,0.311312,2,3,0.005464,0.003523,0.905660,0.943396,0.051572
+Fun Workouts Encouraged,Rigidity Rewarded a,Higher Incentives b,0.294328,0.139414,0.037545,False,True,0.211755,47,2,0.003356,0.001971,0.981132,0.924528,0.033320
+Exercise Encouraged with Typed Pledge,Planning Revision Encouraged,Rigidity Rewarded a,0.341315,0.184204,0.178717,True,True,0.300800,14,2,0.002783,0.000577,0.981132,0.981132,0.040858
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.357277,0.231221,0.275472,True,True,0.275472,2,2,0.005892,0.001714,0.962264,0.981132,0.059731
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Choice of Gain- or Loss-Framed Micro-Incentives,0.333516,0.188443,0.292025,True,True,0.109732,7,1,0.005091,0.002287,0.981132,0.943396,0.047495
+Free Audiobook Provided,Rigidity Rewarded a,Free Audiobook Provided,0.315149,0.176728,0.144129,True,True,0.144129,28,3,0.009028,0.005096,0.924528,0.924528,0.052685
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Choice of Gain- or Loss-Framed Micro-Incentives,0.280692,0.144229,0.264910,True,True,0.153788,6,2,0.003241,0.002881,0.943396,0.924528,0.033386
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.344919,0.185394,0.251751,True,True,0.251751,6,2,0.003536,0.001389,0.962264,0.981132,0.043573
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.342232,0.171671,0.286095,True,True,0.286095,3,2,0.001760,0.000532,0.981132,0.981132,0.040784
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.359994,0.213814,0.277042,True,True,0.277042,2,1,0.005463,0.001526,0.924528,0.943396,0.053001
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.345217,0.203677,0.281599,True,True,0.281599,4,1,0.004732,0.000907,0.943396,0.943396,0.054583
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.396209,0.234858,0.221336,True,True,0.221336,9,2,0.004938,0.000486,0.981132,0.943396,0.057802
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.457705,0.231775,0.159217,False,True,0.159217,15,3,0.004931,0.001370,0.943396,0.962264,0.046221
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Values Affirmation,0.323495,0.188043,0.228091,True,True,0.096008,7,3,0.004770,0.001187,0.943396,0.981132,0.054050
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.360479,0.190155,0.206048,True,True,0.206048,9,2,0.003041,0.001280,0.943396,0.962264,0.041764
+Rigidity Rewarded a,Rigidity Rewarded a,Higher Incentives a,0.291444,0.158977,0.339341,True,False,0.309322,1,4,0.000943,0.000108,1.000000,0.981132,0.041189
+Exercise Encouraged with Typed Pledge,Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,0.412979,0.248285,0.142435,False,True,0.142435,22,2,0.006376,0.000797,0.905660,0.962264,0.066765
+Loss-Framed Micro-Incentives,Fun Workouts Encouraged,Higher Incentives b,0.327283,0.177983,0.195473,True,True,0.153500,13,2,0.006223,0.003749,0.943396,0.905660,0.042438
+Free Audiobook Provided,Rigidity Rewarded a,Free Audiobook Provided,0.373918,0.225052,0.091247,False,True,0.091247,31,2,0.008234,0.004027,0.962264,0.962264,0.054056
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.362725,0.209855,0.175703,True,True,0.175703,12,2,0.003619,0.001483,0.962264,0.924528,0.046225
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Rigidity Rewarded a,0.309507,0.185739,0.235221,True,True,0.347897,7,2,0.004854,0.001157,0.981132,0.981132,0.054941
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.325520,0.213964,0.292861,True,True,0.292861,1,3,0.006324,0.004270,0.924528,0.943396,0.046981
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.378641,0.231466,0.243321,True,True,0.243321,3,2,0.005613,0.000813,0.924528,0.981132,0.059339
+Free Audiobook Provided,Exercise Encouraged with Typed Pledge,Free Audiobook Provided,0.314210,0.181571,0.165497,True,True,0.165497,17,2,0.004104,0.001260,0.962264,0.943396,0.042489
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.313773,0.158382,0.342282,True,False,0.342282,3,2,0.004867,0.003849,0.981132,0.905660,0.039368
+Higher Incentives b,Rigidity Rewarded a,Higher Incentives b,0.321715,0.165600,0.169854,True,True,0.169854,19,4,0.000682,0.000505,1.000000,0.962264,0.033879
+Higher Incentives b,Loss-Framed Micro-Incentives,Higher Incentives b,0.384149,0.235162,0.099571,False,True,0.099571,37,1,0.007441,0.002400,0.962264,0.943396,0.058829
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.322409,0.202390,0.309811,True,True,0.309811,2,3,0.006486,0.001670,0.962264,0.981132,0.056341
+Values Affirmation,Rigidity Rewarded a,Values Affirmation,0.383092,0.237827,0.017917,False,False,0.017917,51,1,0.010034,0.003806,0.943396,0.924528,0.070164
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Choice of Gain- or Loss-Framed Micro-Incentives,0.353226,0.219141,0.228883,True,True,0.074711,5,2,0.009832,0.007990,0.924528,0.830189,0.041385
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.406938,0.246422,0.213768,True,True,0.213768,3,3,0.004086,0.000469,0.962264,0.943396,0.056988
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.381601,0.250158,0.251174,True,True,0.251174,4,4,0.004708,-0.000030,0.962264,1.000000,0.066810
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.382885,0.248090,0.215365,True,True,0.215365,6,1,0.005690,0.002544,0.924528,1.000000,0.059636
+Rigidity Rewarded a,Values Affirmation,Rigidity Rewarded a,0.372517,0.200520,0.275305,True,True,0.275305,4,3,0.004025,0.001081,0.962264,0.943396,0.047197
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.387958,0.210998,0.243503,True,True,0.243503,5,4,0.000419,-0.000877,0.981132,1.000000,0.047751
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.305484,0.175270,0.314280,True,True,0.289033,2,3,0.003193,0.001204,1.000000,0.981132,0.051085
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.315536,0.146480,0.241399,True,True,0.293690,7,2,0.003065,0.003360,0.981132,0.924528,0.016573
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.432273,0.256238,0.192049,False,True,0.192049,10,1,0.008073,0.003016,0.962264,0.962264,0.059700
+Values Affirmation,Rigidity Rewarded a,Higher Incentives a,0.292558,0.175447,0.126463,True,True,0.304990,25,1,0.003719,0.000739,0.962264,0.962264,0.045521
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.319107,0.180395,0.306208,True,True,0.306208,2,2,0.001843,0.000694,0.981132,0.981132,0.044381
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Rigidity Rewarded a,0.311074,0.134721,0.224192,True,True,0.332775,13,2,0.006455,0.005293,0.924528,0.867925,0.033742
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.412924,0.222676,0.204721,False,True,0.204721,7,2,0.003940,0.002160,0.924528,0.924528,0.040766
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Rigidity Rewarded a,0.381529,0.170411,0.163373,False,True,0.264819,17,2,0.003233,0.002484,0.962264,0.905660,0.026844
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.371005,0.217417,0.259017,True,True,0.259017,3,2,0.002705,-0.000196,0.981132,0.962264,0.057703
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.354489,0.213176,0.271399,True,True,0.271399,1,3,0.002711,-0.000085,0.962264,0.962264,0.050458
+Free Audiobook Provided,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.332123,0.193517,0.120921,False,True,0.290713,21,3,0.007722,0.004716,0.905660,0.886792,0.038109
+Free Audiobook Provided,Rigidity Rewarded a,Free Audiobook Provided,0.382549,0.237574,0.070286,False,True,0.070286,34,2,0.005247,0.001757,0.943396,0.981132,0.053875
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.391142,0.250649,0.193923,True,True,0.193923,15,2,0.006275,0.001437,0.962264,0.962264,0.066787
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.413602,0.249908,0.201800,False,True,0.201800,10,0,0.008856,0.003131,0.905660,0.924528,0.062475
+Rigidity Rewarded a,Fitness Questionnaire,Rigidity Rewarded a,0.440107,0.281462,0.177558,False,True,0.177558,12,1,0.004797,0.000355,0.886792,0.981132,0.067287
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.353567,0.218624,0.273028,True,True,0.273028,3,2,0.005743,0.001388,0.962264,1.000000,0.062205
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.355976,0.211619,0.287419,True,True,0.287419,2,2,0.003405,0.000579,0.943396,0.981132,0.050077
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.364378,0.187453,0.259668,True,True,0.259668,6,1,0.003857,0.000825,0.962264,1.000000,0.043708
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.344067,0.139861,0.193080,True,True,0.193080,19,1,0.006341,0.005041,0.962264,0.924528,0.032977
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Rigidity Rewarded a,0.335094,0.194385,0.206986,True,True,0.298785,6,1,0.004375,0.000389,0.981132,0.962264,0.054974
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.370750,0.202086,0.166302,True,True,0.166302,18,2,0.005664,0.000894,0.981132,0.962264,0.056175
+Higher Incentives a,Free Audiobook Provided,Higher Incentives a,0.415023,0.241099,0.207145,False,True,0.207145,7,2,0.003064,0.001026,0.962264,0.981132,0.050750
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.372017,0.186579,0.263362,True,True,0.263362,2,2,0.002678,0.002988,0.981132,0.924528,0.030089
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.391633,0.229115,0.202972,True,True,0.202972,13,2,0.004241,0.000293,0.962264,0.943396,0.056869
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Rigidity Rewarded a,0.258209,0.137246,0.274230,True,True,0.385113,7,2,0.005789,0.003812,0.962264,0.867925,0.038164
+Higher Incentives a,Loss-Framed Micro-Incentives,Higher Incentives a,0.334105,0.185491,0.257231,True,True,0.257231,8,1,0.008815,0.004239,0.905660,0.905660,0.053733
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.375443,0.230258,0.216255,True,True,0.216255,5,3,0.004935,0.000923,0.962264,0.981132,0.056055
+Rigidity Rewarded a,Rigidity Rewarded a,Asked Questions about Workouts,0.308938,0.115501,0.336843,True,False,0.308317,1,3,0.001467,0.003106,1.000000,0.886792,0.000000
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.378201,0.201393,0.144642,False,True,0.144642,18,1,0.004369,0.002191,0.924528,0.943396,0.042222
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.372374,0.232085,0.215378,True,True,0.215378,9,1,0.003314,-0.000304,1.000000,1.000000,0.060079
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.373210,0.209414,0.251187,True,True,0.251187,4,2,0.004701,0.001874,0.943396,0.962264,0.048554
+Loss-Framed Micro-Incentives,Higher Incentives a,Loss-Framed Micro-Incentives,0.330829,0.170435,0.179912,True,True,0.179912,16,1,0.005223,0.002289,0.962264,0.924528,0.038710
+Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.411398,0.215010,0.084059,False,True,0.279607,35,2,0.006937,0.002112,0.943396,0.905660,0.053062
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Rigidity Rewarded a,0.350350,0.200685,0.203229,True,True,0.293212,9,2,0.001674,-0.001073,0.962264,1.000000,0.050169
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.470354,0.251134,0.181939,False,True,0.181939,12,3,0.004318,0.000290,0.962264,0.962264,0.056308
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.321579,0.137059,0.188038,True,True,0.285409,12,2,0.000845,0.000845,1.000000,0.962264,0.019502
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.309079,0.157539,0.281811,True,True,0.281811,6,3,0.005393,0.003690,0.962264,0.905660,0.039374
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.351427,0.203301,0.198352,True,True,0.253010,11,2,0.005490,0.001740,0.962264,0.962264,0.048135
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.386777,0.240124,0.230869,True,True,0.230869,6,2,0.004662,0.000299,0.924528,0.981132,0.061717
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.416611,0.251495,0.224809,True,True,0.224809,7,2,0.006344,0.001536,1.000000,0.981132,0.062370
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.426367,0.256465,0.127983,False,True,0.127983,20,1,0.010114,0.004587,0.905660,0.924528,0.058152
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.360289,0.190109,0.279611,True,True,0.279611,3,3,0.001688,0.000026,1.000000,1.000000,0.045102
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.311957,0.177743,0.235478,True,True,0.235478,7,2,0.004103,0.001360,0.962264,0.943396,0.047928
+Higher Incentives b,Rigidity Rewarded a,Higher Incentives b,0.283079,0.152184,0.181526,True,True,0.181526,16,3,0.003968,0.002364,0.981132,0.924528,0.037190
+Bonus for Returning after Missed Workouts b,Rigidity Rewarded a,Choice of Gain- or Loss-Framed Micro-Incentives,0.270039,0.159461,0.073869,True,True,0.146163,42,2,0.002812,0.001556,0.962264,0.943396,0.040468
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Rigidity Rewarded a,0.362489,0.204584,0.210991,True,True,0.276378,9,3,0.002099,-0.000751,0.981132,0.981132,0.055400
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.354587,0.188622,0.225107,True,True,0.225107,9,1,0.006972,0.003734,0.924528,0.905660,0.047189
+Higher Incentives b,Rigidity Rewarded a,Higher Incentives b,0.310764,0.188137,0.157134,True,True,0.157134,20,1,0.006101,0.002907,0.962264,0.943396,0.052129
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.370080,0.231924,0.234050,True,True,0.234050,11,1,0.007937,0.002487,0.943396,0.981132,0.064601
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.293428,0.169844,0.234869,True,True,0.234869,8,1,0.004190,0.000882,1.000000,0.943396,0.047567
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.363358,0.214750,0.269873,True,True,0.269873,4,1,0.005852,0.001353,0.943396,0.981132,0.058193
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.313876,0.158666,0.328950,True,False,0.328950,4,2,0.003747,0.002087,0.962264,0.905660,0.041311
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.362967,0.193672,0.290719,True,True,0.290719,5,2,0.006348,0.002694,0.981132,0.943396,0.047420
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.289279,0.171798,0.303734,True,True,0.303734,4,1,0.008647,0.005113,0.886792,0.924528,0.053070
+Rigidity Rewarded a,Values Affirmation,Rigidity Rewarded a,0.412275,0.211256,0.223982,True,True,0.223982,6,2,0.006724,0.004861,0.924528,0.886792,0.036939
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.354600,0.195142,0.257623,True,True,0.257623,5,2,0.004091,0.000909,0.981132,0.981132,0.045195
+Planning Revision Encouraged,Exercise Encouraged with Typed Pledge,Planning Revision Encouraged,0.348692,0.198920,0.020370,False,False,0.020370,49,2,0.007308,0.003295,0.924528,0.943396,0.048449
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.378290,0.207557,0.247686,True,True,0.247686,5,2,0.006218,0.003172,0.962264,0.905660,0.043313
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.370126,0.212976,0.241756,True,True,0.241756,6,1,0.005615,0.001110,0.962264,0.943396,0.053017
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.357500,0.239340,0.244614,True,True,0.244614,5,2,0.006861,0.003058,0.924528,0.943396,0.058795
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.459108,0.243984,0.185421,False,True,0.185421,13,1,0.007219,0.002090,0.886792,0.981132,0.054148
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.376617,0.183805,0.228560,True,True,0.228560,7,1,0.004107,0.002018,0.962264,0.962264,0.036483
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.303433,0.161386,0.225399,True,True,0.225399,9,2,0.002967,0.001156,0.981132,0.943396,0.043313
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.398969,0.218171,0.250557,True,True,0.250557,7,2,0.002555,-0.000287,0.981132,0.962264,0.054944
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.364393,0.210467,0.205765,True,True,0.205765,9,1,0.003431,0.000698,0.981132,0.962264,0.048678
+Gain-Framed Micro-Incentives,Higher Incentives a,Rigidity Rewarded a,0.264618,0.147048,0.078539,True,True,0.360547,41,2,0.004983,0.001969,0.943396,0.905660,0.048024
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.323060,0.140796,0.270593,True,True,0.270593,5,3,0.001624,0.002011,0.981132,0.962264,0.018172
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.332216,0.212205,0.286688,True,True,0.286688,3,1,0.005103,0.001803,0.943396,0.981132,0.052261
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.404667,0.205870,0.226645,True,True,0.226645,9,1,0.005043,0.001686,1.000000,0.962264,0.046945
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.352529,0.231128,0.251106,True,True,0.251106,6,1,0.006443,0.001368,0.943396,0.981132,0.065266
+Choice of Gain- or Loss-Framed Micro-Incentives,Loss-Framed Micro-Incentives,Choice of Gain- or Loss-Framed Micro-Incentives,0.292579,0.223582,0.091971,False,True,0.091971,31,1,0.011304,0.005736,0.867925,0.867925,0.056260
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.399243,0.221286,0.162094,False,True,0.162094,13,2,0.006570,0.004161,0.924528,0.886792,0.043764
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.350321,0.180548,0.266328,True,True,0.266328,4,2,0.005189,0.003015,0.962264,0.943396,0.033194
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.398711,0.260354,0.220068,True,True,0.220068,2,2,0.010331,0.005694,0.924528,0.905660,0.059150
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.287374,0.167889,0.362323,True,False,0.362323,1,3,0.005220,0.003404,0.962264,0.924528,0.050843
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.409118,0.213523,0.213805,True,True,0.213805,10,1,0.004671,0.000986,0.962264,0.943396,0.047974
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.348953,0.201903,0.189667,True,True,0.189667,10,2,0.004994,0.001512,0.943396,0.962264,0.050008
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.333231,0.182911,0.225190,True,True,0.225190,5,2,0.002413,0.000636,0.981132,0.943396,0.042742
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.312731,0.197329,0.330675,True,True,0.330675,1,3,0.003738,0.001250,0.943396,0.981132,0.049257
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.385206,0.241251,0.219623,True,True,0.219623,5,2,0.004262,0.000878,1.000000,1.000000,0.056620
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.326428,0.171680,0.317113,True,True,0.317113,3,2,0.007709,0.004515,0.886792,0.924528,0.042820
+Free Audiobook Provided,Loss-Framed Micro-Incentives,Free Audiobook Provided,0.294418,0.173527,0.183229,True,True,0.183229,20,2,0.005635,0.002560,0.943396,0.962264,0.050586
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.375555,0.211384,0.266451,True,True,0.266451,4,2,0.002908,-0.000039,0.981132,0.981132,0.052684
+Higher Incentives b,Higher Incentives a,Higher Incentives b,0.358250,0.213140,0.119555,False,True,0.119555,21,2,0.012927,0.008858,0.867925,0.830189,0.041778
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.397702,0.220902,0.240566,True,True,0.240566,7,2,0.004012,0.000852,0.962264,1.000000,0.051626
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.287001,0.159194,0.239557,True,True,0.318733,5,3,0.003462,0.000661,0.981132,0.981132,0.044948
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.369828,0.258098,0.208298,True,True,0.208298,6,2,0.007938,0.002183,0.981132,1.000000,0.069061
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.320124,0.186566,0.223979,True,True,0.223979,6,2,0.002913,0.000419,0.981132,0.943396,0.048190
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.415221,0.242476,0.143174,False,True,0.143174,23,2,0.005088,0.000974,0.962264,0.981132,0.058923
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.375697,0.194858,0.174257,True,True,0.174257,16,2,0.003702,0.000635,0.943396,1.000000,0.048222
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.335502,0.188199,0.250781,True,True,0.250781,9,2,0.004620,0.001986,0.962264,0.943396,0.048220
+Higher Incentives a,Higher Incentives b,Higher Incentives a,0.367108,0.224745,0.219749,True,True,0.219749,8,2,0.004143,0.000730,0.981132,1.000000,0.053168
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.377673,0.232968,0.242226,True,True,0.242226,6,2,0.003232,0.000276,0.962264,0.962264,0.058610
+Fun Workouts Encouraged,Rigidity Rewarded a,Rigidity Rewarded a,0.322310,0.183925,0.088828,True,True,0.318472,30,2,0.003855,0.001842,0.962264,0.962264,0.045732
+Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.302880,0.156218,0.213522,True,True,0.330090,8,2,0.003928,0.002061,0.981132,0.905660,0.034498
+Exercise Social Norms Shared (Low),Rigidity Rewarded a,Planning Revision Encouraged,0.248721,0.126486,0.099508,True,True,0.114057,40,2,0.004518,0.004693,1.000000,0.886792,0.033879
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.330266,0.167017,0.251328,True,True,0.251328,8,0,0.006681,0.003968,0.924528,0.924528,0.039211
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.423064,0.222991,0.196970,False,True,0.196970,10,1,0.002779,0.000456,0.962264,0.981132,0.049842
+Free Audiobook Provided,Higher Incentives a,Free Audiobook Provided,0.343819,0.179326,0.122153,False,True,0.122153,27,2,0.005450,0.002445,0.924528,0.943396,0.036312
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.318348,0.172940,0.315230,True,True,0.315230,4,1,0.009936,0.006061,0.905660,0.943396,0.050037
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.414522,0.267664,0.231672,True,True,0.231672,5,2,0.006060,0.000724,0.943396,0.981132,0.066414
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.349415,0.179432,0.290735,True,True,0.290735,6,1,0.010432,0.007465,0.905660,0.886792,0.053832
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.305621,0.159718,0.299515,True,True,0.299515,2,2,0.002640,0.001474,1.000000,0.981132,0.035892
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.355857,0.210835,0.280845,True,True,0.280845,4,2,0.005679,0.001621,0.962264,0.943396,0.049929
+Exercise Encouraged with Typed Pledge,Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,0.427517,0.192614,0.115278,False,True,0.115278,26,2,0.004431,0.002290,0.962264,0.943396,0.035672
+Free Audiobook Provided,Rigidity Rewarded a,Free Audiobook Provided,0.362842,0.220096,0.089407,False,True,0.089407,26,2,0.008304,0.004429,0.924528,0.924528,0.048309
+Values Affirmation,Rigidity Rewarded a,Values Affirmation,0.326409,0.203763,0.104666,False,True,0.104666,28,3,0.004312,0.000932,0.943396,0.962264,0.052985
+Fun Workouts Encouraged,Rigidity Rewarded a,Choice of Gain- or Loss-Framed Micro-Incentives,0.312770,0.173994,0.088650,True,True,0.130611,36,2,0.004406,0.001387,0.981132,0.962264,0.044028
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.268276,0.161912,0.324261,True,True,0.324261,3,4,0.000622,0.000438,0.962264,0.962264,0.043280
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.336799,0.209150,0.253759,True,True,0.253759,5,2,0.005746,0.001191,0.943396,0.962264,0.057975
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.298634,0.147287,0.333514,True,False,0.333514,3,3,0.004914,0.005352,0.981132,0.849057,0.020452
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.324270,0.181409,0.331064,True,True,0.331064,2,2,0.004259,0.002040,0.962264,0.981132,0.045623
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.318799,0.144002,0.258684,True,True,0.258684,6,2,0.005022,0.003714,0.981132,0.924528,0.029399
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.360189,0.186580,0.197027,True,True,0.197027,12,2,0.005575,0.002103,0.962264,0.962264,0.048682
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.367844,0.187543,0.236553,True,True,0.236553,10,1,0.007239,0.003263,0.943396,0.905660,0.047846
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.356370,0.179898,0.258190,True,True,0.258190,4,3,0.002565,0.001378,0.962264,0.962264,0.035544
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.362350,0.187406,0.269115,True,True,0.269115,6,2,0.006299,0.003687,0.943396,0.924528,0.048893
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.299858,0.166102,0.296236,True,True,0.296236,4,3,0.001341,0.000658,0.981132,0.943396,0.038676
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.324349,0.183870,0.286269,True,True,0.286269,3,2,0.005424,0.001801,0.943396,0.981132,0.053162
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.427626,0.242433,0.205733,False,True,0.205733,13,1,0.008006,0.003032,0.905660,0.924528,0.062223
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.418221,0.229735,0.201713,False,True,0.201713,14,2,0.006569,0.002640,0.905660,0.962264,0.059109
+Fun Workouts Encouraged,Rigidity Rewarded a,Higher Incentives a,0.340668,0.210731,0.031589,False,True,0.262624,38,2,0.007186,0.003901,0.924528,0.962264,0.052045
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.335719,0.198789,0.184479,True,True,0.274633,13,2,0.005360,0.000752,0.943396,0.962264,0.060418
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.326041,0.198632,0.203763,True,True,0.203763,9,1,0.009281,0.003894,0.905660,0.924528,0.058585
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.293589,0.149547,0.259753,True,True,0.259753,4,2,0.003795,0.003039,0.962264,0.924528,0.025942
+Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.345651,0.143258,0.203007,True,True,0.278470,13,3,0.003098,0.002450,0.981132,0.905660,0.019818
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.350761,0.197028,0.251742,True,True,0.251742,6,1,0.006206,0.002993,0.924528,0.905660,0.053215
+Exercise Fun Facts Shared,Rigidity Rewarded a,Exercise Fun Facts Shared,0.306150,0.182403,-0.019847,False,False,-0.019847,51,3,0.003729,0.000865,0.962264,0.924528,0.047645
+Free Audiobook Provided,Rigidity Rewarded a,Free Audiobook Provided,0.354213,0.246880,0.108723,False,True,0.108723,28,3,0.008464,0.003103,0.905660,0.981132,0.069101
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.325322,0.194661,0.313136,True,True,0.313136,3,2,0.003749,0.000627,1.000000,0.981132,0.051713
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.360781,0.221183,0.281397,True,True,0.281397,3,2,0.003936,-0.000177,0.962264,1.000000,0.064080
+Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.346440,0.228703,0.181312,True,True,0.249661,17,1,0.010178,0.004250,0.905660,0.924528,0.072395
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Choice of Gain- or Loss-Framed Micro-Incentives,0.351910,0.175592,0.281229,True,True,0.108131,3,2,0.002817,0.002462,0.981132,0.905660,0.032835
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.329875,0.148825,0.211801,True,True,0.211801,14,1,0.007736,0.004789,0.962264,0.886792,0.038225
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.427876,0.239690,0.203115,False,True,0.203115,8,2,0.005507,0.002597,0.905660,0.924528,0.050144
+Fun Workouts Encouraged,Higher Incentives a,Rigidity Rewarded a,0.381097,0.155429,0.004261,False,True,0.319312,53,2,0.010725,0.006062,0.849057,0.924528,0.043960
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.323042,0.138003,0.277444,True,True,0.277444,5,1,0.006992,0.006308,0.943396,0.830189,0.005348
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.420384,0.238906,0.223195,True,True,0.223195,5,2,0.004059,0.000000,0.981132,0.981132,0.057668
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.379286,0.170646,0.230147,True,True,0.230147,8,1,0.005684,0.002595,0.943396,0.943396,0.033840
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.315223,0.163026,0.239513,True,True,0.308083,9,2,0.005422,0.003203,0.962264,0.943396,0.039741
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.324466,0.178113,0.327724,True,True,0.327724,1,2,0.003446,0.001315,0.943396,0.962264,0.046800
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.346633,0.205471,0.297562,True,True,0.297562,4,1,0.008357,0.003891,0.924528,0.943396,0.050170
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.306982,0.142120,0.226746,True,True,0.226746,11,3,0.004908,0.003221,0.924528,0.905660,0.032360
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.381946,0.214756,0.206905,True,True,0.206905,10,3,0.004822,0.001226,0.943396,0.962264,0.046660
+Higher Incentives a,Fun Workouts Encouraged,Higher Incentives a,0.317843,0.170026,0.268674,True,True,0.268674,8,1,0.009012,0.005730,0.905660,0.886792,0.052192
+Free Audiobook Provided,Higher Incentives a,Rigidity Rewarded a,0.337197,0.204542,0.122214,False,True,0.286445,20,2,0.006740,0.005164,0.886792,0.886792,0.040961
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.445834,0.262536,0.207433,False,True,0.207433,8,2,0.004064,0.000669,0.962264,0.981132,0.057130
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.346853,0.207306,0.280953,True,True,0.280953,6,1,0.013675,0.008433,0.830189,0.830189,0.064396
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Bonus for Returning after Missed Workouts b,0.346149,0.206078,0.221191,True,True,0.009748,7,1,0.008492,0.004125,0.943396,0.905660,0.051968
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.391734,0.212466,0.236913,True,True,0.223105,9,1,0.002979,0.000317,0.962264,1.000000,0.054438
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.371351,0.239777,0.207442,True,True,0.207442,11,2,0.004640,0.000059,0.981132,1.000000,0.063661
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.334184,0.231365,0.241358,True,True,0.241358,3,3,0.006076,0.001236,0.981132,0.962264,0.065344
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.416108,0.262321,0.175315,False,True,0.175315,18,1,0.007289,0.002265,0.867925,0.943396,0.068966
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.360122,0.216984,0.242678,True,True,0.242678,3,2,0.004891,0.002323,0.962264,0.962264,0.046376
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.341514,0.200871,0.251125,True,True,0.251125,3,2,0.002163,-0.000404,0.962264,0.962264,0.049227
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.351146,0.177902,0.271396,True,True,0.271396,5,3,0.005607,0.002421,0.924528,0.962264,0.040459
+Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,Loss-Framed Micro-Incentives,0.356537,0.220366,0.191723,True,True,0.191723,14,2,0.006553,0.001493,0.943396,0.962264,0.059910
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.371499,0.202149,0.204534,True,True,0.204534,12,1,0.005352,0.002123,0.981132,0.924528,0.047757
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.329504,0.193792,0.300943,True,True,0.300943,3,1,0.006918,0.003168,0.943396,0.924528,0.044102
+Rigidity Rewarded a,Asked Questions about Workouts,Rigidity Rewarded a,0.394093,0.255553,0.238044,True,True,0.238044,6,2,0.004301,0.000059,0.981132,0.981132,0.066687
+Loss-Framed Micro-Incentives,Higher Incentives a,Free Audiobook Provided,0.268095,0.112094,0.303659,True,False,0.197734,4,3,0.006606,0.007208,0.924528,0.849057,0.018675
+Rigidity Rewarded a,Rigidity Rewarded a,Choice of Gain- or Loss-Framed Micro-Incentives,0.301760,0.194685,0.323671,True,True,0.127733,1,3,0.005891,0.002142,0.943396,0.981132,0.055381
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.383799,0.234937,0.258615,True,True,0.258615,5,4,0.004209,0.000584,0.905660,0.981132,0.058712
+Loss-Framed Micro-Incentives,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.339095,0.182165,0.152963,True,True,0.224748,19,2,0.002922,-0.000294,0.981132,1.000000,0.048617
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.339142,0.183389,0.286546,True,True,0.286546,4,3,0.001848,0.000496,1.000000,1.000000,0.043419
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.297394,0.169239,0.282196,True,True,0.282196,3,2,-0.000226,-0.000879,0.981132,0.981132,0.046583
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.373070,0.174446,0.249884,True,True,0.249884,7,1,0.004780,0.001960,0.962264,0.981132,0.038324
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.430977,0.232889,0.209071,False,True,0.209071,13,2,0.006711,0.002188,0.924528,0.943396,0.055581
+Asked Questions about Workouts,Rigidity Rewarded a,Rigidity Rewarded a,0.275091,0.135097,0.140398,True,True,0.370840,28,3,0.007178,0.004244,0.943396,0.886792,0.037614
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Rigidity Rewarded a,0.293046,0.155339,0.256890,True,True,0.307756,6,2,0.004697,0.002255,0.981132,0.962264,0.041204
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.362628,0.200778,0.211696,True,True,0.211696,7,1,0.005730,0.002084,0.924528,0.905660,0.058834
+Rigidity Rewarded a,Values Affirmation,Rigidity Rewarded a,0.379732,0.209929,0.234435,True,True,0.234435,4,2,0.003633,0.001116,0.924528,0.924528,0.044229
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.391004,0.261853,0.224338,True,True,0.224338,5,3,0.004890,0.000347,0.962264,0.943396,0.067682
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.270548,0.100012,0.383961,True,False,0.383961,3,3,0.013914,0.014095,0.811321,0.716981,0.028989
+Higher Incentives b,Rigidity Rewarded a,Higher Incentives b,0.343702,0.192227,0.107251,False,True,0.107251,32,1,0.005702,0.002428,0.943396,0.962264,0.044537
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.323844,0.175610,0.267336,True,True,0.267336,8,1,0.003907,0.001978,0.981132,0.962264,0.041498
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.304059,0.177377,0.309327,True,True,0.309327,1,3,0.003626,0.001397,1.000000,1.000000,0.041896
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.300358,0.181174,0.277798,True,True,0.277798,6,2,0.006590,0.002190,0.943396,0.962264,0.047060
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.286816,0.148564,0.248288,True,True,0.248288,7,3,0.004519,0.002764,0.943396,0.924528,0.037221
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.322444,0.192482,0.306530,True,True,0.306530,2,2,0.008304,0.003923,0.886792,0.924528,0.056294
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.353358,0.231994,0.275232,True,True,0.275232,1,3,0.004992,0.000680,0.943396,0.962264,0.064315
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.374385,0.245501,0.200870,True,True,0.200870,9,3,0.006046,0.002402,0.943396,0.981132,0.057977
+Rigidity Rewarded a,Free Audiobook Provided,Higher Incentives a,0.353040,0.201416,0.277349,True,True,0.244640,4,1,0.007584,0.002884,0.924528,0.943396,0.051261
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.285741,0.160742,0.349569,True,False,0.349569,1,3,0.004380,0.002587,0.981132,0.924528,0.043954
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.437459,0.259296,0.193512,False,True,0.193512,8,1,0.004275,0.000144,0.962264,0.962264,0.063224
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.312165,0.172456,0.211779,True,True,0.211779,9,2,0.004493,0.001240,0.981132,0.943396,0.047122
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.343494,0.204676,0.243316,True,True,0.243316,4,3,0.002073,0.000606,0.962264,1.000000,0.042467
+Loss-Framed Micro-Incentives,Higher Incentives a,Loss-Framed Micro-Incentives,0.369709,0.210188,0.171080,True,True,0.171080,20,1,0.006371,0.002271,0.981132,0.943396,0.061752
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.376963,0.196329,0.188977,True,True,0.239833,18,0,0.005636,0.002403,0.943396,0.962264,0.050402
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.368690,0.215809,0.254878,True,True,0.254878,4,2,0.003477,0.000611,0.962264,0.981132,0.047815
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.326797,0.185617,0.195878,True,True,0.269092,9,3,0.001498,-0.000700,1.000000,1.000000,0.046497
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Rigidity Rewarded a,0.320195,0.207877,0.220727,True,True,0.298109,10,2,0.007298,0.001682,0.886792,1.000000,0.067434
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.331001,0.210727,0.303550,True,True,0.303550,2,2,0.004142,0.000859,0.924528,0.962264,0.053267
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.385261,0.190199,0.203018,True,True,0.203018,12,2,0.006636,0.003512,0.943396,0.924528,0.042949
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.417036,0.236794,0.218133,True,True,0.218133,9,1,0.004256,0.000787,0.962264,1.000000,0.054108
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.331562,0.203496,0.263983,True,True,0.263983,3,3,0.000953,-0.000883,1.000000,1.000000,0.049670
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.439730,0.279982,0.188778,False,True,0.188778,9,1,0.005165,0.001112,0.962264,0.981132,0.061930
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.276662,0.164970,0.310339,True,True,0.310339,5,3,0.008862,0.005399,0.924528,0.867925,0.057359
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.348980,0.204753,0.265959,True,True,0.265959,5,3,0.003414,0.000060,0.981132,0.981132,0.055101
+Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.340307,0.180777,0.210537,True,True,0.289648,17,2,0.005439,0.002527,0.962264,0.962264,0.051485
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.340779,0.171066,0.292016,True,True,0.292016,4,3,0.000321,-0.000227,1.000000,0.962264,0.036964
+Higher Incentives b,Rigidity Rewarded a,Higher Incentives b,0.354044,0.234232,0.119253,False,True,0.119253,22,2,0.009389,0.004662,0.886792,0.905660,0.057330
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.336368,0.184239,0.242801,True,True,0.242801,7,1,0.003861,0.001899,0.943396,0.924528,0.040323
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.338370,0.176489,0.294114,True,True,0.294114,4,4,0.001729,0.000300,0.962264,0.981132,0.046671
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.307403,0.150663,0.311592,True,True,0.311592,5,2,0.005151,0.003128,0.943396,0.867925,0.039549
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.360661,0.209657,0.269953,True,True,0.269953,4,2,0.001642,-0.001181,0.981132,1.000000,0.052691
+Rigidity Rewarded a,Exercise Social Norms Shared (High and Increasing),Rigidity Rewarded a,0.390095,0.255972,0.253314,True,True,0.253314,3,2,0.008184,0.002407,0.943396,0.943396,0.066325
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.290851,0.168702,0.341811,True,False,0.341811,2,2,0.005185,0.002790,0.943396,0.905660,0.036617
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.417383,0.218203,0.102576,False,True,0.102576,28,2,0.006042,0.002184,0.943396,0.962264,0.049542
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.365192,0.186617,0.254965,True,True,0.254965,5,4,0.004398,0.001769,0.981132,0.943396,0.038563
+Exercise Encouraged with Typed Pledge,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.318098,0.172826,0.231109,True,True,0.313302,9,2,0.003267,0.000844,0.981132,0.962264,0.046390
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.321559,0.174514,0.269920,True,True,0.269920,6,0,0.006303,0.004177,0.905660,0.905660,0.034958
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.349213,0.192910,0.264072,True,True,0.264072,4,3,0.007473,0.003459,0.905660,0.943396,0.050615
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.317584,0.199716,0.271378,True,True,0.271378,3,3,0.003974,0.000545,0.981132,0.943396,0.052673
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.410139,0.232620,0.207402,True,True,0.207402,9,1,0.010159,0.005370,0.886792,0.905660,0.047490
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.423087,0.243892,0.201910,False,True,0.201910,10,0,0.007294,0.002819,0.924528,0.924528,0.056793
+Rigidity Rewarded a,Free Audiobook Provided,Higher Incentives a,0.355526,0.188906,0.263217,True,True,0.238233,2,2,0.004736,0.002220,0.924528,0.924528,0.036396
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.316790,0.155046,0.207822,True,True,0.220287,12,1,0.005784,0.002915,0.943396,0.924528,0.037635
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.360508,0.173278,0.223696,True,True,0.223696,11,1,0.008799,0.004569,0.924528,0.905660,0.042247
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.427851,0.237392,0.131267,False,True,0.131267,23,2,0.007810,0.003497,0.905660,0.943396,0.048892
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.343382,0.148190,0.285591,True,True,0.285591,4,2,0.004811,0.003900,0.924528,0.905660,0.029837
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.335533,0.165650,0.277785,True,True,0.277785,5,3,0.002200,0.001006,0.981132,0.981132,0.037456
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.433595,0.236832,0.206236,False,True,0.206236,9,1,0.009607,0.004968,0.867925,0.867925,0.049395
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.297319,0.151065,0.246388,True,True,0.246388,6,3,0.004526,0.002561,0.943396,0.943396,0.036512
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.385713,0.217693,0.156813,False,True,0.225544,20,1,0.003562,-0.000479,0.962264,0.981132,0.057982
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.404025,0.236548,0.232281,True,True,0.232281,6,1,0.006817,0.002267,0.981132,0.962264,0.052129
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.413919,0.261787,0.174280,False,True,0.174280,19,1,0.005941,0.001002,0.943396,1.000000,0.067810
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.381503,0.193237,0.207072,True,True,0.207072,12,1,0.004665,0.002123,0.981132,0.924528,0.040282
+Free Audiobook Provided,Rigidity Rewarded a,Free Audiobook Provided,0.294817,0.168087,0.176042,True,True,0.176042,17,2,0.009124,0.005264,0.867925,0.924528,0.039872
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Rigidity Rewarded a,0.316662,0.179671,0.215798,True,True,0.331968,10,1,0.007484,0.003555,0.943396,0.924528,0.049273
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Free Audiobook Provided,0.336968,0.210643,0.195580,True,True,0.126634,7,2,0.006453,0.002463,0.943396,0.943396,0.055126
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.393846,0.248586,0.254172,True,True,0.254172,4,2,0.007408,0.003032,0.962264,0.962264,0.058868
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.333630,0.199956,0.295248,True,True,0.295248,4,1,0.009334,0.005144,0.924528,0.905660,0.045942
+Asked Questions about Workouts,Rigidity Rewarded a,Asked Questions about Workouts,0.368872,0.213283,0.038337,False,True,0.038337,44,2,0.006381,0.002214,0.943396,0.962264,0.048961
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.417561,0.282900,0.223090,True,True,0.223090,4,3,0.006931,0.001813,0.943396,0.962264,0.070909
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.402398,0.249862,0.219596,True,True,0.219596,7,1,0.009422,0.004111,0.924528,0.905660,0.059536
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.370026,0.199351,0.270453,True,True,0.270453,4,3,0.000889,-0.001007,1.000000,0.981132,0.050579
+Higher Incentives a,Loss-Framed Micro-Incentives,Higher Incentives a,0.344727,0.180406,0.254216,True,True,0.254216,5,3,0.002114,0.001249,1.000000,0.943396,0.036095
+Higher Incentives b,Rigidity Rewarded a,Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt,0.295016,0.175148,0.158947,True,True,0.086882,18,2,0.009021,0.006106,0.924528,0.905660,0.034795
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.344238,0.203231,0.283343,True,True,0.283343,2,3,0.002320,0.000126,0.981132,0.962264,0.047007
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.335251,0.193320,0.308585,True,True,0.308585,2,2,0.005429,0.001853,0.962264,0.943396,0.048478
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.318095,0.204924,0.274320,True,True,0.274320,4,2,0.006528,0.001808,0.924528,0.981132,0.056910
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.354605,0.208262,0.225713,True,True,0.225713,8,2,0.005499,0.001673,0.962264,0.943396,0.050126
+Exercise Encouraged with Typed Pledge,Loss-Framed Micro-Incentives,Choice of Gain- or Loss-Framed Micro-Incentives,0.329182,0.215251,0.219225,True,True,0.100641,6,1,0.004209,0.000999,0.962264,0.981132,0.059753
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.323446,0.182055,0.304213,True,True,0.304213,3,2,0.004928,0.002367,0.962264,0.943396,0.048643
+Bonus for Consistent Exercise Schedule,Free Audiobook Provided,Bonus for Consistent Exercise Schedule,0.317431,0.177236,0.018415,False,True,0.018415,49,2,0.005003,0.002566,0.924528,0.962264,0.047266
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.371429,0.216391,0.245965,True,True,0.245965,6,1,0.006237,0.003134,0.943396,0.924528,0.047622
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.381139,0.216978,0.221703,True,True,0.221703,6,1,0.004010,0.001404,0.962264,0.981132,0.047937
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.402428,0.228580,0.213391,True,True,0.213391,12,1,0.006182,0.001814,0.962264,0.981132,0.056751
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.387816,0.255057,0.249445,True,True,0.249445,3,2,0.008041,0.003074,0.943396,0.981132,0.062975
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.291776,0.153067,0.335390,True,False,0.335390,1,4,0.002025,0.001106,0.981132,0.981132,0.042248
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.348086,0.192166,0.296735,True,True,0.296735,3,2,0.003786,0.000902,0.962264,0.981132,0.046308
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.313920,0.190312,0.278174,True,True,0.278174,4,1,0.009572,0.006168,0.849057,0.905660,0.058421
+Rigidity Rewarded a,Rigidity Rewarded a,Higher Incentives b,0.292439,0.189329,0.341211,True,True,0.172816,1,2,0.007397,0.002966,0.924528,0.981132,0.065296
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.324294,0.199630,0.274173,True,True,0.274173,6,2,0.006081,0.002444,0.943396,0.962264,0.051250
+Loss-Framed Micro-Incentives,Higher Incentives a,Rigidity Rewarded a,0.348455,0.174845,0.170322,True,True,0.282048,20,3,0.003114,0.000971,0.981132,0.981132,0.039363
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.320807,0.203065,0.269105,True,True,0.269105,4,2,0.003686,0.000045,0.962264,1.000000,0.059438
+Loss-Framed Micro-Incentives,Higher Incentives a,Rigidity Rewarded a,0.353087,0.141370,0.160551,True,True,0.286815,23,2,0.007213,0.005093,0.924528,0.905660,0.037221
+Higher Incentives b,Rigidity Rewarded a,Higher Incentives b,0.310167,0.191418,0.155338,True,True,0.155338,26,3,0.004514,0.001242,0.943396,0.962264,0.054867
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.351569,0.213467,0.276803,True,True,0.276803,3,2,0.007485,0.002628,0.905660,0.981132,0.062461
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.366259,0.194420,0.198710,True,True,0.198710,13,2,0.005235,0.002283,0.924528,0.962264,0.046405
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.297520,0.161562,0.305945,True,True,0.305945,3,1,0.006229,0.003356,0.905660,0.943396,0.034592
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Fitness Questionnaire,0.289238,0.151535,0.246521,True,True,0.020029,10,3,0.005837,0.003095,0.962264,0.943396,0.039110
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.376849,0.179278,0.204944,True,True,0.204944,11,2,0.003422,0.002768,0.962264,0.924528,0.032277
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.325544,0.188031,0.257546,True,True,0.257546,6,1,0.006381,0.002818,0.924528,0.905660,0.047893
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.286687,0.125251,0.358060,True,False,0.358060,2,2,0.003759,0.004008,0.981132,0.886792,0.018745
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives b,0.315525,0.181574,0.215774,True,True,0.172060,7,3,0.002734,0.001042,0.981132,0.962264,0.044501
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.322313,0.172953,0.279868,True,True,0.279868,6,1,0.004019,0.002758,0.924528,0.886792,0.040732
+Loss-Framed Micro-Incentives,Higher Incentives b,Free Audiobook Provided,0.319248,0.153159,0.184607,True,True,0.132696,11,1,0.004722,0.002264,0.924528,0.886792,0.028362
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.301654,0.150387,0.287262,True,True,0.287262,4,2,0.005061,0.003544,0.962264,0.924528,0.033996
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.327426,0.197435,0.266168,True,True,0.266168,5,3,0.004837,0.001624,0.962264,0.962264,0.054009
+Fun Workouts Encouraged,Higher Incentives b,Rigidity Rewarded a,0.376129,0.235683,0.017228,False,False,0.258279,45,2,0.012422,0.006352,0.849057,0.905660,0.063574
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.352791,0.246448,0.237635,True,True,0.237635,7,1,0.006794,0.001932,0.924528,0.943396,0.067915
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.317699,0.135741,0.224799,True,True,0.224799,9,1,0.002756,0.002601,0.981132,0.905660,0.019826
+Values Affirmation,Higher Incentives a,Values Affirmation,0.380357,0.194401,0.031224,False,True,0.031224,43,1,0.010078,0.005349,0.905660,0.905660,0.040665
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.356527,0.189842,0.185240,True,True,0.185240,13,1,0.005410,0.001812,0.981132,0.962264,0.045861
+Loss-Framed Micro-Incentives,Higher Incentives a,Loss-Framed Micro-Incentives,0.386092,0.227703,0.137350,False,True,0.137350,18,2,0.004211,-0.000431,0.962264,0.981132,0.059283
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.331522,0.178440,0.259312,True,True,0.295298,5,2,0.005899,0.002608,0.943396,0.943396,0.039859
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.295248,0.151118,0.332203,True,False,0.332203,2,2,0.004066,0.002246,0.924528,0.905660,0.031464
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.340561,0.221021,0.285036,True,True,0.285036,1,2,0.005577,0.001289,0.943396,0.962264,0.059691
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.393064,0.229801,0.240405,True,True,0.240405,6,2,0.004039,0.000417,0.981132,0.981132,0.054916
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.331248,0.158912,0.254766,True,True,0.254766,6,3,0.002453,0.001889,0.981132,0.924528,0.032050
+Higher Incentives a,Values Affirmation,Higher Incentives a,0.374465,0.234898,0.221874,True,True,0.221874,6,1,0.007219,0.002751,0.943396,0.924528,0.054772
+Higher Incentives a,Loss-Framed Micro-Incentives,Higher Incentives a,0.318307,0.189385,0.269318,True,True,0.269318,3,2,0.004185,0.001166,0.981132,0.962264,0.051757
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Choice of Gain- or Loss-Framed Micro-Incentives,0.304631,0.183790,0.333936,True,True,0.136999,3,1,0.010411,0.006793,0.943396,0.886792,0.059490
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Free Audiobook Provided,0.331122,0.184368,0.223351,True,True,0.149240,7,3,0.004135,0.000667,0.981132,0.943396,0.049321
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.318234,0.132879,0.233010,True,True,0.233010,11,0,0.005822,0.004631,0.981132,0.867925,0.020240
+Rigidity Rewarded a,Values Affirmation,Higher Incentives a,0.324482,0.171008,0.301200,True,True,0.277695,3,4,0.006746,0.003813,0.924528,0.943396,0.037966
+Loss-Framed Micro-Incentives,Higher Incentives b,Loss-Framed Micro-Incentives,0.330537,0.190587,0.205202,True,True,0.205202,9,3,0.005689,0.002669,0.943396,0.962264,0.044300
+Fun Workouts Encouraged,Loss-Framed Micro-Incentives,Free Audiobook Provided,0.343810,0.197373,0.043942,False,True,0.126271,48,2,0.005419,0.000643,0.943396,1.000000,0.058397
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.376869,0.206066,0.223515,True,True,0.223515,5,2,0.004566,0.001440,0.943396,0.943396,0.047119
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.316447,0.190945,0.239591,True,True,0.275887,7,2,0.005722,0.002090,0.962264,0.962264,0.051069
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.335695,0.200539,0.184453,True,True,0.264105,10,3,0.003326,0.000040,0.981132,0.981132,0.051097
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.348304,0.180822,0.228891,True,True,0.228891,6,2,0.001342,0.000170,0.962264,0.962264,0.042228
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Rigidity Rewarded a,0.408872,0.216105,0.135367,False,True,0.244768,20,3,0.001961,-0.000700,0.981132,1.000000,0.049825
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.358948,0.179367,0.234069,True,True,0.234069,8,2,0.006353,0.003929,0.962264,0.924528,0.042899
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.356430,0.219267,0.284204,True,True,0.284204,3,3,0.002935,-0.000791,0.962264,1.000000,0.058622
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.319311,0.107405,0.327877,True,False,0.327877,3,1,0.008627,0.006552,0.905660,0.830189,0.005542
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.351793,0.206169,0.285175,True,True,0.285175,3,2,0.004476,0.000882,0.981132,0.962264,0.060459
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.274612,0.172119,0.270966,True,True,0.324462,5,3,0.008548,0.003849,0.905660,0.943396,0.057858
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.318252,0.149649,0.229548,True,True,0.272748,6,2,0.002575,0.001800,0.962264,0.962264,0.033568
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.332597,0.185165,0.290100,True,True,0.290100,4,3,0.006060,0.003120,0.962264,0.924528,0.048556
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.328127,0.204047,0.264904,True,True,0.264904,3,2,0.002592,0.000696,0.981132,0.962264,0.050800
+Fun Workouts Encouraged,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.310529,0.140538,0.089872,True,True,0.242988,37,3,0.005360,0.004012,0.962264,0.924528,0.030195
+Asked Questions about Workouts,Higher Incentives a,Higher Incentives b,0.293964,0.150092,0.110393,True,True,0.213737,33,1,0.009044,0.005681,0.924528,0.886792,0.046920
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.340595,0.199894,0.237371,True,True,0.237371,9,1,0.008485,0.003826,0.886792,0.905660,0.053176
+Rigidity Rewarded a,Bonus for Returning after Missed Workouts b,Rigidity Rewarded a,0.331982,0.183773,0.294758,True,True,0.294758,7,1,0.015561,0.010239,0.849057,0.867925,0.058180
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.324133,0.177287,0.255529,True,True,0.255529,5,3,0.001044,-0.000338,1.000000,1.000000,0.043059
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.363963,0.165139,0.274816,True,True,0.274816,4,3,0.003570,0.002089,0.981132,0.962264,0.031923
+Free Audiobook Provided,Rigidity Rewarded a,Free Audiobook Provided,0.292518,0.163258,0.171171,True,True,0.171171,17,3,0.002902,0.001383,0.962264,0.943396,0.037009
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.393728,0.191926,0.246637,True,True,0.246637,8,2,0.005304,0.003017,0.962264,0.943396,0.044611
+Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt,Rigidity Rewarded a,Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt,0.275684,0.173239,0.096272,True,True,0.096272,38,1,0.003430,0.000988,1.000000,0.962264,0.051213
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.289421,0.160455,0.258367,True,True,0.268628,5,2,0.002075,0.001312,1.000000,0.943396,0.032179
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.357728,0.199179,0.268243,True,True,0.268243,3,3,0.001945,0.000001,1.000000,0.962264,0.044389
+Values Affirmation,Rigidity Rewarded a,Higher Incentives a,0.327131,0.185398,0.073952,False,True,0.290551,38,3,0.005164,0.001544,0.924528,0.981132,0.045685
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.436439,0.247316,0.178737,False,True,0.178737,21,1,0.005914,0.001288,0.943396,0.981132,0.061577
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.301926,0.125317,0.320057,True,False,0.320057,3,3,0.002471,0.003942,0.962264,0.867925,0.017839
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.340626,0.212590,0.283063,True,True,0.283063,2,3,0.005649,0.003564,0.962264,0.962264,0.043428
+Rigidity Rewarded a,Planning Revision Encouraged,Rigidity Rewarded a,0.369022,0.152684,0.267895,True,True,0.267895,5,3,0.003849,0.003330,0.962264,0.886792,0.021879
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.314970,0.161834,0.311863,True,True,0.311863,2,3,0.003500,0.001855,0.981132,0.924528,0.041726
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.362700,0.184582,0.258063,True,True,0.258063,3,2,0.001978,0.001405,1.000000,0.924528,0.038852
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.308040,0.165723,0.320138,True,True,0.320138,4,2,0.008362,0.005375,0.924528,0.905660,0.046121
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Rigidity Rewarded a,0.301120,0.176291,0.215388,True,True,0.335689,9,1,0.003766,0.000289,0.943396,0.962264,0.049680
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.370900,0.231023,0.263886,True,True,0.263886,3,3,0.006933,0.001776,0.962264,0.962264,0.059425
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.363756,0.234660,0.178788,True,True,0.254405,17,0,0.009548,0.003130,0.905660,0.962264,0.074103
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.402289,0.222833,0.130923,False,True,0.130923,22,2,0.005763,0.001270,0.943396,0.981132,0.054823
+Exercise Encouraged with Typed Pledge,Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,0.338007,0.183241,0.232220,True,True,0.232220,7,2,0.003375,0.001553,0.981132,0.962264,0.048108
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.342995,0.183648,0.280311,True,True,0.280311,3,3,0.000972,-0.000649,1.000000,0.981132,0.039200
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.332724,0.216728,0.217764,True,True,0.217764,8,2,0.010682,0.005526,0.905660,0.943396,0.060636
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.398186,0.226529,0.242949,True,True,0.242949,4,2,0.003847,0.000528,0.981132,0.981132,0.051412
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.281401,0.135910,0.364772,True,False,0.364772,1,2,0.002115,0.002810,1.000000,0.905660,0.029165
+Free Audiobook Provided,Rigidity Rewarded a,Free Audiobook Provided,0.339204,0.187678,0.137162,True,True,0.137162,23,2,0.005548,0.002292,0.981132,0.943396,0.046068
+Values Affirmation,Higher Incentives a,Rigidity Rewarded a,0.351206,0.209217,0.046570,False,True,0.259083,42,2,0.005561,0.001638,0.962264,1.000000,0.053973
+Fun Workouts Encouraged,Rigidity Rewarded a,Exercise Fun Facts Shared,0.287069,0.163497,0.115632,True,True,0.053961,28,3,0.002336,0.000840,0.962264,0.962264,0.041334
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.354120,0.181958,0.272764,True,True,0.272764,4,3,0.005109,0.002822,0.962264,0.924528,0.036254
+Exercise Encouraged with Typed Pledge,Gain-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,0.358840,0.201509,0.187625,True,True,0.187625,12,3,0.004184,0.001026,0.962264,0.962264,0.049621
+Exercise Encouraged with Typed Pledge,Higher Incentives b,Higher Incentives a,0.316975,0.176973,0.208409,True,True,0.284410,13,2,0.005434,0.002003,0.924528,0.962264,0.053525
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.341286,0.203299,0.275933,True,True,0.275933,3,2,0.005549,0.001713,0.943396,0.962264,0.046850
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.369188,0.226718,0.269685,True,True,0.269685,3,4,0.003750,0.000174,0.943396,0.943396,0.055616
+Values Affirmation,Higher Incentives a,Values Affirmation,0.315285,0.167928,0.086641,False,True,0.086641,31,3,0.002188,0.001446,0.962264,0.943396,0.033858
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.324989,0.171050,0.320039,True,True,0.320039,2,3,0.003214,0.001777,0.943396,0.924528,0.038265
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.357334,0.228797,0.265398,True,True,0.265398,2,3,0.006296,0.003170,0.943396,0.905660,0.051768
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.351233,0.219735,0.248714,True,True,0.248714,2,3,0.006066,0.002176,0.943396,0.943396,0.052606
+Rigidity Rewarded a,Values Affirmation,Rigidity Rewarded a,0.319006,0.169352,0.308758,True,True,0.308758,3,3,0.006882,0.004407,0.924528,0.886792,0.051156
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Values Affirmation,0.266086,0.158164,0.302345,True,True,0.163632,4,2,0.006093,0.003062,0.924528,0.943396,0.047106
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.285897,0.127148,0.338943,True,False,0.338943,3,1,0.002429,0.003479,0.981132,0.886792,0.013464
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.284668,0.133352,0.292850,True,True,0.315821,5,3,0.004931,0.004499,0.962264,0.905660,0.035508
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.320840,0.163789,0.268379,True,True,0.268379,4,3,0.001307,0.001448,0.981132,0.962264,0.028893
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.387399,0.182962,0.208843,True,True,0.208843,8,2,0.006748,0.006275,0.962264,0.849057,0.024975
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.324537,0.158052,0.209137,True,True,0.209137,18,3,0.011129,0.006838,0.905660,0.849057,0.044476
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.376193,0.229071,0.178660,True,True,0.178660,9,3,0.004366,0.000828,0.962264,0.981132,0.055280
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.287077,0.156672,0.312161,True,True,0.312161,3,2,0.010459,0.007524,0.886792,0.867925,0.052325
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.360659,0.182608,0.287911,True,True,0.287911,5,2,0.004769,0.002469,0.962264,0.905660,0.043522
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Higher Incentives a,0.324941,0.171790,0.291882,True,True,0.282988,3,3,0.004297,0.002163,0.924528,0.962264,0.043127
+Higher Incentives a,Fun Workouts Encouraged,Higher Incentives a,0.343163,0.194699,0.236704,True,True,0.236704,9,2,0.007951,0.004461,0.886792,0.886792,0.053789
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Higher Incentives a,0.431718,0.256659,0.196694,False,True,0.174340,4,2,0.007295,0.003576,0.905660,0.924528,0.056428
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.389072,0.229033,0.253738,True,True,0.253738,5,2,0.005936,0.001218,0.905660,0.962264,0.061767
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.366778,0.222861,0.217378,True,True,0.217378,9,0,0.005884,0.002191,0.905660,0.962264,0.054654
+Rigidity Rewarded a,Higher Incentives a,Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt,0.331811,0.202008,0.295661,True,True,0.054943,2,2,0.003458,0.000733,0.981132,0.981132,0.050287
+Higher Incentives a,Gain-Framed Micro-Incentives,Higher Incentives a,0.379789,0.245308,0.231701,True,True,0.231701,9,2,0.008267,0.002416,0.924528,0.962264,0.070260
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.283148,0.148865,0.352095,True,False,0.352095,1,2,0.000622,0.000588,1.000000,0.943396,0.033718
+Gain-Framed Micro-Incentives,Loss-Framed Micro-Incentives,Gain-Framed Micro-Incentives,0.340133,0.191426,0.008083,False,True,0.008083,49,1,0.007100,0.002709,0.962264,0.962264,0.049947
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.336003,0.162557,0.264505,True,True,0.264505,4,2,0.003031,0.001370,0.943396,0.943396,0.034326
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.278426,0.126430,0.324877,True,False,0.324877,4,2,0.005065,0.005373,0.981132,0.867925,0.020710
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Free Audiobook Provided,0.331093,0.150896,0.289134,True,True,0.143715,5,2,0.003853,0.003369,0.981132,0.905660,0.018720
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.339592,0.212530,0.262802,True,True,0.262802,3,3,0.003019,0.000227,1.000000,0.981132,0.054475
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.291842,0.132445,0.315589,True,False,0.315589,3,3,0.001944,0.002702,0.981132,0.905660,0.028613
+Free Audiobook Provided,Higher Incentives a,Free Audiobook Provided,0.291676,0.141944,0.175783,True,True,0.175783,13,2,0.004029,0.002733,0.962264,0.905660,0.024602
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.354769,0.183994,0.229569,True,True,0.229569,12,1,0.006243,0.003744,0.981132,0.905660,0.048309
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.401729,0.255791,0.229788,True,True,0.229788,4,1,0.006260,0.000438,0.962264,0.962264,0.067594
+Rigidity Rewarded a,Free Audiobook Provided,Higher Incentives b,0.314877,0.184872,0.301107,True,True,0.154930,4,2,0.004991,0.001691,0.981132,0.943396,0.051227
+Rigidity Rewarded a,Higher Incentives a,Choice of Gain- or Loss-Framed Micro-Incentives,0.329887,0.198705,0.310795,True,True,0.115312,2,2,0.006326,0.002922,0.905660,0.962264,0.055941
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.373486,0.205683,0.261291,True,True,0.261291,3,1,0.002683,0.001136,1.000000,0.981132,0.042830
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Choice of Gain- or Loss-Framed Micro-Incentives,0.344250,0.170346,0.209766,True,True,0.138846,7,1,0.005627,0.003974,0.962264,0.905660,0.032198
+Rigidity Rewarded a,Higher Incentives a,Choice of Gain- or Loss-Framed Micro-Incentives,0.250411,0.119497,0.382502,True,False,0.191316,2,4,0.003466,0.004621,1.000000,0.867925,0.019604
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.304622,0.178342,0.276069,True,True,0.276069,6,1,0.007200,0.005036,0.924528,0.867925,0.053952
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.363386,0.228772,0.257715,True,True,0.257715,2,3,0.005857,0.001431,0.962264,0.962264,0.057876
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives b,0.309669,0.152286,0.215767,True,True,0.152771,9,2,0.003129,0.002358,0.981132,0.905660,0.028061
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.333128,0.169916,0.307659,True,True,0.307659,2,2,0.002089,0.001672,1.000000,0.962264,0.035496
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.379807,0.243734,0.210175,True,True,0.210175,4,2,0.003339,0.000129,0.962264,0.981132,0.057608
+Higher Incentives b,Rigidity Rewarded a,Higher Incentives b,0.360651,0.198396,0.107465,False,True,0.107465,28,1,0.005913,0.003444,0.962264,0.943396,0.037846
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.312842,0.164746,0.338180,True,False,0.338180,1,4,0.001224,0.000076,0.981132,0.962264,0.039731
+Rigidity Rewarded a,Higher Incentives a,Bonus for Returning after Missed Workouts b,0.246784,0.147124,0.372501,True,False,0.087427,2,1,0.007648,0.004343,0.943396,0.886792,0.038402
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.361800,0.216428,0.229775,True,True,0.229775,5,4,0.001365,-0.000250,0.981132,0.962264,0.049436
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.519843,0.278768,0.057201,False,False,0.057201,44,3,0.005192,0.000867,0.981132,0.962264,0.055045
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.315098,0.190519,0.270239,True,True,0.270239,7,1,0.006838,0.003025,0.924528,0.962264,0.044458
+Asked Questions about Workouts,Rigidity Rewarded a,Higher Incentives a,0.374333,0.195796,0.034101,False,True,0.279139,43,1,0.006270,0.002435,0.943396,0.943396,0.047678
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.336417,0.197037,0.176628,True,True,0.244317,15,2,0.004554,0.001136,0.981132,1.000000,0.047222
+Rigidity Rewarded a,Fun Workouts Encouraged,Rigidity Rewarded a,0.344497,0.227722,0.274070,True,True,0.274070,3,2,0.004050,-0.000251,0.943396,0.962264,0.058863
+Exercise Encouraged with Typed Pledge,Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,0.373056,0.212414,0.180203,True,True,0.180203,18,2,0.008624,0.003858,0.905660,0.943396,0.057705
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.435360,0.258519,0.192179,False,True,0.192179,11,1,0.006541,0.002217,0.943396,0.981132,0.060418
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.455376,0.274802,0.091180,False,False,0.091180,27,2,0.013587,0.008176,0.867925,0.830189,0.059739
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.357892,0.230779,0.285632,True,True,0.285632,3,1,0.007084,0.002235,0.943396,1.000000,0.058960
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Free Audiobook Provided,0.366901,0.221258,0.248644,True,True,0.082916,3,2,0.005976,0.002449,0.924528,0.943396,0.051986
+Planning Revision Encouraged,Free Audiobook Provided,Planning Revision Encouraged,0.342221,0.213407,0.029713,False,False,0.029713,50,2,0.005886,0.001692,0.924528,0.943396,0.057615
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.414805,0.240877,0.140866,False,True,0.140866,22,2,0.009664,0.003232,0.886792,0.924528,0.065512
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.278148,0.108444,0.239795,True,True,0.239795,15,1,0.013701,0.011611,0.867925,0.735849,0.027649
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.371285,0.243712,0.258200,True,True,0.258200,5,1,0.006714,0.001982,0.905660,0.905660,0.065496
+Rigidity Rewarded a,Exercise Social Norms Shared (Low),Rigidity Rewarded a,0.377066,0.221770,0.261767,True,True,0.261767,4,4,0.003045,0.000323,0.962264,0.981132,0.052985
+Rigidity Rewarded a,Higher Incentives b,Higher Incentives a,0.396958,0.236171,0.228483,True,True,0.223219,10,1,0.007387,0.002459,0.962264,0.943396,0.066327
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.380479,0.205307,0.245745,True,True,0.245745,7,0,0.005730,0.001361,0.962264,0.924528,0.052155
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.302388,0.190500,0.293803,True,True,0.293803,4,3,0.002534,0.000201,0.943396,0.943396,0.055620
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.385349,0.211190,0.158932,False,True,0.158932,22,2,0.005231,0.001860,0.962264,0.943396,0.053269
+Fun Workouts Encouraged,Rigidity Rewarded a,Fun Workouts Encouraged,0.384564,0.223126,-0.003322,False,False,-0.003322,45,2,0.011150,0.006152,0.886792,0.830189,0.051148
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.313785,0.193954,0.312726,True,True,0.312726,4,2,0.004567,0.001577,0.962264,0.943396,0.051841
+Higher Incentives a,Fun Workouts Encouraged,Higher Incentives a,0.301396,0.151895,0.293043,True,True,0.293043,4,2,0.004611,0.002934,0.981132,0.924528,0.035712
+Values Affirmation,Rigidity Rewarded a,Values Affirmation,0.342585,0.188795,0.058714,False,True,0.058714,43,1,0.005450,0.001948,0.924528,0.943396,0.046850
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.374680,0.170707,0.248299,True,True,0.248299,6,2,0.002602,0.001195,1.000000,0.962264,0.035476
+Exercise Social Norms Shared (High and Increasing),Higher Incentives a,Rigidity Rewarded a,0.267010,0.133181,0.044861,False,True,0.379053,50,2,0.007283,0.005177,0.943396,0.905660,0.036927
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.307779,0.193081,0.283288,True,True,0.283288,4,2,0.003222,0.000675,0.962264,0.981132,0.053404
+Higher Incentives a,Loss-Framed Micro-Incentives,Higher Incentives a,0.402512,0.214678,0.205508,True,True,0.205508,13,1,0.007577,0.003495,0.943396,0.943396,0.051888
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.343133,0.186220,0.199370,True,True,0.199370,12,1,0.008019,0.003663,0.886792,0.886792,0.044374
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.362893,0.212720,0.182254,True,True,0.182254,8,0,0.005928,0.002003,0.962264,0.981132,0.048320
+Loss-Framed Micro-Incentives,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.305857,0.121117,0.248523,True,True,0.264749,8,0,0.003266,0.003261,0.962264,0.924528,0.019994
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.258035,0.151190,0.338371,True,False,0.338371,2,3,0.008173,0.006396,0.905660,0.924528,0.052103
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.357439,0.231757,0.235571,True,True,0.235571,3,2,0.003232,-0.000391,0.962264,1.000000,0.059319
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Free Audiobook Provided,0.342442,0.189569,0.206552,True,True,0.145827,17,2,0.008327,0.003646,0.924528,0.943396,0.059355
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.374413,0.230010,0.211059,True,True,0.211059,12,1,0.006523,0.001898,0.962264,0.962264,0.060037
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.305882,0.168970,0.273219,True,True,0.273219,3,2,0.002931,0.001887,0.962264,0.924528,0.031112
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.319087,0.145391,0.320861,True,False,0.320861,3,3,0.004416,0.003503,0.962264,0.905660,0.033136
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.329813,0.217520,0.302028,True,True,0.302028,1,2,0.005520,0.000861,0.981132,0.981132,0.064963
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.330583,0.205680,0.264514,True,True,0.264514,4,3,0.005239,0.001385,0.924528,0.943396,0.056513
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.343809,0.154410,0.267446,True,True,0.267446,6,1,0.011771,0.009717,0.849057,0.867925,0.046900
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.355550,0.172983,0.211953,True,True,0.211953,12,0,0.006222,0.003999,0.905660,0.886792,0.029365
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.257328,0.162975,0.342024,True,False,0.342024,2,3,0.009545,0.005549,0.849057,0.867925,0.053598
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.363233,0.128142,0.269760,True,True,0.269760,4,2,0.003305,0.003313,0.981132,0.943396,0.002238
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.362909,0.223844,0.259165,True,True,0.259165,4,2,0.003043,-0.000574,0.981132,0.981132,0.059667
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.354044,0.196894,0.253074,True,True,0.253074,6,1,0.005638,0.002785,0.962264,0.962264,0.042858
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.374784,0.194251,0.254762,True,True,0.254762,7,1,0.005767,0.002449,0.962264,0.962264,0.046126
+Higher Incentives a,Asked Questions about Workouts,Higher Incentives a,0.418020,0.233371,0.182334,False,True,0.182334,15,2,0.005597,0.001783,0.924528,0.962264,0.052007
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.307356,0.163347,0.328489,True,True,0.328489,2,3,0.004207,0.002637,0.981132,0.962264,0.038981
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.331109,0.174085,0.283910,True,True,0.283910,4,4,0.003076,0.001140,0.981132,0.962264,0.038755
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.312833,0.210239,0.277673,True,True,0.277673,2,3,0.006461,0.003151,0.905660,0.905660,0.052026
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.408011,0.233962,0.203295,True,True,0.203295,12,2,0.004717,0.000643,0.962264,0.981132,0.057636
+Higher Incentives a,Free Audiobook Provided,Higher Incentives a,0.412986,0.237573,0.172770,False,True,0.172770,11,2,0.006395,0.003769,0.962264,0.924528,0.046717
+Loss-Framed Micro-Incentives,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.344885,0.181321,0.150700,True,True,0.196776,26,1,0.004582,0.000803,0.962264,0.962264,0.054279
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Higher Incentives b,0.328309,0.195976,0.214590,True,True,0.169393,7,0,0.005240,0.001105,0.962264,0.924528,0.054157
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.380311,0.221763,0.195231,True,True,0.195231,13,2,0.005261,0.001647,0.943396,0.962264,0.050841
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.368186,0.195445,0.169281,True,True,0.169281,14,1,0.007670,0.003130,0.924528,0.962264,0.043038
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.331116,0.172872,0.216013,True,True,0.216013,8,3,0.001470,-0.000003,1.000000,0.981132,0.044936
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.325753,0.176792,0.214872,True,True,0.214872,11,1,0.004312,0.001607,0.981132,0.962264,0.048922
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.328307,0.136218,0.277104,True,True,0.277104,5,2,0.006279,0.004757,0.943396,0.905660,0.028174
+Rigidity Rewarded a,Rigidity Rewarded a,Higher Incentives a,0.341092,0.205786,0.316502,True,True,0.256700,1,3,0.004360,0.000665,0.943396,0.981132,0.059862
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.352166,0.201754,0.276674,True,True,0.276674,5,2,0.004282,0.000774,0.943396,0.962264,0.055652
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.329493,0.181341,0.251715,True,True,0.251715,6,2,0.003306,0.000930,1.000000,0.981132,0.040536
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.402489,0.260120,0.240502,True,True,0.240502,5,1,0.007344,0.001935,0.943396,0.962264,0.065315
+Exercise Encouraged with Typed Pledge,Free Audiobook Provided,Exercise Encouraged with Typed Pledge,0.316711,0.166080,0.221457,True,True,0.221457,8,2,0.002932,0.002163,1.000000,0.905660,0.030903
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.362366,0.218274,0.302154,True,True,0.302154,1,2,0.003518,0.000773,0.981132,0.962264,0.047958
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives b,0.314754,0.172661,0.267887,True,True,0.166113,5,1,0.002868,0.000717,1.000000,0.943396,0.043114
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.277327,0.169975,0.356756,True,False,0.356756,1,2,0.005976,0.003374,0.924528,0.924528,0.040113
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.346052,0.196905,0.225971,True,True,0.225971,10,2,0.005379,0.002374,0.962264,0.943396,0.047439
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.382364,0.248154,0.243529,True,True,0.243529,4,3,0.007092,0.002950,0.886792,0.943396,0.059965
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.377145,0.191015,0.217396,True,True,0.217396,10,0,0.003794,0.001277,0.962264,0.962264,0.043694
+Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.364539,0.215434,0.194125,True,True,0.258520,10,1,0.008921,0.004573,0.886792,0.905660,0.052739
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.330323,0.195924,0.286756,True,True,0.286756,3,2,0.005047,0.002000,0.943396,0.962264,0.053826
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Higher Incentives a,0.349416,0.214685,0.275407,True,True,0.243806,5,1,0.009035,0.004895,0.905660,0.943396,0.052486
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.364881,0.189829,0.218442,True,True,0.218442,8,3,0.005442,0.001785,0.962264,0.943396,0.041472
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Higher Incentives a,0.356064,0.198816,0.265844,True,True,0.243050,2,2,0.001506,-0.000787,1.000000,0.981132,0.048724
+Fun Workouts Encouraged,Higher Incentives a,Rigidity Rewarded a,0.323719,0.162743,0.022014,False,True,0.342699,49,1,0.003287,0.000482,0.962264,0.962264,0.041880
+Free Audiobook Provided,Rigidity Rewarded a,Free Audiobook Provided,0.372861,0.218839,0.107661,False,True,0.107661,26,2,0.007860,0.004486,0.905660,0.905660,0.049567
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.277382,0.164392,0.287999,True,True,0.320203,5,2,0.005903,0.002041,0.943396,0.962264,0.047921
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.383439,0.182420,0.238823,True,True,0.238823,5,3,0.003048,0.001678,1.000000,0.981132,0.034825
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.354307,0.163802,0.237828,True,True,0.237828,13,2,0.009712,0.007537,0.943396,0.830189,0.040702
+Higher Incentives a,Fun Workouts Encouraged,Asked Questions about Workouts,0.292158,0.125249,0.296452,True,False,0.261022,4,3,0.004290,0.004202,0.962264,0.867925,0.000000
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.366618,0.179916,0.274618,True,True,0.274618,4,4,0.003381,0.001591,1.000000,1.000000,0.038162
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Social Norms Shared (Low),0.304524,0.148413,0.237021,True,True,0.050695,7,1,0.005502,0.003494,0.924528,0.905660,0.026764
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.343531,0.127329,0.237812,True,True,0.237812,11,1,0.006073,0.004781,0.886792,0.886792,0.020959
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.407158,0.229319,0.215102,True,True,0.215102,9,2,0.002536,-0.000020,0.962264,0.981132,0.055367
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.347688,0.174480,0.296390,True,True,0.296390,5,3,0.004849,0.003493,0.943396,0.924528,0.042817
+Loss-Framed Micro-Incentives,Higher Incentives a,Rigidity Rewarded a,0.295181,0.155565,0.233354,True,True,0.356403,8,2,0.003755,0.002026,1.000000,0.905660,0.041355
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.367310,0.217988,0.254160,True,True,0.254160,5,2,0.003811,0.000527,0.981132,1.000000,0.052682
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.366542,0.206579,0.241705,True,True,0.241705,7,1,0.006093,0.002751,0.962264,0.981132,0.046302
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Loss-Framed Micro-Incentives,0.311471,0.177916,0.250196,True,True,0.246914,6,1,0.005420,0.002828,0.905660,0.943396,0.053052
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.402682,0.186611,0.202588,True,True,0.202588,11,1,0.004206,0.001408,0.962264,0.981132,0.039167
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.315476,0.156391,0.288571,True,True,0.288571,4,2,0.002897,0.002282,0.981132,0.943396,0.031631
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.402602,0.193529,0.227017,True,True,0.227017,6,1,0.006267,0.003288,0.924528,0.924528,0.035285
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.349338,0.186462,0.281443,True,True,0.281443,3,1,0.005115,0.002438,1.000000,0.962264,0.042053
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.340319,0.155903,0.176896,True,True,0.176896,13,1,0.001873,0.001776,0.981132,0.924528,0.025414
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.381881,0.199193,0.247187,True,True,0.247187,8,1,0.003547,0.001382,0.981132,0.981132,0.049422
+Rigidity Rewarded a,Higher Incentives a,Choice of Gain- or Loss-Framed Micro-Incentives,0.307670,0.182435,0.328357,True,True,0.139592,2,1,0.006698,0.002482,0.943396,0.962264,0.050228
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.413597,0.213822,0.213273,True,True,0.213273,8,2,0.007044,0.004317,0.943396,0.867925,0.039476
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.331367,0.206528,0.259688,True,True,0.259688,2,2,0.003739,0.000449,0.943396,0.981132,0.055074
+Exercise Encouraged with Typed Pledge,Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,0.341185,0.218566,0.237170,True,True,0.237170,5,3,0.006416,0.001840,0.924528,0.943396,0.067990
+Loss-Framed Micro-Incentives,Asked Questions about Workouts,Rigidity Rewarded a,0.367976,0.185467,0.166357,True,True,0.266224,21,2,0.004408,0.001161,0.962264,0.981132,0.048612
+Higher Incentives b,Higher Incentives a,Higher Incentives b,0.324133,0.190421,0.145127,True,True,0.145127,22,1,0.003259,0.001063,1.000000,0.962264,0.044129
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.353142,0.219926,0.266648,True,True,0.266648,2,2,0.006005,0.003346,0.962264,0.924528,0.047980
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.343007,0.224985,0.308227,True,True,0.308227,2,1,0.009316,0.004460,0.924528,0.905660,0.057864
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Rigidity Rewarded a,0.310446,0.162590,0.247688,True,True,0.329605,10,1,0.007085,0.004066,0.962264,0.905660,0.048015
+Higher Incentives b,Exercise Encouraged with Typed Pledge,Higher Incentives b,0.362679,0.215625,0.111446,False,True,0.111446,30,2,0.006841,0.002177,0.943396,0.962264,0.053171
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.264109,0.113472,0.354463,True,False,0.354463,3,3,0.003587,0.004662,0.981132,0.886792,0.015306
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.400208,0.259861,0.230226,True,True,0.230226,6,0,0.008888,0.004031,0.867925,0.962264,0.063932
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.319604,0.189925,0.274446,True,True,0.274446,6,1,0.007485,0.003173,0.943396,0.943396,0.053161
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.403152,0.253411,0.213643,True,True,0.213643,13,1,0.012187,0.006238,0.905660,0.943396,0.072231
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.395058,0.260190,0.235092,True,True,0.235092,3,3,0.010238,0.006647,0.886792,0.830189,0.057770
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.312392,0.169246,0.223205,True,True,0.305071,7,2,0.003220,0.001144,0.981132,0.962264,0.041167
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt,0.298152,0.185944,0.255272,True,True,0.113754,5,2,0.005470,0.001485,0.924528,0.962264,0.058598
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.317932,0.187995,0.276396,True,True,0.276396,3,3,0.003427,0.000815,0.943396,0.962264,0.045738
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.322024,0.180310,0.220426,True,True,0.220426,5,2,0.003161,0.000953,0.962264,0.962264,0.037691
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.408291,0.259642,0.198361,False,True,0.198361,8,1,0.005135,0.000445,0.943396,0.981132,0.063598
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.444143,0.268491,0.183732,False,True,0.183732,8,2,0.007265,0.002306,0.924528,0.943396,0.060053
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.327302,0.137776,0.213147,True,True,0.252131,11,2,0.002093,0.002218,0.981132,0.962264,0.014684
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.340270,0.170697,0.222856,True,True,0.222856,11,0,0.008207,0.004315,0.924528,0.924528,0.046839
+Free Audiobook Provided,Exercise Encouraged with Typed Pledge,Free Audiobook Provided,0.296425,0.163635,0.155020,True,True,0.155020,22,2,0.002426,0.000828,1.000000,0.962264,0.037295
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.353040,0.211453,0.211893,True,True,0.211893,6,2,0.004135,0.001859,0.943396,0.943396,0.049206
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.387847,0.227437,0.252657,True,True,0.252657,6,1,0.005491,0.001374,0.943396,0.943396,0.061805
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Free Audiobook Provided,0.372991,0.215096,0.157598,True,True,0.078582,18,2,0.004615,0.000348,0.943396,1.000000,0.057195
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.363347,0.223548,0.231098,True,True,0.231098,10,1,0.008466,0.003683,0.924528,0.905660,0.061986
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.352224,0.217530,0.277536,True,True,0.277536,2,2,0.005231,0.001509,0.962264,0.981132,0.055803
+Higher Incentives a,Fun Workouts Encouraged,Higher Incentives a,0.352967,0.232795,0.237094,True,True,0.237094,6,1,0.007803,0.002454,0.924528,0.962264,0.060969
+Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.417865,0.230023,0.120569,False,True,0.223362,29,2,0.007981,0.003024,0.905660,0.943396,0.055333
+Loss-Framed Micro-Incentives,Higher Incentives a,Choice of Gain- or Loss-Framed Micro-Incentives,0.319794,0.185145,0.220532,True,True,0.150075,8,2,0.005889,0.001714,0.943396,0.981132,0.056527
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.372421,0.239085,0.260664,True,True,0.260664,4,2,0.003424,-0.000423,0.981132,1.000000,0.063410
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.384013,0.204892,0.208659,True,True,0.208659,6,2,0.003104,0.001172,0.962264,0.943396,0.041989
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.320834,0.181593,0.274952,True,True,0.274952,4,3,0.004799,0.003385,0.924528,0.905660,0.037729
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.394554,0.165430,0.227407,True,True,0.227407,11,3,0.003141,0.001998,1.000000,0.924528,0.036092
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.334643,0.204294,0.198069,True,True,0.198069,8,1,0.006566,0.001159,0.924528,0.962264,0.059045
+Loss-Framed Micro-Incentives,Higher Incentives a,Loss-Framed Micro-Incentives,0.336368,0.160901,0.186524,True,True,0.186524,15,3,0.003600,0.002512,0.981132,0.943396,0.035216
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.333597,0.211202,0.211142,True,True,0.249518,8,2,0.009843,0.004594,0.867925,0.905660,0.056767
+Higher Incentives a,Loss-Framed Micro-Incentives,Higher Incentives a,0.430190,0.272293,0.163751,False,True,0.163751,10,2,0.007368,0.002964,0.905660,0.886792,0.059541
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.374951,0.171135,0.268875,True,True,0.268875,5,2,0.003985,0.003530,0.962264,0.924528,0.029956
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.362524,0.209529,0.264936,True,True,0.264936,5,3,0.004812,0.001842,0.962264,0.943396,0.047257
+Rigidity Rewarded a,Fun Workouts Encouraged,Rigidity Rewarded a,0.409257,0.265885,0.203318,True,True,0.203318,9,1,0.008442,0.002509,0.924528,0.962264,0.065047
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.375809,0.191402,0.167787,True,True,0.167787,12,1,0.004677,0.000927,0.943396,0.943396,0.046112
+Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.396988,0.247554,0.128560,False,True,0.234775,21,2,0.005618,0.000410,0.943396,0.943396,0.068362
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.342317,0.216533,0.284560,True,True,0.284560,4,3,0.005707,0.001419,0.924528,0.943396,0.065202
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.327981,0.203173,0.283591,True,True,0.283591,3,2,0.004491,0.001290,0.962264,0.962264,0.054032
+Higher Incentives a,Rigidity Rewarded a,Planning Revision Encouraged,0.313245,0.204631,0.263754,True,True,0.077835,4,3,0.002906,-0.000399,0.981132,1.000000,0.061863
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.348174,0.214722,0.271610,True,True,0.271610,3,1,0.006568,0.001749,0.905660,0.962264,0.056385
+Asked Questions about Workouts,Rigidity Rewarded a,Asked Questions about Workouts,0.366110,0.186068,0.072030,False,True,0.072030,36,3,0.004508,0.001862,0.924528,0.943396,0.042457
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.404573,0.237052,0.193915,False,True,0.193915,10,1,0.005225,0.000623,0.943396,0.981132,0.054042
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.385068,0.190120,0.141201,False,True,0.141201,20,2,0.005935,0.002710,0.886792,0.886792,0.040808
+Higher Incentives a,Higher Incentives b,Higher Incentives a,0.328373,0.196854,0.267692,True,True,0.267692,4,2,0.004920,0.002476,0.943396,0.924528,0.043533
+Higher Incentives a,Loss-Framed Micro-Incentives,Higher Incentives a,0.331895,0.179308,0.271740,True,True,0.271740,7,2,0.008061,0.004654,0.924528,0.905660,0.042066
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.355626,0.212682,0.262218,True,True,0.262218,5,2,0.004849,0.001131,0.962264,0.962264,0.056407
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.365715,0.192274,0.260280,True,True,0.260280,4,4,0.002226,0.000599,1.000000,1.000000,0.042825
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.342613,0.200949,0.294001,True,True,0.294001,2,3,0.000999,-0.001103,1.000000,1.000000,0.047089
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.386940,0.237040,0.196421,True,True,0.196421,22,2,0.012126,0.008325,0.849057,0.811321,0.066015
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.361255,0.162679,0.224844,True,True,0.224844,9,0,0.002761,0.002517,1.000000,0.962264,0.022814
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.292908,0.170082,0.339500,True,False,0.339500,1,3,0.005370,0.003466,0.943396,0.943396,0.035320
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.384749,0.234754,0.227744,True,True,0.227744,8,1,0.005232,0.000766,0.962264,0.981132,0.057826
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.327487,0.195570,0.273390,True,True,0.273390,4,1,0.007321,0.002610,0.943396,0.962264,0.053669
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.407947,0.197023,0.215138,True,True,0.215138,11,2,0.004897,0.002446,0.943396,0.924528,0.048233
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.382659,0.211148,0.226258,True,True,0.226258,7,1,0.006274,0.003023,0.943396,0.924528,0.044223
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Rigidity Rewarded a,0.306607,0.164044,0.222665,True,True,0.318955,9,3,0.002952,0.001458,0.981132,0.943396,0.040949
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives b,0.324726,0.166117,0.209917,True,True,0.173890,9,3,-0.000247,-0.000366,1.000000,0.962264,0.037115
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.408261,0.212906,0.249888,True,True,0.249888,6,1,0.002845,0.000407,0.981132,0.962264,0.046888
+Higher Incentives a,Loss-Framed Micro-Incentives,Higher Incentives a,0.403521,0.262038,0.178289,False,True,0.178289,10,2,0.005362,0.001631,0.924528,0.962264,0.063681
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.331955,0.206692,0.255935,True,True,0.255935,3,1,0.006883,0.002679,0.962264,0.962264,0.048602
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.343133,0.185238,0.295175,True,True,0.295175,2,2,0.003937,0.000800,0.981132,0.943396,0.048008
+Loss-Framed Micro-Incentives,Free Audiobook Provided,Higher Incentives a,0.383719,0.200415,0.146895,False,True,0.232405,22,1,0.004637,0.000537,0.962264,0.962264,0.050564
+Values Affirmation,Higher Incentives a,Values Affirmation,0.320285,0.178908,0.106190,False,True,0.106190,34,2,0.001926,0.000604,0.981132,0.924528,0.042226
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.397463,0.223442,0.232515,True,True,0.232515,8,0,0.005182,0.001265,0.962264,0.943396,0.052379
+Loss-Framed Micro-Incentives,Higher Incentives a,Rigidity Rewarded a,0.331471,0.160381,0.195027,True,True,0.307808,9,3,0.002961,0.002457,0.981132,0.886792,0.026789
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.364335,0.190630,0.265214,True,True,0.265214,6,1,0.004163,0.000581,0.962264,0.981132,0.050878
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Rigidity Rewarded a,0.389521,0.239883,0.147685,False,True,0.239444,17,3,0.012635,0.007599,0.905660,0.849057,0.053914
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.345696,0.212216,0.239754,True,True,0.239754,6,2,0.006434,0.003209,0.924528,0.943396,0.047116
+Rigidity Rewarded a,Planning Revision Encouraged,Rigidity Rewarded a,0.371503,0.203228,0.239267,True,True,0.239267,5,2,0.002594,0.000048,0.981132,0.981132,0.048109
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.356577,0.162479,0.221485,True,True,0.221485,12,3,0.004546,0.002935,0.981132,0.924528,0.040586
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.360537,0.223848,0.301414,True,True,0.301414,2,2,0.002155,-0.000967,1.000000,1.000000,0.057155
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.393418,0.216638,0.231898,True,True,0.231898,5,1,0.006262,0.002099,0.962264,0.943396,0.052622
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.418258,0.211275,0.223400,True,True,0.223400,11,1,0.003879,0.000706,0.981132,0.943396,0.050808
+Loss-Framed Micro-Incentives,Higher Incentives a,Rigidity Rewarded a,0.351729,0.205424,0.168668,True,True,0.295899,13,1,0.007458,0.003431,0.943396,0.905660,0.050553
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.343246,0.200469,0.246072,True,True,0.246072,8,1,0.001901,-0.000583,1.000000,0.981132,0.052098
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.374647,0.237921,0.265714,True,True,0.265714,2,2,0.007613,0.002192,0.924528,0.981132,0.066068
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.404749,0.211553,0.119693,False,True,0.119693,24,2,0.008530,0.005666,0.886792,0.830189,0.040182
+Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,Loss-Framed Micro-Incentives,0.351238,0.182278,0.189310,True,True,0.189310,13,2,0.002274,0.000136,0.981132,0.962264,0.048083
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.370358,0.228174,0.162834,True,True,0.162834,14,2,0.006639,0.002647,0.962264,0.981132,0.054758
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.419408,0.267562,0.223438,True,True,0.223438,4,2,0.005142,0.000871,0.981132,0.981132,0.066021
+Free Audiobook Provided,Higher Incentives b,Free Audiobook Provided,0.381531,0.221196,0.076372,False,True,0.076372,38,2,0.006448,0.002406,0.905660,0.924528,0.053203
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.314652,0.135686,0.273451,True,True,0.273451,7,1,0.007918,0.005761,0.905660,0.849057,0.031379
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.330703,0.191431,0.199398,True,True,0.282388,10,2,0.005231,0.001574,0.962264,0.943396,0.062161
+Rigidity Rewarded a,Fun Workouts Encouraged,Rigidity Rewarded a,0.344838,0.211961,0.281436,True,True,0.281436,3,2,0.004482,0.000822,0.924528,0.962264,0.054486
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.391598,0.211650,0.241184,True,True,0.241184,7,1,0.003087,0.000235,1.000000,0.981132,0.050195
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.318940,0.200015,0.300582,True,True,0.300582,2,2,0.006183,0.001595,0.962264,0.962264,0.058866
+Asked Questions about Workouts,Rigidity Rewarded a,Higher Incentives a,0.291048,0.150775,0.123591,True,True,0.328162,24,2,0.005020,0.003425,0.943396,0.867925,0.038883
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.355830,0.174677,0.260340,True,True,0.260340,5,2,0.001891,0.000016,0.962264,0.924528,0.035987
+Rigidity Rewarded a,Higher Incentives b,Rigidity Rewarded a,0.386503,0.215828,0.234066,True,True,0.234066,6,2,0.006310,0.002676,0.981132,0.943396,0.046926
+Asked Questions about Workouts,Rigidity Rewarded a,Choice of Gain- or Loss-Framed Micro-Incentives,0.306588,0.161866,0.096499,True,True,0.140418,29,2,0.005528,0.003037,0.962264,0.886792,0.038139
+Higher Incentives a,Higher Incentives b,Higher Incentives a,0.321990,0.143849,0.275731,True,True,0.275731,8,1,0.009084,0.006908,0.924528,0.849057,0.033957
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.285297,0.167694,0.311356,True,True,0.311356,3,4,0.004254,0.002557,0.943396,0.962264,0.047508
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.286342,0.169250,0.329599,True,True,0.329599,1,3,0.004636,0.001905,0.981132,0.981132,0.048820
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.384055,0.228654,0.248718,True,True,0.248718,3,1,0.004061,-0.000220,0.981132,0.981132,0.055750
+Rigidity Rewarded a,Higher Incentives b,Higher Incentives a,0.369168,0.204482,0.243153,True,True,0.207162,5,2,0.004178,0.000799,0.962264,0.943396,0.049110
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.338456,0.223539,0.262516,True,True,0.262516,5,2,0.006922,0.002305,0.886792,0.943396,0.059372
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.399202,0.214474,0.215434,True,True,0.215434,7,1,0.006183,0.003626,0.924528,0.924528,0.042787
+Higher Incentives a,Loss-Framed Micro-Incentives,Higher Incentives a,0.344456,0.200027,0.249711,True,True,0.249711,5,2,0.007909,0.003670,0.924528,0.886792,0.045052
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,0.356227,0.180246,0.184746,True,True,0.184746,15,2,0.004685,0.002152,0.981132,0.943396,0.043740
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.388142,0.226967,0.207613,True,True,0.207613,9,1,0.004085,0.000467,0.962264,0.981132,0.056911
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.315742,0.170805,0.291116,True,True,0.291116,2,3,0.000650,-0.000357,0.981132,1.000000,0.040823
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.406228,0.233518,0.240096,True,True,0.240096,8,2,0.006394,0.002161,0.943396,0.943396,0.060096
+Rigidity Rewarded a,Gain-Framed Micro-Incentives,Higher Incentives a,0.281026,0.160302,0.331718,True,False,0.313236,3,2,0.004342,0.001836,0.962264,0.943396,0.040176
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Choice of Gain- or Loss-Framed Micro-Incentives,0.296035,0.161468,0.223132,True,True,0.151287,10,2,0.002808,0.001346,0.981132,0.943396,0.043954
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.400349,0.239044,0.247112,True,True,0.247112,6,2,0.004940,0.000902,1.000000,0.981132,0.063183
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.340943,0.211898,0.278222,True,True,0.278222,2,3,0.005277,0.000981,0.943396,0.962264,0.051785
+Rigidity Rewarded a,Higher Incentives a,Choice of Gain- or Loss-Framed Micro-Incentives,0.259475,0.127421,0.371153,True,False,0.176616,3,1,0.014295,0.010986,0.849057,0.849057,0.040047
+Rigidity Rewarded a,Bonus for Consistent Exercise Schedule,Rigidity Rewarded a,0.362828,0.208663,0.245604,True,True,0.245604,5,2,0.006043,0.002205,0.943396,0.981132,0.059247
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Rigidity Rewarded a,0.371540,0.205799,0.180078,True,True,0.289520,12,1,0.005495,0.001827,0.962264,0.981132,0.050695
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.353102,0.212616,0.288812,True,True,0.288812,2,2,0.010402,0.006750,0.849057,0.867925,0.042019
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.367203,0.230779,0.267343,True,True,0.267343,2,3,0.006169,0.003471,0.981132,0.943396,0.050159
+Rigidity Rewarded a,Rigidity Rewarded a,Higher Incentives a,0.310654,0.181975,0.327372,True,True,0.280954,1,3,0.004166,0.001419,1.000000,1.000000,0.051016
+Free Audiobook Provided,Rigidity Rewarded a,Choice of Gain- or Loss-Framed Micro-Incentives,0.304056,0.160190,0.190032,True,True,0.145048,12,2,0.004579,0.003076,0.924528,0.905660,0.031856
+Higher Incentives b,Loss-Framed Micro-Incentives,Higher Incentives b,0.302023,0.162072,0.138940,True,True,0.138940,24,3,0.006396,0.003830,0.943396,0.886792,0.038052
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.345626,0.144716,0.288201,True,True,0.288201,5,1,0.007868,0.006494,0.905660,0.886792,0.037615
+Rigidity Rewarded a,Free Audiobook Provided,Rigidity Rewarded a,0.330998,0.180588,0.278913,True,True,0.278913,2,3,0.002884,0.001173,0.962264,0.962264,0.036731
+Loss-Framed Micro-Incentives,Higher Incentives a,Loss-Framed Micro-Incentives,0.420310,0.200554,0.112587,False,True,0.112587,27,3,0.004469,0.001336,0.981132,1.000000,0.045450
+Loss-Framed Micro-Incentives,Free Audiobook Provided,Choice of Gain- or Loss-Framed Micro-Incentives,0.301904,0.164888,0.228637,True,True,0.148882,10,2,0.006523,0.003274,0.943396,0.905660,0.050276
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.413716,0.199636,0.209162,True,True,0.209162,8,1,0.005884,0.002625,0.943396,0.924528,0.039415
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.331818,0.147206,0.190248,True,True,0.190248,17,3,0.007147,0.004484,0.962264,0.905660,0.034958
+Higher Incentives a,Loss-Framed Micro-Incentives,Higher Incentives a,0.368461,0.207876,0.227757,True,True,0.227757,10,2,0.003699,0.000916,1.000000,0.962264,0.049353
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.325111,0.168266,0.294376,True,True,0.294376,2,3,0.001138,0.000688,0.981132,0.962264,0.038542
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.320588,0.151690,0.226074,True,True,0.329115,13,3,0.005218,0.003954,0.905660,0.886792,0.045477
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.277866,0.136734,0.333918,True,False,0.333918,4,2,0.015033,0.011508,0.830189,0.773585,0.046462
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.325913,0.207074,0.306535,True,True,0.306535,3,3,0.005641,0.001376,0.943396,0.981132,0.060165
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.412931,0.233834,0.214323,True,True,0.214323,5,4,0.003097,0.000883,0.943396,0.924528,0.049481
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.371938,0.202300,0.265806,True,True,0.265806,5,2,0.004004,0.001898,0.981132,0.943396,0.044398
+Rigidity Rewarded a,Fun Workouts Encouraged,Rigidity Rewarded a,0.357254,0.200021,0.278921,True,True,0.278921,4,3,0.005410,0.002124,0.962264,0.962264,0.048822
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.452506,0.181766,0.166826,False,True,0.166826,21,2,0.005607,0.002958,0.943396,0.924528,0.031713
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.398183,0.221042,0.200547,True,True,0.200547,15,2,0.008163,0.004137,0.886792,0.943396,0.056145
+Values Affirmation,Higher Incentives a,Values Affirmation,0.367677,0.227050,0.055337,False,True,0.055337,39,1,0.006402,0.001737,0.924528,0.981132,0.057966
+Loss-Framed Micro-Incentives,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.382482,0.219857,0.139050,False,True,0.228448,21,1,0.007722,0.002330,0.943396,0.981132,0.060021
+Loss-Framed Micro-Incentives,Higher Incentives a,Loss-Framed Micro-Incentives,0.294117,0.125623,0.257784,True,True,0.257784,4,2,0.004931,0.003900,0.943396,0.924528,0.023411
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.290313,0.134394,0.242896,True,True,0.298893,9,3,0.004833,0.003805,0.962264,0.943396,0.036429
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.358814,0.204413,0.258998,True,True,0.258998,5,2,0.002952,0.000704,0.981132,0.962264,0.050486
+Higher Incentives a,Free Audiobook Provided,Higher Incentives a,0.415376,0.231394,0.167873,False,True,0.167873,20,1,0.006023,0.001940,0.905660,0.924528,0.054605
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.464680,0.291840,0.157387,False,True,0.157387,15,3,0.007693,0.003741,0.943396,0.962264,0.062983
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.338486,0.195159,0.253404,True,True,0.253404,7,2,0.005567,0.002304,0.981132,0.962264,0.052181
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.310478,0.201984,0.286069,True,True,0.286069,3,1,0.006681,0.002711,0.943396,0.962264,0.052155
+Rigidity Rewarded a,Rigidity Rewarded a,Rigidity Rewarded a,0.331095,0.189069,0.313030,True,True,0.313030,1,3,0.000747,-0.000506,0.981132,1.000000,0.044745
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.306821,0.146342,0.324661,True,False,0.324661,2,2,0.001273,0.001796,1.000000,0.943396,0.020426
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.337858,0.145156,0.224998,True,True,0.224998,9,1,0.003911,0.002276,0.981132,0.943396,0.027401
+Higher Incentives a,Loss-Framed Micro-Incentives,Higher Incentives a,0.351195,0.210074,0.241558,True,True,0.241558,7,2,0.003130,0.000164,0.962264,0.981132,0.053708
+Higher Incentives a,Free Audiobook Provided,Higher Incentives a,0.360172,0.217426,0.226362,True,True,0.226362,5,2,0.006998,0.003282,0.943396,0.905660,0.048272
+Exercise Encouraged with Typed Pledge,Free Audiobook Provided,Rigidity Rewarded a,0.336231,0.196149,0.198401,True,True,0.297834,8,2,0.006005,0.002691,0.962264,0.943396,0.045757
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.354198,0.209677,0.287733,True,True,0.287733,5,1,0.007850,0.003769,0.943396,0.905660,0.060707
+Rigidity Rewarded a,Values Affirmation,Rigidity Rewarded a,0.362689,0.186289,0.247843,True,True,0.247843,5,3,0.005361,0.002603,0.943396,0.924528,0.040891
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.341679,0.170103,0.279360,True,True,0.279360,3,1,0.003574,0.002040,0.943396,0.943396,0.036467
+Free Audiobook Provided,Loss-Framed Micro-Incentives,Free Audiobook Provided,0.342789,0.203642,0.123772,False,True,0.123772,25,3,0.003545,0.001693,0.981132,0.981132,0.045763
+Higher Incentives b,Rigidity Rewarded a,Higher Incentives b,0.261472,0.136024,0.211012,True,True,0.211012,9,2,0.004166,0.003898,0.962264,0.905660,0.025539
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.348698,0.195080,0.182024,True,True,0.260978,15,2,0.004631,0.001145,0.924528,0.981132,0.055861
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Loss-Framed Micro-Incentives,0.326511,0.187210,0.196547,True,True,0.196547,11,2,0.004738,0.001158,0.962264,0.981132,0.051906
+Rigidity Rewarded a,Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,0.299732,0.165556,0.317164,True,True,0.317164,4,1,0.005107,0.002696,0.962264,0.924528,0.036044
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Asked Questions about Workouts,0.296133,0.098069,0.298361,True,False,0.232878,5,2,0.007315,0.008474,0.943396,0.811321,0.000000
+Rigidity Rewarded a,Asked Questions about Workouts,Rigidity Rewarded a,0.371724,0.191432,0.263549,True,True,0.263549,7,2,0.004297,0.001560,0.962264,0.981132,0.049699
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.355676,0.183806,0.175318,True,True,0.252838,22,2,0.007085,0.003032,0.943396,0.905660,0.052819
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.357427,0.187680,0.189645,True,True,0.189645,12,2,0.003711,0.001474,0.981132,0.943396,0.040027
+Loss-Framed Micro-Incentives,Free Audiobook Provided,Loss-Framed Micro-Incentives,0.340335,0.178302,0.202411,True,True,0.202411,14,2,0.004245,0.001232,0.962264,0.943396,0.047220
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.359660,0.211543,0.257289,True,True,0.257289,4,2,0.004865,0.001255,0.924528,0.943396,0.060099
+Higher Incentives b,Rigidity Rewarded a,Higher Incentives b,0.349710,0.204273,0.119371,False,True,0.119371,22,3,0.007127,0.005109,0.924528,0.924528,0.038027
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.325588,0.162596,0.304895,True,True,0.304895,3,2,0.004459,0.002257,0.924528,0.943396,0.038454
+Higher Incentives a,Rigidity Rewarded a,Choice of Gain- or Loss-Framed Micro-Incentives,0.323959,0.202713,0.272068,True,True,0.096883,4,2,0.001725,0.000017,0.981132,0.981132,0.051890
+Rigidity Rewarded a,Asked Questions about Workouts,Rigidity Rewarded a,0.409490,0.236114,0.239283,True,True,0.239283,4,2,0.006971,0.002817,0.943396,0.962264,0.051265
+Free Audiobook Provided,Loss-Framed Micro-Incentives,Free Audiobook Provided,0.331382,0.172007,0.103973,False,True,0.103973,37,4,0.002545,0.001557,0.981132,0.943396,0.041139
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.387396,0.227104,0.255352,True,True,0.255352,3,3,0.009931,0.007012,0.924528,0.849057,0.045886
+Exercise Encouraged with Typed Pledge,Rigidity Rewarded a,Higher Incentives a,0.316396,0.167175,0.246265,True,True,0.287066,11,2,0.007727,0.004636,0.943396,0.924528,0.053829
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.432900,0.270662,0.177709,False,True,0.177709,18,1,0.008370,0.001881,0.867925,0.981132,0.067442
+Rigidity Rewarded a,Loss-Framed Micro-Incentives,Higher Incentives a,0.277262,0.175225,0.356748,True,False,0.323273,2,3,0.003697,0.000710,1.000000,0.962264,0.051809
+Higher Incentives a,Planning Revision Encouraged,Higher Incentives a,0.364607,0.214615,0.232204,True,True,0.232204,5,4,0.004194,0.001028,0.981132,0.962264,0.052349
+Higher Incentives a,Fun Workouts Encouraged,Higher Incentives a,0.309109,0.153280,0.261513,True,True,0.261513,9,2,0.007829,0.004641,0.924528,0.943396,0.032705
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.355775,0.215099,0.243038,True,True,0.243038,6,1,0.003568,0.000277,0.962264,0.981132,0.056398
+Loss-Framed Micro-Incentives,Higher Incentives a,Loss-Framed Micro-Incentives,0.335581,0.202002,0.169062,True,True,0.169062,15,1,0.005106,0.001240,0.962264,0.943396,0.060673
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.349013,0.197065,0.274118,True,True,0.274118,3,2,0.008729,0.005305,0.924528,0.886792,0.042211
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.326996,0.217778,0.256809,True,True,0.256809,3,1,0.008505,0.004573,0.886792,0.924528,0.048213
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Choice of Gain- or Loss-Framed Micro-Incentives,0.349299,0.200188,0.244340,True,True,0.110125,7,1,0.006161,0.002255,0.905660,0.943396,0.051534
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.274414,0.148095,0.350042,True,False,0.350042,2,2,0.004517,0.003143,0.981132,0.905660,0.038640
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.365058,0.197887,0.269946,True,True,0.269946,4,2,0.006797,0.003457,0.943396,0.943396,0.045913
+Exercise Social Norms Shared (High and Increasing),Rigidity Rewarded a,Higher Incentives a,0.330760,0.180183,-0.011241,False,False,0.265156,50,1,0.003442,0.002557,0.981132,0.905660,0.033041
+Higher Incentives b,Higher Incentives a,Higher Incentives b,0.357480,0.227857,0.106573,False,True,0.106573,26,1,0.004130,0.000853,0.962264,0.981132,0.055424
+Loss-Framed Micro-Incentives,Rigidity Rewarded a,Higher Incentives a,0.358005,0.186925,0.155709,True,True,0.264858,21,3,0.000899,-0.001106,1.000000,0.981132,0.048045
+Higher Incentives a,Rigidity Rewarded a,Higher Incentives a,0.317710,0.172781,0.263007,True,True,0.263007,5,3,0.002927,0.001211,1.000000,0.962264,0.038930
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.409245,0.260508,0.225249,True,True,0.225249,3,1,0.005080,-0.000115,0.981132,0.962264,0.071835
+Exercise Encouraged with Typed Pledge,Higher Incentives a,Exercise Encouraged with Typed Pledge,0.428771,0.270416,0.121361,False,True,0.121361,22,1,0.010441,0.004299,0.867925,0.924528,0.068132
+Exercise Encouraged with Typed Pledge,Loss-Framed Micro-Incentives,Rigidity Rewarded a,0.338021,0.185559,0.206917,True,True,0.293498,11,2,0.001597,0.000169,1.000000,1.000000,0.047380
+Higher Incentives a,Exercise Encouraged with Typed Pledge,Higher Incentives a,0.367175,0.241709,0.227233,True,True,0.227233,4,3,0.001896,-0.001014,0.981132,1.000000,0.062561
+Rigidity Rewarded a,Higher Incentives a,Rigidity Rewarded a,0.356583,0.196210,0.251597,True,True,0.251597,3,1,0.001311,-0.000769,1.000000,0.981132,0.046729
+Higher Incentives b,Higher Incentives a,Higher Incentives b,0.342972,0.227836,0.130259,False,True,0.130259,24,1,0.008925,0.003362,0.886792,0.962264,0.057468
