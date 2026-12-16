@@ -1,0 +1,138 @@
+{
+  "methods": {
+    "difference_in_means": {
+      "median_se": 0.07845547808975699,
+      "significant_raw": 26,
+      "significant_bh": 18,
+      "significant_holm": 8,
+      "significant_and_negative_raw": 0,
+      "top_arm": "Rigidity Rewarded a",
+      "top_estimate": 0.3654024754026171,
+      "estimate_range": [
+        0.021217459724262942,
+        0.3654024754026171
+      ],
+      "correlation_with_main": 0.7563981853058034,
+      "rank_correlation_with_main": 0.7221415900661183,
+      "largest_change_from_main": 0.18620690987410787,
+      "correlation_with_paper": 0.2665884445813177
+    },
+    "cuped": {
+      "median_se": 0.056504406335822814,
+      "significant_raw": 28,
+      "significant_bh": 26,
+      "significant_holm": 11,
+      "significant_and_negative_raw": 0,
+      "top_arm": "Rigidity Rewarded a",
+      "top_estimate": 0.3287705472470621,
+      "estimate_range": [
+        -0.01298072220168528,
+        0.3287705472470621
+      ],
+      "correlation_with_main": 0.9455169225524076,
+      "rank_correlation_with_main": 0.9350104821802934,
+      "largest_change_from_main": 0.06518224416254943,
+      "correlation_with_paper": 0.4090324275053329
+    },
+    "regression": {
+      "median_se": 0.051779777064237295,
+      "significant_raw": 34,
+      "significant_bh": 32,
+      "significant_holm": 12,
+      "significant_and_negative_raw": 0,
+      "top_arm": "Rigidity Rewarded a",
+      "top_estimate": 0.31459248872643997,
+      "estimate_range": [
+        0.004500288354882281,
+        0.31459248872643997
+      ],
+      "correlation_with_main": 0.9999999999999999,
+      "rank_correlation_with_main": 0.9999999999999999,
+      "largest_change_from_main": 0.0,
+      "correlation_with_paper": 0.5103056955495202
+    },
+    "regression_length_weights": {
+      "median_se": 0.06953512388750645,
+      "significant_raw": 29,
+      "significant_bh": 28,
+      "significant_holm": 13,
+      "significant_and_negative_raw": 0,
+      "top_arm": "Higher Incentives a",
+      "top_estimate": 0.40437127481921714,
+      "estimate_range": [
+        0.025075464992743934,
+        0.40437127481921714
+      ],
+      "correlation_with_main": 0.7923340733250338,
+      "rank_correlation_with_main": 0.8026931140138688,
+      "largest_change_from_main": 0.19282009414292092,
+      "correlation_with_paper": 0.7912693039970925
+    },
+    "regression_precision_weights": {
+      "median_se": 0.04516139519148393,
+      "significant_raw": 43,
+      "significant_bh": 40,
+      "significant_holm": 19,
+      "significant_and_negative_raw": 0,
+      "top_arm": "Loss-Framed Micro-Incentives",
+      "top_estimate": 0.29640158058467136,
+      "estimate_range": [
+        0.018463473815412045,
+        0.29640158058467136
+      ],
+      "correlation_with_main": 0.9005857969262794,
+      "rank_correlation_with_main": 0.8465570069343654,
+      "largest_change_from_main": 0.09769921905644267,
+      "correlation_with_paper": 0.42181370928888723
+    },
+    "regression_intended_arm": {
+      "median_se": 0.05166308879239249,
+      "significant_raw": 33,
+      "significant_bh": 30,
+      "significant_holm": 12,
+      "significant_and_negative_raw": 0,
+      "top_arm": "Rigidity Rewarded a",
+      "top_estimate": 0.31312432017971725,
+      "estimate_range": [
+        0.0026693778733918663,
+        0.31312432017971725
+      ],
+      "correlation_with_main": 0.9754867504078674,
+      "rank_correlation_with_main": 0.975649088856636,
+      "largest_change_from_main": 0.04766726025038165,
+      "correlation_with_paper": 0.566302274775862
+    },
+    "regression_without_week_minus_1": {
+      "median_se": 0.05374241982324175,
+      "significant_raw": 33,
+      "significant_bh": 29,
+      "significant_holm": 12,
+      "significant_and_negative_raw": 0,
+      "top_arm": "Rigidity Rewarded a",
+      "top_estimate": 0.30755148382011205,
+      "estimate_range": [
+        0.01676399576937549,
+        0.30755148382011205
+      ],
+      "correlation_with_main": 0.9840798330657247,
+      "rank_correlation_with_main": 0.9788743751007901,
+      "largest_change_from_main": 0.032615372648973004,
+      "correlation_with_paper": 0.5185085801631013
+    }
+  },
+  "median_variance_reduction": {
+    "cuped": 0.4758029060202724,
+    "regression": 0.5671198925109326
+  },
+  "variance_reduction_range": {
+    "cuped": [
+      0.39256573042718024,
+      0.5506635525538579
+    ],
+    "regression": [
+      0.48764740377916227,
+      0.6287212853798605
+    ]
+  },
+  "intended_arm_people_dropped": 166
+}

@@ -1,0 +1,47 @@
+{
+  "correlation_paper_vs_implied_weight_approximation": 0.9868398211393798,
+  "correlation_paper_vs_ours_length_weights": 0.7910541868039904,
+  "correlation_paper_vs_ours_main": 0.510048682847502,
+  "weight_by_history": {
+    "none": {
+      "share_of_people": 0.08159169888894327,
+      "share_of_weight_in_paper": 0.0
+    },
+    "1-12 weeks": {
+      "share_of_people": 0.1575220661413212,
+      "share_of_weight_in_paper": 0.3645474422140434
+    },
+    "13-51 weeks": {
+      "share_of_people": 0.23906481979997715,
+      "share_of_weight_in_paper": 0.28828107807415004
+    },
+    "52 weeks": {
+      "share_of_people": 0.5218214151697583,
+      "share_of_weight_in_paper": 0.34717147971180645
+    }
+  },
+  "largest_to_52_week_weight_ratio": 3.769230769230769,
+  "our_top_minus_paper_top": {
+    "arms": [
+      "Rigidity Rewarded a",
+      "Bonus for Returning after Missed Workouts b"
+    ],
+    "difference": 0.15246131304141572,
+    "se": 0.07002160206823559
+  },
+  "our_top_minus_our_second": {
+    "arms": [
+      "Rigidity Rewarded a",
+      "Higher Incentives a"
+    ],
+    "difference": 0.018809187689547424,
+    "se": 0.07032165943746747
+  },
+  "paper_top_five_our_ranks": {
+    "Bonus for Returning after Missed Workouts b": 16,
+    "Higher Incentives a": 2,
+    "Exercise Social Norms Shared (High and Increasing)": 22,
+    "Free Audiobook Provided": 6,
+    "Bonus for Returning after Missed Workouts a": 18
+  }
+}

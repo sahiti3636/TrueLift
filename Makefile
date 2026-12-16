@@ -1,6 +1,6 @@
 PY ?= .venv/bin/python
 
-.PHONY: setup data audit replicate split design test all
+.PHONY: setup data audit replicate split design effects test all
 
 setup:
 	python3.12 -m venv .venv
@@ -22,8 +22,12 @@ split:
 design:
 	$(PY) -m src.effects.design
 
+effects:
+	$(PY) -m src.effects.estimate
+	$(PY) -m src.effects.ranking_check
+
 test:
 	$(PY) -m pytest -q
 
 # Later phases add their targets here.
-all: data audit replicate split design
+all: data audit replicate split design effects

@@ -184,4 +184,5 @@ interval excludes zero. We also report visits gained per dollar.
 
 | Date | Change | Reason |
 |---|---|---|
-| | None yet | |
+| 2026-12-16 | Phase 2 intended-arm check drops 166 people whose intended arm (an Advice arm) was removed from their cohort by the authors | Those cells hold only people who were misassigned, so they are not a random group. Found while writing the code, before seeing results |
+| 2026-12-16 | Added an exploratory check of why our ranking differs from the paper (`src/effects/ranking_check.py`) | Prompted by Phase 2 results. Does not change any planned analysis |

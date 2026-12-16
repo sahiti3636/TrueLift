@@ -11,23 +11,7 @@ import pandas as pd
 from scipy import stats
 
 from src.config import load_config
-
-
-def pre_period_covariates(people: pd.DataFrame, panel: pd.DataFrame, recent: tuple[int, int]) -> pd.DataFrame:
-    """Pre-treatment covariates, indexed by participant. Missing history counts as 0 visits."""
-    ids = people["participant_id"]
-    before = panel[panel["week"] < 0]
-    in_window = before[before["week"].between(*recent)]
-    recent_total = in_window.groupby("participant_id")["visits"].sum()
-    return pd.DataFrame({
-        "recent_visits": (recent_total / (recent[1] - recent[0] + 1)).reindex(ids).fillna(0.0).to_numpy(),
-        "history_visits": before.groupby("participant_id")["visits"].mean().reindex(ids).fillna(0.0).to_numpy(),
-        "no_history": (people["n_pre_weeks"] == 0).to_numpy(float),
-        "n_pre_weeks": people["n_pre_weeks"].to_numpy(float),
-        "new_member": people["new_member"].to_numpy(float),
-        "age": people["age"].to_numpy(float),
-        "female": people["gender"].eq("F").to_numpy(float),
-    }, index=pd.Index(ids, name="participant_id"))
+from src.data.covariates import mean_visits, pre_period_covariates
 
 
 def residual_variance(y: pd.Series, x: pd.DataFrame, cohort: pd.Series) -> float:
@@ -58,8 +42,7 @@ def main() -> None:
 
     x = pre_period_covariates(people, panel, tuple(cfg["covariates"]["recent_weeks"]))
     controls = people[people["arm"] == control].set_index("participant_id")
-    first, last = cfg["weeks"]["intervention"]
-    y = panel[panel["week"].between(first, last)].groupby("participant_id")["visits"].mean().loc[controls.index]
+    y = mean_visits(controls.reset_index(), panel, tuple(cfg["weeks"]["intervention"]))
     x, cohort = x.loc[controls.index], controls["cohort_number"]
     raw = residual_variance(y, x[[]], cohort)
     adjusted = residual_variance(y, x, cohort)
