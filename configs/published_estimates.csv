@@ -1,0 +1,266 @@
+table,arm,estimate,se,p,n
+ED6_visits_weeks_1_4,Bonus for Returning after Missed Workouts b,0.403,0.098,<0.001,1633
+ED6_visits_weeks_1_4,Higher Incentives a,0.365,0.092,<0.001,1750
+ED6_visits_weeks_1_4,Exercise Social Norms Shared (High and Increasing),0.345,0.083,<0.001,798
+ED6_visits_weeks_1_4,Free Audiobook Provided,0.343,0.123,0.005,1604
+ED6_visits_weeks_1_4,Bonus for Returning after Missed Workouts a,0.336,0.081,<0.001,1719
+ED6_visits_weeks_1_4,Planning Fallacy Described and Planning Revision Encouraged,0.325,0.122,0.008,811
+ED6_visits_weeks_1_4,Choice of Gain- or Loss-Framed Micro-Incentives,0.284,0.055,<0.001,1652
+ED6_visits_weeks_1_4,Exercise Commitment Contract Explained,0.279,0.095,0.003,810
+ED6_visits_weeks_1_4,"Free Audiobook Provided, Temptation Bundling Explained",0.278,0.077,<0.001,1685
+ED6_visits_weeks_1_4,Following Workout Plan Encouraged,0.268,0.083,0.001,805
+ED6_visits_weeks_1_4,Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt,0.255,0.081,0.002,825
+ED6_visits_weeks_1_4,Values Affirmation,0.243,0.095,0.011,824
+ED6_visits_weeks_1_4,Asked Questions about Workouts,0.236,0.112,0.036,1191
+ED6_visits_weeks_1_4,Rigidity Rewarded a,0.23,0.08,0.004,1816
+ED6_visits_weeks_1_4,Defaulted into 3 Weekly Workouts,0.213,0.085,0.012,477
+ED6_visits_weeks_1_4,Exercise Fun Facts Shared,0.207,0.084,0.013,836
+ED6_visits_weeks_1_4,Exercise Advice Solicited,0.207,0.084,0.014,749
+ED6_visits_weeks_1_4,Fitness Questionnaire,0.206,0.08,0.009,799
+ED6_visits_weeks_1_4,Planning Revision Encouraged,0.196,0.087,0.025,860
+ED6_visits_weeks_1_4,Exercise Social Norms Shared (Low),0.193,0.077,0.012,821
+ED6_visits_weeks_1_4,Exercise Encouraged with Typed Pledge,0.191,0.108,0.076,849
+ED6_visits_weeks_1_4,Gain-Framed Micro-Incentives,0.18,0.09,0.045,783
+ED6_visits_weeks_1_4,Higher Incentives b,0.175,0.078,0.025,1910
+ED6_visits_weeks_1_4,Rigidity Rewarded e,0.167,0.083,0.043,548
+ED6_visits_weeks_1_4,Exercise Encouraged with Signed Pledge,0.156,0.099,0.115,802
+ED6_visits_weeks_1_4,Values Affirmation Followed by Diagnosis as Gritty,0.155,0.082,0.060,804
+ED6_visits_weeks_1_4,Bonus for Consistent Exercise Schedule,0.151,0.088,0.087,798
+ED6_visits_weeks_1_4,Rigidity Rewarded c,0.142,0.076,0.060,1701
+ED6_visits_weeks_1_4,Loss-Framed Micro-Incentives,0.139,0.077,0.071,872
+ED6_visits_weeks_1_4,"Planning, Reminders & Micro-Incentives to Exercise",0.136,0.049,0.006,3503
+ED6_visits_weeks_1_4,Fitness Questionnaire with Cognitive Reappraisal Prompt,0.134,0.079,0.088,868
+ED6_visits_weeks_1_4,Exercise Encouraged,0.132,0.088,0.135,806
+ED6_visits_weeks_1_4,Planning Workouts Encouraged,0.131,0.071,0.064,1499
+ED6_visits_weeks_1_4,Gym Routine Encouraged,0.129,0.086,0.135,820
+ED6_visits_weeks_1_4,Reflecting on Workouts Encouraged,0.122,0.084,0.146,517
+ED6_visits_weeks_1_4,Planning Workouts Rewarded,0.118,0.078,0.129,1466
+ED6_visits_weeks_1_4,Effective Workouts Encouraged,0.112,0.069,0.104,852
+ED6_visits_weeks_1_4,Planning Benefits Explained,0.111,0.096,0.248,859
+ED6_visits_weeks_1_4,Reflecting on Workouts Rewarded,0.109,0.083,0.190,469
+ED6_visits_weeks_1_4,Fun Workouts Encouraged,0.1,0.072,0.167,770
+ED6_visits_weeks_1_4,"Mon-Fri Consistency Rewarded, Sat-Sun Consistency Rewarded",0.095,0.075,0.203,564
+ED6_visits_weeks_1_4,Exercise Encouraged with E-Signed Pledge,0.088,0.089,0.321,878
+ED6_visits_weeks_1_4,Bonus for Variable Exercise Schedule,0.083,0.093,0.373,865
+ED6_visits_weeks_1_4,Exercise Commitment Contract Explained Post-Intervention,0.076,0.081,0.346,828
+ED6_visits_weeks_1_4,Rewarded for Responding to Questions about Workouts,0.066,0.084,0.432,1199
+ED6_visits_weeks_1_4,Defaulted into 1 Weekly Workout,0.062,0.094,0.510,455
+ED6_visits_weeks_1_4,Exercise Social Norms Shared (Low but Increasing),0.052,0.078,0.509,835
+ED6_visits_weeks_1_4,Rigidity Rewarded d,0.045,0.079,0.568,1613
+ED6_visits_weeks_1_4,Exercise Commitment Contract Encouraged,0.035,0.083,0.671,812
+ED6_visits_weeks_1_4,Fitness Questionnaire with Decision Support,0.025,0.08,0.757,893
+ED6_visits_weeks_1_4,Rigidity Rewarded b,0.003,0.083,0.967,1850
+ED6_visits_weeks_1_4,"Exercise Advice Solicited, Shared with Others",0.001,0.089,0.987,707
+ED6_visits_weeks_1_4,Exercise Social Norms Shared (High),-0.03,0.137,0.827,841
+ED7_any_visit_weeks_1_4,Exercise Social Norms Shared (High and Increasing),0.1,0.024,<0.001,798
+ED7_any_visit_weeks_1_4,Higher Incentives a,0.097,0.018,<0.001,1750
+ED7_any_visit_weeks_1_4,"Free Audiobook Provided, Temptation Bundling Explained",0.097,0.023,<0.001,1685
+ED7_any_visit_weeks_1_4,Planning Fallacy Described and Planning Revision Encouraged,0.082,0.04,0.040,811
+ED7_any_visit_weeks_1_4,Reflecting on Workouts Encouraged,0.08,0.024,0.001,517
+ED7_any_visit_weeks_1_4,Bonus for Returning after Missed Workouts b,0.079,0.022,<0.001,1633
+ED7_any_visit_weeks_1_4,Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt,0.076,0.029,0.008,825
+ED7_any_visit_weeks_1_4,Bonus for Returning after Missed Workouts a,0.074,0.025,0.004,1719
+ED7_any_visit_weeks_1_4,Asked Questions about Workouts,0.067,0.024,0.005,1191
+ED7_any_visit_weeks_1_4,Exercise Social Norms Shared (Low),0.065,0.02,0.001,821
+ED7_any_visit_weeks_1_4,Values Affirmation,0.054,0.026,0.037,824
+ED7_any_visit_weeks_1_4,Planning Workouts Rewarded,0.054,0.024,0.026,1466
+ED7_any_visit_weeks_1_4,Following Workout Plan Encouraged,0.054,0.024,0.024,805
+ED7_any_visit_weeks_1_4,Planning Revision Encouraged,0.053,0.022,0.017,860
+ED7_any_visit_weeks_1_4,Exercise Encouraged with Typed Pledge,0.052,0.025,0.034,849
+ED7_any_visit_weeks_1_4,Values Affirmation Followed by Diagnosis as Gritty,0.052,0.022,0.018,804
+ED7_any_visit_weeks_1_4,Planning Workouts Encouraged,0.051,0.022,0.021,1499
+ED7_any_visit_weeks_1_4,Choice of Gain- or Loss-Framed Micro-Incentives,0.05,0.017,0.004,1652
+ED7_any_visit_weeks_1_4,Exercise Commitment Contract Explained,0.049,0.028,0.079,810
+ED7_any_visit_weeks_1_4,Exercise Encouraged with E-Signed Pledge,0.045,0.027,0.099,878
+ED7_any_visit_weeks_1_4,Free Audiobook Provided,0.043,0.036,0.225,1604
+ED7_any_visit_weeks_1_4,Rigidity Rewarded a,0.04,0.023,0.083,1816
+ED7_any_visit_weeks_1_4,Gym Routine Encouraged,0.038,0.027,0.165,820
+ED7_any_visit_weeks_1_4,"Mon-Fri Consistency Rewarded, Sat-Sun Consistency Rewarded",0.037,0.019,0.056,564
+ED7_any_visit_weeks_1_4,Rigidity Rewarded e,0.035,0.027,0.188,548
+ED7_any_visit_weeks_1_4,Rigidity Rewarded c,0.034,0.024,0.155,1701
+ED7_any_visit_weeks_1_4,Fitness Questionnaire,0.033,0.021,0.113,799
+ED7_any_visit_weeks_1_4,Defaulted into 1 Weekly Workout,0.032,0.023,0.152,455
+ED7_any_visit_weeks_1_4,Exercise Advice Solicited,0.032,0.023,0.165,749
+ED7_any_visit_weeks_1_4,Exercise Encouraged with Signed Pledge,0.032,0.029,0.275,802
+ED7_any_visit_weeks_1_4,Reflecting on Workouts Rewarded,0.031,0.019,0.111,469
+ED7_any_visit_weeks_1_4,Gain-Framed Micro-Incentives,0.029,0.025,0.235,783
+ED7_any_visit_weeks_1_4,"Planning, Reminders & Micro-Incentives to Exercise",0.029,0.015,0.055,3503
+ED7_any_visit_weeks_1_4,Exercise Encouraged,0.028,0.026,0.287,806
+ED7_any_visit_weeks_1_4,Defaulted into 3 Weekly Workouts,0.028,0.02,0.170,477
+ED7_any_visit_weeks_1_4,Rigidity Rewarded d,0.025,0.022,0.242,1613
+ED7_any_visit_weeks_1_4,Effective Workouts Encouraged,0.022,0.02,0.267,852
+ED7_any_visit_weeks_1_4,"Exercise Advice Solicited, Shared with Others",0.02,0.029,0.488,707
+ED7_any_visit_weeks_1_4,Exercise Social Norms Shared (Low but Increasing),0.02,0.024,0.407,835
+ED7_any_visit_weeks_1_4,Fitness Questionnaire with Cognitive Reappraisal Prompt,0.018,0.024,0.451,868
+ED7_any_visit_weeks_1_4,Bonus for Consistent Exercise Schedule,0.016,0.025,0.527,798
+ED7_any_visit_weeks_1_4,Bonus for Variable Exercise Schedule,0.012,0.024,0.605,865
+ED7_any_visit_weeks_1_4,Exercise Fun Facts Shared,0.01,0.025,0.696,836
+ED7_any_visit_weeks_1_4,Exercise Social Norms Shared (High),0.007,0.021,0.727,841
+ED7_any_visit_weeks_1_4,Fun Workouts Encouraged,0.006,0.024,0.796,770
+ED7_any_visit_weeks_1_4,Higher Incentives b,0.005,0.025,0.827,1910
+ED7_any_visit_weeks_1_4,Fitness Questionnaire with Decision Support,0.005,0.024,0.826,893
+ED7_any_visit_weeks_1_4,Loss-Framed Micro-Incentives,0.004,0.022,0.858,872
+ED7_any_visit_weeks_1_4,Planning Benefits Explained,0.004,0.034,0.914,859
+ED7_any_visit_weeks_1_4,Exercise Commitment Contract Encouraged,-0.002,0.028,0.953,812
+ED7_any_visit_weeks_1_4,Rewarded for Responding to Questions about Workouts,-0.007,0.026,0.800,1199
+ED7_any_visit_weeks_1_4,Rigidity Rewarded b,-0.013,0.03,0.669,1850
+ED7_any_visit_weeks_1_4,Exercise Commitment Contract Explained Post-Intervention,-0.027,0.03,0.357,828
+ED9_visits_weeks_5_8,Bonus for Returning after Missed Workouts b,0.249,0.11,0.024,1633
+ED9_visits_weeks_5_8,Free Audiobook Provided,0.213,0.098,0.030,1604
+ED9_visits_weeks_5_8,Exercise Social Norms Shared (High and Increasing),0.173,0.087,0.047,798
+ED9_visits_weeks_5_8,Planning Fallacy Described and Planning Revision Encouraged,0.17,0.111,0.124,811
+ED9_visits_weeks_5_8,Exercise Social Norms Shared (Low),0.165,0.085,0.052,821
+ED9_visits_weeks_5_8,Bonus for Returning after Missed Workouts a,0.136,0.091,0.134,1719
+ED9_visits_weeks_5_8,Following Workout Plan Encouraged,0.131,0.086,0.125,805
+ED9_visits_weeks_5_8,"Free Audiobook Provided, Temptation Bundling Explained",0.13,0.075,0.084,1685
+ED9_visits_weeks_5_8,Planning Workouts Encouraged,0.129,0.062,0.038,1499
+ED9_visits_weeks_5_8,Bonus for Variable Exercise Schedule,0.121,0.082,0.137,865
+ED9_visits_weeks_5_8,Values Affirmation Followed by Diagnosis as Gritty,0.12,0.08,0.136,804
+ED9_visits_weeks_5_8,Gain-Framed Micro-Incentives,0.106,0.074,0.151,783
+ED9_visits_weeks_5_8,Fitness Questionnaire,0.105,0.08,0.187,799
+ED9_visits_weeks_5_8,Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt,0.084,0.079,0.290,825
+ED9_visits_weeks_5_8,Exercise Encouraged with Signed Pledge,0.083,0.08,0.299,802
+ED9_visits_weeks_5_8,Values Affirmation,0.07,0.1,0.481,824
+ED9_visits_weeks_5_8,Higher Incentives a,0.052,0.091,0.569,1750
+ED9_visits_weeks_5_8,Exercise Advice Solicited,0.049,0.078,0.527,749
+ED9_visits_weeks_5_8,Choice of Gain- or Loss-Framed Micro-Incentives,0.045,0.054,0.401,1652
+ED9_visits_weeks_5_8,Exercise Commitment Contract Explained,0.044,0.085,0.605,810
+ED9_visits_weeks_5_8,Bonus for Consistent Exercise Schedule,0.04,0.086,0.644,798
+ED9_visits_weeks_5_8,Rewarded for Responding to Questions about Workouts,0.039,0.07,0.581,1199
+ED9_visits_weeks_5_8,Defaulted into 3 Weekly Workouts,0.034,0.083,0.682,477
+ED9_visits_weeks_5_8,Rigidity Rewarded c,0.034,0.071,0.636,1701
+ED9_visits_weeks_5_8,Fitness Questionnaire with Cognitive Reappraisal Prompt,0.032,0.083,0.705,868
+ED9_visits_weeks_5_8,Exercise Social Norms Shared (Low but Increasing),0.03,0.099,0.760,835
+ED9_visits_weeks_5_8,"Mon-Fri Consistency Rewarded, Sat-Sun Consistency Rewarded",0.014,0.083,0.862,564
+ED9_visits_weeks_5_8,Effective Workouts Encouraged,0.012,0.068,0.858,852
+ED9_visits_weeks_5_8,Planning Revision Encouraged,0.012,0.091,0.896,860
+ED9_visits_weeks_5_8,Exercise Fun Facts Shared,0.004,0.083,0.966,836
+ED9_visits_weeks_5_8,Exercise Commitment Contract Encouraged,-0.002,0.091,0.982,812
+ED9_visits_weeks_5_8,Exercise Commitment Contract Explained Post-Intervention,-0.004,0.073,0.954,828
+ED9_visits_weeks_5_8,"Exercise Advice Solicited, Shared with Others",-0.019,0.122,0.875,707
+ED9_visits_weeks_5_8,Rigidity Rewarded e,-0.023,0.08,0.773,548
+ED9_visits_weeks_5_8,Rigidity Rewarded b,-0.029,0.074,0.699,1850
+ED9_visits_weeks_5_8,Higher Incentives b,-0.029,0.069,0.677,1910
+ED9_visits_weeks_5_8,"Planning, Reminders & Micro-Incentives to Exercise",-0.031,0.05,0.527,3503
+ED9_visits_weeks_5_8,Exercise Encouraged,-0.032,0.07,0.642,806
+ED9_visits_weeks_5_8,Fitness Questionnaire with Decision Support,-0.041,0.071,0.557,893
+ED9_visits_weeks_5_8,Planning Workouts Rewarded,-0.05,0.085,0.557,1466
+ED9_visits_weeks_5_8,Asked Questions about Workouts,-0.053,0.077,0.494,1191
+ED9_visits_weeks_5_8,Gym Routine Encouraged,-0.068,0.073,0.352,820
+ED9_visits_weeks_5_8,Fun Workouts Encouraged,-0.069,0.076,0.365,770
+ED9_visits_weeks_5_8,Defaulted into 1 Weekly Workout,-0.07,0.09,0.435,455
+ED9_visits_weeks_5_8,Rigidity Rewarded a,-0.078,0.081,0.337,1816
+ED9_visits_weeks_5_8,Reflecting on Workouts Encouraged,-0.08,0.078,0.302,517
+ED9_visits_weeks_5_8,Exercise Encouraged with E-Signed Pledge,-0.081,0.074,0.274,878
+ED9_visits_weeks_5_8,Loss-Framed Micro-Incentives,-0.11,0.075,0.142,872
+ED9_visits_weeks_5_8,Reflecting on Workouts Rewarded,-0.123,0.079,0.117,469
+ED9_visits_weeks_5_8,Rigidity Rewarded d,-0.124,0.077,0.105,1613
+ED9_visits_weeks_5_8,Exercise Encouraged with Typed Pledge,-0.147,0.11,0.182,849
+ED9_visits_weeks_5_8,Planning Benefits Explained,-0.191,0.116,0.100,859
+ED9_visits_weeks_5_8,Exercise Social Norms Shared (High),-0.377,0.213,0.077,841
+S7_intended_arm,Bonus for Returning after Missed Workouts b,0.41,0.098,<0.001,1634
+S7_intended_arm,Bonus for Returning after Missed Workouts a,0.345,0.08,<0.001,1700
+S7_intended_arm,Exercise Social Norms Shared (High and Increasing),0.332,0.081,<0.001,792
+S7_intended_arm,Planning Fallacy Described and Planning Revision Encouraged,0.331,0.12,0.006,817
+S7_intended_arm,Higher Incentives a,0.321,0.09,<0.001,1770
+S7_intended_arm,Free Audiobook Provided,0.306,0.123,0.013,1607
+S7_intended_arm,Exercise Commitment Contract Explained,0.281,0.093,0.003,817
+S7_intended_arm,Choice of Gain- or Loss-Framed Micro-Incentives,0.28,0.055,<0.001,1639
+S7_intended_arm,Following Workout Plan Encouraged,0.258,0.084,0.002,812
+S7_intended_arm,Fitness Questionnaire,0.243,0.082,0.003,794
+S7_intended_arm,"Free Audiobook Provided, Temptation Bundling Explained",0.238,0.078,0.002,1668
+S7_intended_arm,Values Affirmation,0.233,0.094,0.014,818
+S7_intended_arm,Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt,0.233,0.082,0.004,820
+S7_intended_arm,Rigidity Rewarded a,0.225,0.078,0.004,1827
+S7_intended_arm,Defaulted into 3 Weekly Workouts,0.216,0.089,0.016,465
+S7_intended_arm,Exercise Advice Solicited,0.212,0.084,0.011,850
+S7_intended_arm,Asked Questions about Workouts,0.202,0.111,0.069,1208
+S7_intended_arm,Exercise Encouraged with Typed Pledge,0.193,0.108,0.075,848
+S7_intended_arm,Exercise Social Norms Shared (Low),0.176,0.077,0.023,829
+S7_intended_arm,Exercise Fun Facts Shared,0.175,0.083,0.036,823
+S7_intended_arm,Gain-Framed Micro-Incentives,0.168,0.09,0.060,782
+S7_intended_arm,Values Affirmation Followed by Diagnosis as Gritty,0.164,0.074,0.026,823
+S7_intended_arm,Higher Incentives b,0.157,0.08,0.048,1909
+S7_intended_arm,Planning Revision Encouraged,0.156,0.087,0.072,852
+S7_intended_arm,Exercise Encouraged with Signed Pledge,0.153,0.099,0.119,793
+S7_intended_arm,Exercise Encouraged,0.146,0.089,0.103,805
+S7_intended_arm,Rigidity Rewarded e,0.143,0.077,0.063,542
+S7_intended_arm,Bonus for Consistent Exercise Schedule,0.138,0.089,0.121,805
+S7_intended_arm,Rigidity Rewarded c,0.135,0.075,0.072,1695
+S7_intended_arm,Gym Routine Encouraged,0.128,0.086,0.137,823
+S7_intended_arm,Fitness Questionnaire with Cognitive Reappraisal Prompt,0.124,0.078,0.111,860
+S7_intended_arm,"Planning, Reminders & Micro-Incentives to Exercise",0.122,0.05,0.014,3431
+S7_intended_arm,Reflecting on Workouts Rewarded,0.122,0.078,0.120,480
+S7_intended_arm,Planning Workouts Rewarded,0.121,0.079,0.126,1463
+S7_intended_arm,Planning Workouts Encouraged,0.12,0.072,0.095,1491
+S7_intended_arm,Planning Benefits Explained,0.111,0.089,0.216,852
+S7_intended_arm,Loss-Framed Micro-Incentives,0.11,0.075,0.142,890
+S7_intended_arm,Reflecting on Workouts Encouraged,0.109,0.083,0.191,504
+S7_intended_arm,Effective Workouts Encouraged,0.096,0.07,0.166,849
+S7_intended_arm,"Mon-Fri Consistency Rewarded, Sat-Sun Consistency Rewarded",0.093,0.076,0.221,553
+S7_intended_arm,Bonus for Variable Exercise Schedule,0.092,0.091,0.308,853
+S7_intended_arm,Exercise Encouraged with E-Signed Pledge,0.084,0.088,0.339,869
+S7_intended_arm,Fun Workouts Encouraged,0.078,0.073,0.286,778
+S7_intended_arm,Exercise Commitment Contract Explained Post-Intervention,0.058,0.08,0.464,822
+S7_intended_arm,Exercise Social Norms Shared (Low but Increasing),0.055,0.079,0.482,831
+S7_intended_arm,Defaulted into 1 Weekly Workout,0.031,0.093,0.740,458
+S7_intended_arm,Exercise Commitment Contract Encouraged,0.03,0.083,0.718,823
+S7_intended_arm,Rewarded for Responding to Questions about Workouts,0.025,0.094,0.764,1193
+S7_intended_arm,"Exercise Advice Solicited, Shared with Others",0.02,0.082,0.810,791
+S7_intended_arm,Exercise Social Norms Shared (High),0.02,0.109,0.855,837
+S7_intended_arm,Rigidity Rewarded d,0.018,0.079,0.820,1609
+S7_intended_arm,Fitness Questionnaire with Decision Support,0.01,0.08,0.902,864
+S7_intended_arm,Rigidity Rewarded b,-0.028,0.085,0.742,1837
+S13_including_excluded,Bonus for Returning after Missed Workouts b,0.368,0.092,<0.001,1633
+S13_including_excluded,Planning Fallacy Described and Planning Revision Encouraged,0.344,0.134,0.010,811
+S13_including_excluded,Exercise Social Norms Shared (High and Increasing),0.332,0.081,<0.001,798
+S13_including_excluded,Higher Incentives a,0.325,0.104,0.002,1750
+S13_including_excluded,Bonus for Returning after Missed Workouts a,0.316,0.079,<0.001,1719
+S13_including_excluded,Free Audiobook Provided,0.301,0.164,0.066,1604
+S13_including_excluded,Choice of Gain- or Loss-Framed Micro-Incentives,0.278,0.056,<0.001,1652
+S13_including_excluded,Following Workout Plan Encouraged,0.268,0.082,0.001,805
+S13_including_excluded,"Free Audiobook Provided, Temptation Bundling Explained",0.255,0.083,0.002,1685
+S13_including_excluded,Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt,0.248,0.082,0.002,825
+S13_including_excluded,Values Affirmation,0.244,0.126,0.053,824
+S13_including_excluded,Rigidity Rewarded a,0.239,0.085,0.005,1816
+S13_including_excluded,Exercise Fun Facts Shared,0.235,0.095,0.014,836
+S13_including_excluded,Exercise Commitment Contract Explained,0.232,0.104,0.025,810
+S13_including_excluded,Fitness Questionnaire,0.205,0.081,0.011,799
+S13_including_excluded,Defaulted into 3 Weekly Workouts,0.202,0.087,0.020,477
+S13_including_excluded,Exercise Advice Solicited,0.2,0.086,0.020,749
+S13_including_excluded,Asked Questions about Workouts,0.189,0.113,0.095,1191
+S13_including_excluded,Exercise Social Norms Shared (Low),0.179,0.082,0.029,821
+S13_including_excluded,Exercise Encouraged with Typed Pledge,0.176,0.106,0.095,849
+S13_including_excluded,Bonus for Consistent Exercise Schedule,0.173,0.092,0.059,798
+S13_including_excluded,Rigidity Rewarded e,0.169,0.086,0.051,548
+S13_including_excluded,Planning Revision Encouraged,0.166,0.095,0.079,860
+S13_including_excluded,Higher Incentives b,0.153,0.089,0.087,1910
+S13_including_excluded,Exercise Encouraged with Signed Pledge,0.151,0.102,0.139,802
+S13_including_excluded,Rigidity Rewarded c,0.151,0.079,0.057,1701
+S13_including_excluded,Gain-Framed Micro-Incentives,0.141,0.105,0.180,783
+S13_including_excluded,Gym Routine Encouraged,0.134,0.095,0.158,820
+S13_including_excluded,Values Affirmation Followed by Diagnosis as Gritty,0.133,0.087,0.125,804
+S13_including_excluded,"Planning, Reminders & Micro-Incentives to Exercise",0.131,0.05,0.009,3503
+S13_including_excluded,Exercise Encouraged,0.131,0.091,0.153,806
+S13_including_excluded,Reflecting on Workouts Encouraged,0.128,0.084,0.128,517
+S13_including_excluded,Fitness Questionnaire with Cognitive Reappraisal Prompt,0.127,0.079,0.108,868
+S13_including_excluded,Loss-Framed Micro-Incentives,0.125,0.076,0.101,872
+S13_including_excluded,Planning Workouts Encouraged,0.124,0.076,0.104,1499
+S13_including_excluded,Effective Workouts Encouraged,0.112,0.074,0.128,852
+S13_including_excluded,Reflecting on Workouts Rewarded,0.105,0.087,0.224,469
+S13_including_excluded,Exercise Encouraged with E-Signed Pledge,0.102,0.1,0.312,878
+S13_including_excluded,Fun Workouts Encouraged,0.092,0.08,0.247,770
+S13_including_excluded,Planning Workouts Rewarded,0.09,0.09,0.318,1466
+S13_including_excluded,Exercise Commitment Contract Explained Post-Intervention,0.09,0.091,0.323,828
+S13_including_excluded,Planning Benefits Explained,0.087,0.105,0.411,859
+S13_including_excluded,"Mon-Fri Consistency Rewarded, Sat-Sun Consistency Rewarded",0.083,0.075,0.267,564
+S13_including_excluded,Defaulted into 1 Weekly Workout,0.063,0.097,0.516,455
+S13_including_excluded,Bonus for Variable Exercise Schedule,0.06,0.095,0.528,865
+S13_including_excluded,Rigidity Rewarded d,0.042,0.081,0.606,1613
+S13_including_excluded,Exercise Social Norms Shared (Low but Increasing),0.037,0.078,0.638,835
+S13_including_excluded,Exercise Commitment Contract Encouraged,0.026,0.081,0.754,812
+S13_including_excluded,Rewarded for Responding to Questions about Workouts,0.007,0.102,0.946,1199
+S13_including_excluded,Fitness Questionnaire with Decision Support,0.002,0.084,0.982,893
+S13_including_excluded,"Exercise Advice Solicited, Shared with Others",-0.006,0.098,0.949,707
+S13_including_excluded,Rigidity Rewarded b,-0.016,0.086,0.853,1850
+S13_including_excluded,Exercise Social Norms Shared (High),-0.22,0.173,0.204,841

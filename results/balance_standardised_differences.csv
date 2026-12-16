@@ -1,0 +1,213 @@
+covariate,arm,difference,smd
+age,Asked Questions about Workouts,0.07905997257676067,0.0059667502510867285
+age,Bonus for Consistent Exercise Schedule,-0.13586930566500888,-0.010254218250639418
+age,Bonus for Returning after Missed Workouts a,-0.771255190454815,-0.05820754740118535
+age,Bonus for Returning after Missed Workouts b,0.5998834016839409,0.04527391448492041
+age,Bonus for Variable Exercise Schedule,-1.4215307726823199,-0.10728461974350552
+age,Choice of Gain- or Loss-Framed Micro-Incentives,-0.6764934456961083,-0.051055765710602864
+age,Defaulted into 1 Weekly Workout,-0.7367725776820242,-0.05560510356375028
+age,Defaulted into 3 Weekly Workouts,0.6444067646933335,0.04863414569620226
+age,Effective Workouts Encouraged,-0.5327057152232284,-0.04020393451284659
+age,Exercise Advice Solicited,1.0445824019925736,0.07883587745136733
+age,"Exercise Advice Solicited, Shared with Others",0.022045166775991998,0.0016637749813053196
+age,Exercise Commitment Contract Encouraged,0.5698601088410536,0.04300802083140546
+age,Exercise Commitment Contract Explained,0.787713865223078,0.05944970317996125
+age,Exercise Commitment Contract Explained Post-Intervention,0.4614563041419789,0.03482665663628189
+age,Exercise Encouraged,0.08886620366127351,0.006706838185330848
+age,Exercise Encouraged with E-Signed Pledge,-1.6933469437484825,-0.1277989097704059
+age,Exercise Encouraged with Signed Pledge,-0.1882332022202109,-0.01420618386276097
+age,Exercise Encouraged with Typed Pledge,0.39306880367385744,0.02966537056078808
+age,Exercise Fun Facts Shared,-1.2974426734074729,-0.0979195431646312
+age,Exercise Social Norms Shared (High and Increasing),-0.5608830409622199,-0.04233051083141086
+age,Exercise Social Norms Shared (High),-0.3753011571171596,-0.02832442512281104
+age,Exercise Social Norms Shared (Low but Increasing),-0.5899498124085549,-0.044524214676391456
+age,Exercise Social Norms Shared (Low),1.6342617591015383,0.12333968054432229
+age,Fitness Questionnaire,-0.5380885689560344,-0.040610184892336657
+age,Fitness Questionnaire with Cognitive Reappraisal Prompt,1.3089533233252562,0.098788265617329
+age,Fitness Questionnaire with Decision Support,0.4775405674048886,0.036040555133012735
+age,Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt,-0.19807010838202566,-0.014948586881607676
+age,Following Workout Plan Encouraged,-0.4565594383535614,-0.034457084345522374
+age,Free Audiobook Provided,0.6446651907914156,0.048653649421480205
+age,"Free Audiobook Provided, Temptation Bundling Explained",-1.0828795962449358,-0.08172621229431627
+age,Fun Workouts Encouraged,1.905139099748777,0.143783115921831
+age,Gain-Framed Micro-Incentives,0.3748591825197298,0.028291068773773256
+age,Gym Routine Encouraged,0.6545249631501149,0.04939777817942794
+age,Higher Incentives a,-0.016700714447004605,-0.0012604228014782269
+age,Higher Incentives b,0.7036974187140523,0.05310888194053547
+age,Loss-Framed Micro-Incentives,-0.29205743400864104,-0.022041922238346993
+age,"Mon-Fri Consistency Rewarded, Sat-Sun Consistency Rewarded",-0.16154351491143348,-0.012191881387555142
+age,Planning Benefits Explained,0.08585182571654726,0.006479339493232229
+age,Planning Fallacy Described and Planning Revision Encouraged,0.9502959678365004,0.07171996801782181
+age,Planning Revision Encouraged,-1.3708126566342915,-0.10345686314555834
+age,Planning Workouts Encouraged,0.4100891697467788,0.03094991785101878
+age,Planning Workouts Rewarded,-0.5926593665090858,-0.04472870795007655
+age,"Planning, Reminders & Micro-Incentives to Exercise",-0.2585528668797715,-0.019513292670019798
+age,Reflecting on Workouts Encouraged,-0.6209114289716458,-0.046860924738142434
+age,Reflecting on Workouts Rewarded,-1.709124819345678,-0.12898968482525147
+age,Rewarded for Responding to Questions about Workouts,-0.6673298133548777,-0.05036417546852661
+age,Rigidity Rewarded a,-1.526594383023398,-0.11521389549393725
+age,Rigidity Rewarded b,-0.32558020070840965,-0.024571925349956492
+age,Rigidity Rewarded c,-0.5399659488272612,-0.04075187298623464
+age,Rigidity Rewarded d,-0.5107932261925043,-0.038550172878929194
+age,Rigidity Rewarded e,0.12101081745873499,0.009132830456715313
+age,Values Affirmation,0.43494648795840196,0.03282592924903111
+age,Values Affirmation Followed by Diagnosis as Gritty,-0.6385606651726283,-0.048192933605606385
+n_pre_weeks,Asked Questions about Workouts,-0.33616326781610195,-0.01624925809542379
+n_pre_weeks,Bonus for Consistent Exercise Schedule,-0.3744540812339158,-0.018100136431869956
+n_pre_weeks,Bonus for Returning after Missed Workouts a,0.5864867392828523,0.028349243681686127
+n_pre_weeks,Bonus for Returning after Missed Workouts b,-0.7653076762191304,-0.03699298270772585
+n_pre_weeks,Bonus for Variable Exercise Schedule,-1.9075355227972983,-0.09220530618199138
+n_pre_weeks,Choice of Gain- or Loss-Framed Micro-Incentives,-0.8268784425259039,-0.03996915342188936
+n_pre_weeks,Defaulted into 1 Weekly Workout,-1.0045372794878706,-0.04855671955748228
+n_pre_weeks,Defaulted into 3 Weekly Workouts,-0.5378448662276816,-0.025998022042709516
+n_pre_weeks,Effective Workouts Encouraged,-0.49223343167542266,-0.023793283919603118
+n_pre_weeks,Exercise Advice Solicited,-0.4751307357113562,-0.022966584076240974
+n_pre_weeks,"Exercise Advice Solicited, Shared with Others",-0.10356522971834314,-0.005006073859104139
+n_pre_weeks,Exercise Commitment Contract Encouraged,0.40289534164017937,0.01947491299179248
+n_pre_weeks,Exercise Commitment Contract Explained,0.22109233735491607,0.010687028585662908
+n_pre_weeks,Exercise Commitment Contract Explained Post-Intervention,-1.6580574840395288,-0.08014618661413668
+n_pre_weeks,Exercise Encouraged,-0.589842231284517,-0.028511439438308788
+n_pre_weeks,Exercise Encouraged with E-Signed Pledge,-3.604075268152134,-0.17421162522603426
+n_pre_weeks,Exercise Encouraged with Signed Pledge,0.062039667573203894,0.0029988361818958885
+n_pre_weeks,Exercise Encouraged with Typed Pledge,-0.12559287654742746,-0.006070833018800438
+n_pre_weeks,Exercise Fun Facts Shared,0.09620233269901535,0.004650170566116954
+n_pre_weeks,Exercise Social Norms Shared (High and Increasing),2.0371178838919644,0.09846898050822238
+n_pre_weeks,Exercise Social Norms Shared (High),-1.5579537701399744,-0.07530743342723538
+n_pre_weeks,Exercise Social Norms Shared (Low but Increasing),0.310790169312287,0.015022788502396613
+n_pre_weeks,Exercise Social Norms Shared (Low),-1.4310305430826709,-0.06917229472467361
+n_pre_weeks,Fitness Questionnaire,0.04439737494796292,0.0021460536392792534
+n_pre_weeks,Fitness Questionnaire with Cognitive Reappraisal Prompt,-1.0288810007975853,-0.04973343173408159
+n_pre_weeks,Fitness Questionnaire with Decision Support,-0.5127870713187712,-0.024786793405439652
+n_pre_weeks,Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt,-2.255418646273691,-0.10902107161982166
+n_pre_weeks,Following Workout Plan Encouraged,0.5311843825661173,0.02567607158464722
+n_pre_weeks,Free Audiobook Provided,-2.107432415802739,-0.10186780211148609
+n_pre_weeks,"Free Audiobook Provided, Temptation Bundling Explained",0.2848853462037719,0.013770616724851805
+n_pre_weeks,Fun Workouts Encouraged,-1.725035619465439,-0.08338373548839752
+n_pre_weeks,Gain-Framed Micro-Incentives,0.5609681900887642,0.027115743380569515
+n_pre_weeks,Gym Routine Encouraged,-1.247211802365058,-0.06028697486179594
+n_pre_weeks,Higher Incentives a,0.4661195600847732,0.022531007282111156
+n_pre_weeks,Higher Incentives b,-0.1728198227641592,-0.00835366077425342
+n_pre_weeks,Loss-Framed Micro-Incentives,-1.1779657558672083,-0.056939801064548067
+n_pre_weeks,"Mon-Fri Consistency Rewarded, Sat-Sun Consistency Rewarded",0.6984888490632544,0.03376313438092025
+n_pre_weeks,Planning Benefits Explained,-0.42554737712637203,-0.02056985347530539
+n_pre_weeks,Planning Fallacy Described and Planning Revision Encouraged,-1.55249139794764,-0.07504339656162796
+n_pre_weeks,Planning Revision Encouraged,-1.9587873789424866,-0.09468268761567106
+n_pre_weeks,Planning Workouts Encouraged,-0.17463887297989916,-0.008441588930818894
+n_pre_weeks,Planning Workouts Rewarded,1.6122301853661178,0.07793101418081867
+n_pre_weeks,"Planning, Reminders & Micro-Incentives to Exercise",-0.729623540594718,-0.03526810439654051
+n_pre_weeks,Reflecting on Workouts Encouraged,1.5930923162600577,0.07700593936071391
+n_pre_weeks,Reflecting on Workouts Rewarded,-1.4684448492775193,-0.07098080498152264
+n_pre_weeks,Rewarded for Responding to Questions about Workouts,-2.1625958861006835,-0.10453426080024711
+n_pre_weeks,Rigidity Rewarded a,-2.1070247546104746,-0.10184809682966982
+n_pre_weeks,Rigidity Rewarded b,0.17842519879881924,0.008624610073684081
+n_pre_weeks,Rigidity Rewarded c,1.0046061412263392,0.04856004815482888
+n_pre_weeks,Rigidity Rewarded d,0.9760307572785452,0.047178788411728255
+n_pre_weeks,Rigidity Rewarded e,-0.7454860043948532,-0.036034854642610574
+n_pre_weeks,Values Affirmation,-1.6537577736114673,-0.07993834979444174
+n_pre_weeks,Values Affirmation Followed by Diagnosis as Gritty,0.1801160436879803,0.008706341118190516
+mean_visits_last_4_pre_weeks,Asked Questions about Workouts,0.08610138993425884,0.05809188036337592
+mean_visits_last_4_pre_weeks,Bonus for Consistent Exercise Schedule,0.008619590163559305,0.005815564660978655
+mean_visits_last_4_pre_weeks,Bonus for Returning after Missed Workouts a,0.050818453757676046,0.03428678141196932
+mean_visits_last_4_pre_weeks,Bonus for Returning after Missed Workouts b,-0.01807969231029915,-0.01219821565596642
+mean_visits_last_4_pre_weeks,Bonus for Variable Exercise Schedule,0.011669973602788236,0.007873632596344275
+mean_visits_last_4_pre_weeks,Choice of Gain- or Loss-Framed Micro-Incentives,-0.05239556126238634,-0.03535084252124718
+mean_visits_last_4_pre_weeks,Defaulted into 1 Weekly Workout,0.07547548849207998,0.05092267443297933
+mean_visits_last_4_pre_weeks,Defaulted into 3 Weekly Workouts,0.10593268643238535,0.07147188856648877
+mean_visits_last_4_pre_weeks,Effective Workouts Encouraged,-0.06327353889694759,-0.042690122128985264
+mean_visits_last_4_pre_weeks,Exercise Advice Solicited,0.14250886429718976,0.096149526759021
+mean_visits_last_4_pre_weeks,"Exercise Advice Solicited, Shared with Others",0.13422488124519244,0.0905603933808456
+mean_visits_last_4_pre_weeks,Exercise Commitment Contract Encouraged,0.0776932983327041,0.05241901199534185
+mean_visits_last_4_pre_weeks,Exercise Commitment Contract Explained,-0.17898655308854716,-0.12076071520578081
+mean_visits_last_4_pre_weeks,Exercise Commitment Contract Explained Post-Intervention,-0.03951016174645991,-0.026657172329801578
+mean_visits_last_4_pre_weeks,Exercise Encouraged,0.03603115612107301,0.024309916626638145
+mean_visits_last_4_pre_weeks,Exercise Encouraged with E-Signed Pledge,0.02993010815614472,0.02019359110924006
+mean_visits_last_4_pre_weeks,Exercise Encouraged with Signed Pledge,0.044930872647991685,0.030314480178335348
+mean_visits_last_4_pre_weeks,Exercise Encouraged with Typed Pledge,0.1281513228562189,0.08646261484809925
+mean_visits_last_4_pre_weeks,Exercise Fun Facts Shared,0.046710468966350095,0.03151515877946032
+mean_visits_last_4_pre_weeks,Exercise Social Norms Shared (High and Increasing),0.24756926348069058,0.16703289048818265
+mean_visits_last_4_pre_weeks,Exercise Social Norms Shared (High),0.1735132989560669,0.11706795688323617
+mean_visits_last_4_pre_weeks,Exercise Social Norms Shared (Low but Increasing),0.06991690311852078,0.047172343842997407
+mean_visits_last_4_pre_weeks,Exercise Social Norms Shared (Low),0.18148895741593782,0.12244906626397588
+mean_visits_last_4_pre_weeks,Fitness Questionnaire,0.13650327756956876,0.09209760813193245
+mean_visits_last_4_pre_weeks,Fitness Questionnaire with Cognitive Reappraisal Prompt,0.07137006351255182,0.04815277888386379
+mean_visits_last_4_pre_weeks,Fitness Questionnaire with Decision Support,0.033993223028492274,0.02293494038649664
+mean_visits_last_4_pre_weeks,Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt,0.0030176474250822316,0.0020359812231901734
+mean_visits_last_4_pre_weeks,Following Workout Plan Encouraged,0.08568174549822521,0.05780874980773872
+mean_visits_last_4_pre_weeks,Free Audiobook Provided,0.10664656708077348,0.07195353780875485
+mean_visits_last_4_pre_weeks,"Free Audiobook Provided, Temptation Bundling Explained",-0.08421710302465722,-0.056820567904814795
+mean_visits_last_4_pre_weeks,Fun Workouts Encouraged,0.12608357803065443,0.08506752488357722
+mean_visits_last_4_pre_weeks,Gain-Framed Micro-Incentives,-0.04682786785458194,-0.031594366817509004
+mean_visits_last_4_pre_weeks,Gym Routine Encouraged,0.00942365731292577,0.006358061973516604
+mean_visits_last_4_pre_weeks,Higher Incentives a,0.08443942166055818,0.05697056441020418
+mean_visits_last_4_pre_weeks,Higher Incentives b,0.037758446517192484,0.025475304863933672
+mean_visits_last_4_pre_weeks,Loss-Framed Micro-Incentives,0.0588440037520377,0.039701552189522656
+mean_visits_last_4_pre_weeks,"Mon-Fri Consistency Rewarded, Sat-Sun Consistency Rewarded",0.08138605809088545,0.05491048580600568
+mean_visits_last_4_pre_weeks,Planning Benefits Explained,0.0844258872143358,0.056961432833683344
+mean_visits_last_4_pre_weeks,Planning Fallacy Described and Planning Revision Encouraged,0.015875060098854053,0.010710768928680139
+mean_visits_last_4_pre_weeks,Planning Revision Encouraged,0.045683228275537,0.030822088163983966
+mean_visits_last_4_pre_weeks,Planning Workouts Encouraged,0.09363503831744596,0.06317476927968728
+mean_visits_last_4_pre_weeks,Planning Workouts Rewarded,0.12153900377523168,0.08200133902815641
+mean_visits_last_4_pre_weeks,"Planning, Reminders & Micro-Incentives to Exercise",0.07050290477893566,0.047567714212460116
+mean_visits_last_4_pre_weeks,Reflecting on Workouts Encouraged,-0.006997764143986812,-0.004721332347526439
+mean_visits_last_4_pre_weeks,Reflecting on Workouts Rewarded,0.03758260380341977,0.02535666527055364
+mean_visits_last_4_pre_weeks,Rewarded for Responding to Questions about Workouts,0.08823101934083784,0.05952872333187822
+mean_visits_last_4_pre_weeks,Rigidity Rewarded a,0.056631938669479964,0.03820909056689308
+mean_visits_last_4_pre_weeks,Rigidity Rewarded b,0.12945588265242197,0.08734279032105922
+mean_visits_last_4_pre_weeks,Rigidity Rewarded c,0.0001309254250218654,8.833427814233368e-05
+mean_visits_last_4_pre_weeks,Rigidity Rewarded d,0.1357160697531863,0.0915664856689232
+mean_visits_last_4_pre_weeks,Rigidity Rewarded e,0.08826648332576723,0.05955265058289356
+mean_visits_last_4_pre_weeks,Values Affirmation,0.060113695287370414,0.040558202341456975
+mean_visits_last_4_pre_weeks,Values Affirmation Followed by Diagnosis as Gritty,-0.04738917207032274,-0.031973074029705804
+female,Asked Questions about Workouts,-0.02508642568157487,-0.05291085589031245
+female,Bonus for Consistent Exercise Schedule,-0.037089965808052974,-0.0782280369772992
+female,Bonus for Returning after Missed Workouts a,-0.02532681238250195,-0.05341786578690534
+female,Bonus for Returning after Missed Workouts b,-0.01437346294276106,-0.03031568690025647
+female,Bonus for Variable Exercise Schedule,0.013258397438602638,0.027963854441233914
+female,Choice of Gain- or Loss-Framed Micro-Incentives,0.00495114144168881,0.010442664676066544
+female,Defaulted into 1 Weekly Workout,-0.004337944537107568,-0.009149344796123927
+female,Defaulted into 3 Weekly Workouts,0.0034541313590933913,0.007285256532238123
+female,Effective Workouts Encouraged,0.0023592317581093043,0.0049759568441371275
+female,Exercise Advice Solicited,0.011093252112341124,0.023397253611226205
+female,"Exercise Advice Solicited, Shared with Others",-0.005534902810830545,-0.011673900806276815
+female,Exercise Commitment Contract Encouraged,-0.018133623644975432,-0.03824640303991782
+female,Exercise Commitment Contract Explained,0.017379070415328626,0.0366549424746634
+female,Exercise Commitment Contract Explained Post-Intervention,0.020560588334299787,0.043365218313073
+female,Exercise Encouraged,-0.002234706952656172,-0.004713316238427441
+female,Exercise Encouraged with E-Signed Pledge,-0.024120795339512783,-0.050874203538132774
+female,Exercise Encouraged with Signed Pledge,-0.011569309925999756,-0.024401327555185835
+female,Exercise Encouraged with Typed Pledge,0.0454634419147235,0.09588889441489033
+female,Exercise Fun Facts Shared,-0.03142216727857699,-0.06627384011342766
+female,Exercise Social Norms Shared (High and Increasing),-0.08280310905978036,-0.1746435871870617
+female,Exercise Social Norms Shared (High),0.048435643528853295,0.10215769226111675
+female,Exercise Social Norms Shared (Low but Increasing),-0.006291696381547572,-0.013270086570928553
+female,Exercise Social Norms Shared (Low),-0.010988860523539716,-0.02317707683589193
+female,Fitness Questionnaire,-0.04503971915941231,-0.09499520258615832
+female,Fitness Questionnaire with Cognitive Reappraisal Prompt,-0.034820072125560216,-0.0734405068984759
+female,Fitness Questionnaire with Decision Support,-0.022683074766327138,-0.04784184544041323
+female,Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt,0.02407183919169978,0.05077094802797131
+female,Following Workout Plan Encouraged,-0.10168979355458711,-0.21447830314998495
+female,Free Audiobook Provided,0.024832864876104168,0.052376059925036876
+female,"Free Audiobook Provided, Temptation Bundling Explained",-0.011523945434042242,-0.0243056473603678
+female,Fun Workouts Encouraged,-0.024049486661962258,-0.05072380334922201
+female,Gain-Framed Micro-Incentives,0.01666023235652011,0.03513881030737644
+female,Gym Routine Encouraged,-0.004959419146967282,-0.01046012353914457
+female,Higher Incentives a,-0.007550234034710314,-0.01592452229024006
+female,Higher Incentives b,-0.018708649142241095,-0.03945921396823691
+female,Loss-Framed Micro-Incentives,-0.00691796598811524,-0.014590978647073231
+female,"Mon-Fri Consistency Rewarded, Sat-Sun Consistency Rewarded",-0.031197510393452553,-0.06580000664570029
+female,Planning Benefits Explained,-0.02259931140762017,-0.047665176549528225
+female,Planning Fallacy Described and Planning Revision Encouraged,0.030973699509310587,0.06532795751491413
+female,Planning Revision Encouraged,-0.03539442412843312,-0.0746518973308977
+female,Planning Workouts Encouraged,-0.021409450725433876,-0.04515559037396766
+female,Planning Workouts Rewarded,-0.010593795361771755,-0.02234382796628751
+female,"Planning, Reminders & Micro-Incentives to Exercise",-0.02808156340149562,-0.05922802926056107
+female,Reflecting on Workouts Encouraged,-0.02886498155806857,-0.06088037008066962
+female,Reflecting on Workouts Rewarded,-0.021500145787696746,-0.0453468792179929
+female,Rewarded for Responding to Questions about Workouts,-0.05579624144860863,-0.11768224489137648
+female,Rigidity Rewarded a,-0.0012414637871041648,-0.0026184244964301477
+female,Rigidity Rewarded b,-0.02870834968643061,-0.060550011085200896
+female,Rigidity Rewarded c,0.017259422594679996,0.036402588126687105
+female,Rigidity Rewarded d,-0.001857080779227742,-0.003916848686760372
+female,Rigidity Rewarded e,-0.052559209658507924,-0.11085488236742098
+female,Values Affirmation,-0.039169141391667335,-0.08261331533746331
+female,Values Affirmation Followed by Diagnosis as Gritty,-0.03992633223920125,-0.0842103390156813

@@ -1,0 +1,22 @@
+# Claude / AI tooling
+CLAUDE.md
+CLAUDE.MD
+CLAUDE.local.md
+.claude/
+.claudeignore
+
+# Data and outputs
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store

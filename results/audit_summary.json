@@ -1,0 +1,41 @@
+{
+  "participants": 61293,
+  "arms": 54,
+  "participant_weeks": 3010659,
+  "cohorts": 27,
+  "received_code_differs_from_intended": 3830,
+  "received_arm_differs_from_intended": 3808,
+  "no_pre_period": 5001,
+  "allocation_tests": {
+    "intended_vs_published": {
+      "chi2": 2122.9973999406143,
+      "df": 1413,
+      "p": 1.6292051679380317e-31
+    },
+    "received_vs_published": {
+      "chi2": 2394.9257643124024,
+      "df": 1413,
+      "p": 1.0096258628305938e-53
+    },
+    "intended_vs_choice_doubled": {
+      "chi2": 1492.9697114907285,
+      "df": 1413,
+      "p": 0.06820121840548382
+    },
+    "received_vs_choice_doubled": {
+      "chi2": 1746.700184454408,
+      "df": 1413,
+      "p": 2.3993624241105937e-09
+    }
+  },
+  "week_boundary": {
+    "eight_in_week_minus_1": 296,
+    "of_which_none_in_week_1": 3,
+    "eight_in_week_1": 315,
+    "of_which_none_in_week_minus_1": 16
+  },
+  "median_n_treated_arm": 836.0,
+  "median_effective_n_treated_arm": 265.8707023752077,
+  "median_published_se": 0.083,
+  "effect_detectable_with_80pct_power": 0.23253157310337638
+}
