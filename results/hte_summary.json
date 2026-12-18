@@ -1,0 +1,267 @@
+{
+  "chosen_arms_training_posterior_mean": {
+    "Higher Incentives a": 0.19748927803001667,
+    "Rigidity Rewarded a": 0.19465272617200788,
+    "Asked Questions about Workouts": 0.18467759047870635,
+    "Loss-Framed Micro-Incentives": 0.17777930586030533
+  },
+  "heterogeneity_detected": {
+    "Any programme": false,
+    "Higher Incentives a": false,
+    "Rigidity Rewarded a": false,
+    "Asked Questions about Workouts": false,
+    "Loss-Framed Micro-Incentives": false
+  },
+  "dr_learner": {
+    "Any programme": {
+      "n_train": 30663,
+      "n_evaluation": 30630,
+      "n_treated_evaluation": 28134,
+      "predicted_sd": 0.08207784433059093,
+      "ate": 0.1298696431506814,
+      "ate_se": 0.021182420630640724,
+      "slope": 0.5555162589839487,
+      "slope_se": 0.3079896661998265,
+      "slope_p": 0.07128074416777667,
+      "top_minus_bottom": 0.12298915873561406,
+      "top_minus_bottom_se": 0.07517432703632893,
+      "top_minus_bottom_p": 0.10182856386274938,
+      "autoc": 0.02986612241393698,
+      "autoc_se": 0.02197259830090798,
+      "autoc_p": 0.17406928265294208,
+      "qini": 0.007776012227898855,
+      "qini_se": 0.006343918874728855,
+      "qini_p": 0.22029551740865727,
+      "slope_p_holm": 0.07128074416777667,
+      "detected": false
+    },
+    "Higher Incentives a": {
+      "n_train": 3370,
+      "n_evaluation": 3372,
+      "n_treated_evaluation": 876,
+      "predicted_sd": 0.26063505913855894,
+      "ate": 0.3130415613887953,
+      "ate_se": 0.07066458273079283,
+      "slope": -0.017430227154442174,
+      "slope_se": 0.25477960732287036,
+      "slope_p": 0.9454569051955478,
+      "top_minus_bottom": 0.020430812039993418,
+      "top_minus_bottom_se": 0.1861271886102851,
+      "top_minus_bottom_p": 0.9125933580162242,
+      "autoc": -0.021418000888521145,
+      "autoc_se": 0.06226197635716962,
+      "autoc_p": 0.7308477231980381,
+      "qini": -0.009008486930487442,
+      "qini_se": 0.018160998997465354,
+      "qini_p": 0.61986988088891,
+      "slope_p_holm": 1.0,
+      "detected": false
+    },
+    "Rigidity Rewarded a": {
+      "n_train": 3402,
+      "n_evaluation": 3406,
+      "n_treated_evaluation": 910,
+      "predicted_sd": 0.28906936044191084,
+      "ate": 0.31405454574205877,
+      "ate_se": 0.0617675883728525,
+      "slope": 0.1411782610846139,
+      "slope_se": 0.2221068263600854,
+      "slope_p": 0.5250161463129854,
+      "top_minus_bottom": 0.16870977106118262,
+      "top_minus_bottom_se": 0.22162543450671895,
+      "top_minus_bottom_p": 0.4465147403007882,
+      "autoc": 0.0300100091452905,
+      "autoc_se": 0.05646738021316198,
+      "autoc_p": 0.5951018287999257,
+      "qini": 0.010867705751809554,
+      "qini_se": 0.01787105381969021,
+      "qini_p": 0.5431093541169267,
+      "slope_p_holm": 1.0,
+      "detected": false
+    },
+    "Asked Questions about Workouts": {
+      "n_train": 3090,
+      "n_evaluation": 3093,
+      "n_treated_evaluation": 597,
+      "predicted_sd": 0.3092920227400542,
+      "ate": 0.06310101374643336,
+      "ate_se": 0.0576481512249666,
+      "slope": 0.1154553009311682,
+      "slope_se": 0.21875812893391972,
+      "slope_p": 0.5976547828061807,
+      "top_minus_bottom": 0.06589293116287698,
+      "top_minus_bottom_se": 0.204798304343172,
+      "top_minus_bottom_p": 0.7476455112990271,
+      "autoc": 0.048970759773865835,
+      "autoc_se": 0.05698125181734683,
+      "autoc_p": 0.39010949430159425,
+      "qini": 0.014558469382801014,
+      "qini_se": 0.016464312100743245,
+      "qini_p": 0.37656450459255875,
+      "slope_p_holm": 1.0,
+      "detected": false
+    },
+    "Loss-Framed Micro-Incentives": {
+      "n_train": 2929,
+      "n_evaluation": 2935,
+      "n_treated_evaluation": 439,
+      "predicted_sd": 0.2594775176249571,
+      "ate": 0.21878613065907337,
+      "ate_se": 0.06945956775791204,
+      "slope": 0.14619464879502417,
+      "slope_se": 0.27243745675590547,
+      "slope_p": 0.5915320009264695,
+      "top_minus_bottom": 0.10373046026610629,
+      "top_minus_bottom_se": 0.20520090526830384,
+      "top_minus_bottom_p": 0.6132028986585031,
+      "autoc": -0.007324658513226421,
+      "autoc_se": 0.09902161219612333,
+      "autoc_p": 0.9410340164392974,
+      "qini": -0.004094303769048996,
+      "qini_se": 0.021095070792136784,
+      "qini_p": 0.846106841390192,
+      "slope_p_holm": 1.0,
+      "detected": false
+    }
+  },
+  "effect_model_cv_gain_over_constant": {
+    "Any programme": -0.0006391713167734903,
+    "Higher Incentives a": -0.006218060681438153,
+    "Rigidity Rewarded a": -0.004276646617086932,
+    "Asked Questions about Workouts": -0.002443163987515762,
+    "Loss-Framed Micro-Incentives": -0.00652827385034116
+  },
+  "tuned_settings": {
+    "Any programme": {
+      "control": {
+        "learning_rate": 0.03,
+        "num_leaves": 4,
+        "min_child_samples": 50,
+        "n_estimators": 300
+      },
+      "treated": {
+        "learning_rate": 0.03,
+        "num_leaves": 16,
+        "min_child_samples": 50,
+        "n_estimators": 300
+      },
+      "effect": {
+        "learning_rate": 0.03,
+        "num_leaves": 4,
+        "min_child_samples": 300,
+        "n_estimators": 100
+      }
+    },
+    "Higher Incentives a": {
+      "control": {
+        "learning_rate": 0.03,
+        "num_leaves": 4,
+        "min_child_samples": 50,
+        "n_estimators": 300
+      },
+      "treated": {
+        "learning_rate": 0.03,
+        "num_leaves": 4,
+        "min_child_samples": 50,
+        "n_estimators": 100
+      },
+      "effect": {
+        "learning_rate": 0.03,
+        "num_leaves": 4,
+        "min_child_samples": 300,
+        "n_estimators": 100
+      }
+    },
+    "Rigidity Rewarded a": {
+      "control": {
+        "learning_rate": 0.03,
+        "num_leaves": 4,
+        "min_child_samples": 50,
+        "n_estimators": 300
+      },
+      "treated": {
+        "learning_rate": 0.03,
+        "num_leaves": 4,
+        "min_child_samples": 50,
+        "n_estimators": 300
+      },
+      "effect": {
+        "learning_rate": 0.03,
+        "num_leaves": 4,
+        "min_child_samples": 300,
+        "n_estimators": 100
+      }
+    },
+    "Asked Questions about Workouts": {
+      "control": {
+        "learning_rate": 0.03,
+        "num_leaves": 4,
+        "min_child_samples": 50,
+        "n_estimators": 300
+      },
+      "treated": {
+        "learning_rate": 0.03,
+        "num_leaves": 4,
+        "min_child_samples": 50,
+        "n_estimators": 100
+      },
+      "effect": {
+        "learning_rate": 0.03,
+        "num_leaves": 4,
+        "min_child_samples": 300,
+        "n_estimators": 100
+      }
+    },
+    "Loss-Framed Micro-Incentives": {
+      "control": {
+        "learning_rate": 0.03,
+        "num_leaves": 4,
+        "min_child_samples": 50,
+        "n_estimators": 300
+      },
+      "treated": {
+        "learning_rate": 0.03,
+        "num_leaves": 4,
+        "min_child_samples": 50,
+        "n_estimators": 100
+      },
+      "effect": {
+        "learning_rate": 0.03,
+        "num_leaves": 4,
+        "min_child_samples": 300,
+        "n_estimators": 100
+      }
+    }
+  },
+  "repeated_splits": {
+    "splits": 50,
+    "pooled_share_detected": 0.06,
+    "pooled_median_slope": 0.2393757200150542,
+    "pooled_median_p": 0.39748789377581023,
+    "arm_tests": 200,
+    "arm_share_detected_after_holm": 0.0,
+    "arm_share_raw_p_below_alpha_and_positive": 0.005,
+    "arms_chosen": {
+      "Rigidity Rewarded a": 46,
+      "Higher Incentives a": 35,
+      "Higher Incentives b": 26,
+      "Exercise Encouraged with Typed Pledge": 26,
+      "Choice of Gain- or Loss-Framed Micro-Incentives": 13,
+      "Loss-Framed Micro-Incentives": 12,
+      "Free Audiobook Provided": 8,
+      "Values Affirmation": 7,
+      "Fitness Questionnaire with Decision Support & Cognitive Reappraisal Prompt": 6,
+      "Planning Revision Encouraged": 5,
+      "Asked Questions about Workouts": 3,
+      "Gain-Framed Micro-Incentives": 2,
+      "Fitness Questionnaire": 2,
+      "Exercise Social Norms Shared (Low)": 2,
+      "Fun Workouts Encouraged": 2,
+      "Bonus for Consistent Exercise Schedule": 1,
+      "Exercise Fun Facts Shared": 1,
+      "Reflecting on Workouts Encouraged": 1,
+      "Fitness Questionnaire with Decision Support": 1,
+      "Rigidity Rewarded d": 1
+    }
+  }
+}

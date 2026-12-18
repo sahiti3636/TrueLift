@@ -70,6 +70,12 @@ hte:
   cross_fitting_folds: 5
   groups: 5
   repeated_splits: 50        # sensitivity check
+  rate_bootstrap_draws: 1000
+  boosting_grid:             # tuned by 5-fold cross-validation on the training half
+    learning_rate: 0.03
+    num_leaves: [4, 16]
+    min_child_samples: [50, 300]
+    n_estimators: [100, 300, 800]
 
 policy:
   budget_per_person: 1.08    # USD over 4 weeks; the paper's expected earnings in a typical arm
