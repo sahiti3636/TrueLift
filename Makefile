@@ -1,6 +1,6 @@
 PY ?= .venv/bin/python
 
-.PHONY: setup data audit replicate split design effects winners hte policy test all
+.PHONY: setup data audit replicate split design effects winners hte policy longterm test all
 
 setup:
 	python3.12 -m venv .venv
@@ -35,8 +35,11 @@ hte:
 policy:
 	$(PY) -m src.policy.analyse
 
+longterm:
+	$(PY) -m src.longterm.analyse
+
 test:
 	$(PY) -m pytest -q
 
 # Later phases add their targets here.
-all: data audit replicate split design effects winners hte policy
+all: data audit replicate split design effects winners hte policy longterm

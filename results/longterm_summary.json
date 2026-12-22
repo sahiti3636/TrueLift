@@ -1,0 +1,169 @@
+{
+  "significance_counts": {
+    "weeks 1-4": {
+      "p_below_alpha": 34,
+      "positive_and_p_below_alpha": 34,
+      "pass_bh": 32,
+      "pass_holm": 12,
+      "negative_estimates": 0,
+      "detectable_effect_80_power_median_arm": 0.14506545802035212
+    },
+    "weeks 5-8": {
+      "p_below_alpha": 2,
+      "positive_and_p_below_alpha": 2,
+      "pass_bh": 0,
+      "pass_holm": 0,
+      "negative_estimates": 22,
+      "detectable_effect_80_power_median_arm": 0.14419550932240696
+    },
+    "weeks 5-14": {
+      "p_below_alpha": 1,
+      "positive_and_p_below_alpha": 1,
+      "pass_bh": 0,
+      "pass_holm": 0,
+      "negative_estimates": 12,
+      "detectable_effect_80_power_median_arm": 0.12737986201733584
+    }
+  },
+  "weeks_5_8": {
+    "spearman_raw": 0.49838735687792296,
+    "pearson_raw": 0.5157398033619304,
+    "true_effect_correlation_rho": 0.999999999999577,
+    "rho_95": [
+      -0.99,
+      0.99
+    ],
+    "rho_at_boundary": true,
+    "mean_effect_during": 0.1290715215686699,
+    "mean_effect_after": 0.004780522505290225,
+    "mean_effect_after_95": [
+      -0.028016783886457907,
+      0.037577828897038354
+    ],
+    "spread_during_tau": 0.04966113799121854,
+    "spread_after_tau": 0.009637583234490299,
+    "share_of_average_effect_lasting": 0.03703777911029618,
+    "after_per_0_1_extra_during": 0.019406690269945917,
+    "winner_during": "Rigidity Rewarded a",
+    "winner_raw_after": 0.012802877867888994,
+    "winner_raw_after_rank": 25,
+    "winner_shrunk_after": 0.025071315921660172,
+    "winner_shrunk_after_95": [
+      -0.01005694068341344,
+      0.06019957252673379
+    ],
+    "winner_shrunk_after_rank": 1,
+    "winner_chance_best_after": 0.42613,
+    "best_after_shrunk": "Rigidity Rewarded a",
+    "best_after_shrunk_value": 0.025071315921660172,
+    "best_after_chance_best": 0.42613,
+    "top_five_after_shrunk": [
+      "Rigidity Rewarded a",
+      "Higher Incentives a",
+      "Loss-Framed Micro-Incentives",
+      "Exercise Encouraged with Typed Pledge",
+      "Higher Incentives b"
+    ],
+    "best_after_independent_model": "Free Audiobook Provided",
+    "exploratory": {
+      "error_correlation_same_arm_median": 0.5582186249176269,
+      "error_correlation_same_arm_range": [
+        0.5123791804646897,
+        0.6187728193907512
+      ],
+      "spread_after_alone_tau": 0.009142311992624741,
+      "spread_after_alone_tau_95": [
+        0.0,
+        0.034085931355560754
+      ],
+      "winner_after_alone": 0.005691425078980929,
+      "winner_after_alone_rank": 23,
+      "noise_only_spearman_mean": 0.3704491211094985,
+      "noise_only_spearman_95th_percentile": 0.5610385421706177,
+      "share_noise_only_at_least_observed": 0.15275
+    }
+  },
+  "weeks_5_14": {
+    "spearman_raw": 0.5010482180293501,
+    "pearson_raw": 0.48730807469723986,
+    "true_effect_correlation_rho": 0.9999999999998896,
+    "rho_95": [
+      -0.99,
+      0.99
+    ],
+    "rho_at_boundary": true,
+    "mean_effect_during": 0.12917672454215828,
+    "mean_effect_after": 0.018966062400607768,
+    "mean_effect_after_95": [
+      -0.010217141073817312,
+      0.04814926587503285
+    ],
+    "spread_during_tau": 0.05007532392888795,
+    "spread_after_tau": 0.008883806102345182,
+    "share_of_average_effect_lasting": 0.14682259879114662,
+    "after_per_0_1_extra_during": 0.017740885940069225,
+    "winner_during": "Rigidity Rewarded a",
+    "winner_raw_after": 0.038457930406280906,
+    "winner_raw_after_rank": 15,
+    "winner_shrunk_after": 0.03677047963245133,
+    "winner_shrunk_after_95": [
+      0.005348096468143736,
+      0.06819286279675893
+    ],
+    "winner_shrunk_after_rank": 1,
+    "winner_chance_best_after": 0.35729,
+    "best_after_shrunk": "Rigidity Rewarded a",
+    "best_after_shrunk_value": 0.03677047963245133,
+    "best_after_chance_best": 0.35729,
+    "top_five_after_shrunk": [
+      "Rigidity Rewarded a",
+      "Higher Incentives a",
+      "Loss-Framed Micro-Incentives",
+      "Exercise Encouraged with Typed Pledge",
+      "Higher Incentives b"
+    ],
+    "best_after_independent_model": "Asked Questions about Workouts",
+    "exploratory": {
+      "error_correlation_same_arm_median": 0.5196447053797295,
+      "error_correlation_same_arm_range": [
+        0.44225909030211635,
+        0.5773597465476498
+      ],
+      "spread_after_alone_tau": 0.0,
+      "spread_after_alone_tau_95": [
+        0.0,
+        0.02310916421860133
+      ],
+      "winner_after_alone": 0.01916271115169691,
+      "winner_after_alone_rank": 27,
+      "noise_only_spearman_mean": 0.33753203112401226,
+      "noise_only_spearman_95th_percentile": 0.5339985486211898,
+      "share_noise_only_at_least_observed": 0.0945
+    }
+  },
+  "policies_weeks_5_8_exploratory": {
+    "options": [
+      "Placebo Control",
+      "Higher Incentives a",
+      "Rigidity Rewarded a",
+      "Asked Questions about Workouts",
+      "Loss-Framed Micro-Incentives"
+    ],
+    "best_single_during": "Higher Incentives a",
+    "best_single_after": "Higher Incentives a",
+    "training_posterior_after": {
+      "Higher Incentives a": 0.034827412864582574,
+      "Rigidity Rewarded a": 0.031053704816364422,
+      "Asked Questions about Workouts": 0.031161988539585846,
+      "Loss-Framed Micro-Incentives": 0.03323604823933706
+    },
+    "personalised_same_choice_share": 0.3989879203395364,
+    "personalised_after_choice_shares": {
+      "Placebo Control": 0.025171400587659157,
+      "Higher Incentives a": 0.27270649689846554,
+      "Rigidity Rewarded a": 0.3020241593209272,
+      "Asked Questions about Workouts": 0.1810316682990532,
+      "Loss-Framed Micro-Incentives": 0.21906627489389488
+    }
+  }
+}
