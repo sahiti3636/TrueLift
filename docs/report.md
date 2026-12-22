@@ -154,7 +154,10 @@ models also failed to beat a constant prediction in training cross-validation. O
 ![Policy values](../results/figures/policy_values.png)
 
 **The planned comparison:** personalised minus the best single arm (Higher Incentives a) is -0.06 visits per week
-(95% CI -0.22 to +0.11). IPW gives -0.02 (-0.30 to +0.26). No gain is claimed.
+(95% CI -0.22 to +0.11). IPW gives -0.02 (-0.30 to +0.26). There is no evidence of a gain, and this test could
+not have found one: the effect models never beat a constant in cross-validation. A post hoc check in which they
+fall back to a constant makes the rule give everyone Loss-Framed Micro-Incentives, with the same answer: -0.07
+(-0.24 to +0.11).
 
 **Within a budget,** personalisation was never distinguishable from simply giving one cheap arm to a random share
 of people. At the main budget of $1.08 per person over four weeks, the budgeted personalised policy gained 0.02
@@ -176,7 +179,8 @@ cash-heavy arms'. With the paper's redeemed cost for Higher Incentives a ($5.25 
 | Arms with p < 0.05 | 34 | 2 | 1 |
 | Arms passing BH / Holm | 32 / 12 | 0 / 0 | 0 / 0 |
 
-Precision is the same in both periods (median SE 0.052), so the drop is real, not a loss of power. The winner falls
+Precision is the same in both periods (median SE 0.052), so the drop is real, not a loss of power. The upper 95%
+limit for weeks 5-8 (0.038) is 29% of the effect during the programme, so more than about 30% lasting is ruled out. The winner falls
 from 0.315 to 0.013.
 
 **Can we tell whether the winner stays best? No.**

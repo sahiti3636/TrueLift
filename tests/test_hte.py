@@ -3,7 +3,8 @@ import pandas as pd
 import pytest
 
 from src.hte.evaluate import blp, gates, rank_groups, rate
-from src.hte.models import fit_dr_learner, pseudo_outcome, stratified_folds
+from src.hte.models import (cv_gain_over_constant, fit_dr_learner, pseudo_outcome, stratified_folds,
+                            with_constant_fallback)
 
 GRID = {"learning_rate": 0.05, "num_leaves": [4], "min_child_samples": [50], "n_estimators": [100, 300]}
 
@@ -41,6 +42,22 @@ def test_dr_learner_recovers_heterogeneity():
     x_new, *_, tau_new = simulate(5_000, rng)
     assert np.corrcoef(model.effect(x_new), tau_new)[0, 1] > 0.8
     assert np.corrcoef(model.t_effect(x_new), tau_new)[0, 1] > 0.8
+
+
+@pytest.mark.parametrize("slope, falls_back", [(0.0, True), (0.5, False)])
+def test_constant_fallback_only_without_heterogeneity(slope, falls_back):
+    """No true heterogeneity: CV cannot beat a constant, so the fallback predicts the average for everyone."""
+    rng = np.random.default_rng(3)
+    x, y, d, e, cohort, tau = simulate(8_000, rng, slope=slope)
+    model = fit_dr_learner(x, y, d, e, stratified_folds(cohort * 2 + d, 5, 3), GRID, seed=3)
+    assert (cv_gain_over_constant(model) <= 0) == falls_back
+    fallback = with_constant_fallback(model)
+    x_new = simulate(1_000, rng, slope=slope)[0]
+    if falls_back:
+        assert np.all(fallback.effect(x_new) == model.effect_mean)
+        assert model.effect_mean == pytest.approx(0.3, abs=0.1)
+    else:
+        assert np.array_equal(fallback.effect(x_new), model.effect(x_new))
 
 
 @pytest.mark.parametrize("slope", [0.0, 0.5])

@@ -10,9 +10,14 @@ DR-learner (main model), Kennedy (2023):
        With known e its average given x is the true effect at x, whatever the outcome models.
     3. Regress phi on x. The fitted function is the predicted effect.
 T-learner: mu1(x) - mu0(x), each fitted on the whole training half.
+
+Constant fallback (post hoc, Phase 5 sensitivity only): when the effect model's best cross-validated error is no
+better than predicting the training mean, `with_constant_fallback` makes the model predict that mean for everyone.
+The smallest boosting setting in the grid (100 trees at learning rate 0.03) cannot get close to a constant, so
+without this the model always spreads its predictions, even when the spread is noise.
 """
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from itertools import product
 
 import numpy as np
@@ -86,9 +91,13 @@ class CateModel:
     effect_model: LGBMRegressor
     params: dict
     tuning: dict
+    effect_mean: float = 0.0   # mean training pseudo-outcome: the training estimate of the average effect
+    constant: bool = False     # True: predict effect_mean for everyone (see with_constant_fallback)
 
     def effect(self, x) -> np.ndarray:
         """DR-learner prediction of each person's effect."""
+        if self.constant:
+            return np.full(len(x), self.effect_mean)
         return self.effect_model.predict(x)
 
     def t_effect(self, x) -> np.ndarray:
@@ -131,8 +140,23 @@ def fit_dr_learner(x, y, d, e, fold, grid: dict, seed: int, params: dict | None 
         control_model=make_model(params["control"], seed).fit(x[d == 0], y[d == 0]),
         treated_model=make_model(params["treated"], seed).fit(x[d == 1], y[d == 1]),
         effect_model=make_model(params["effect"], seed).fit(x, phi),
-        params=params, tuning=tuning,
+        params=params, tuning=tuning, effect_mean=float(phi.mean()),
     )
+
+
+def cv_gain_over_constant(model: CateModel) -> float:
+    """1 - (best cross-validated error of the effect model) / (error of predicting the training mean).
+
+    Positive: the effect model predicts held-out pseudo-outcomes better than a constant. Needs the effect model
+    to have been tuned on this sample.
+    """
+    rows = model.tuning["effect"]
+    return 1 - min(r["cv_mse"] for r in rows) / rows[0]["cv_mse_constant"]
+
+
+def with_constant_fallback(model: CateModel) -> CateModel:
+    """The same model, predicting its training average effect for everyone if its CV gain is not positive."""
+    return replace(model, constant=cv_gain_over_constant(model) <= 0)
 
 
 def fit_causal_forest(x, y, d, cohort, fold, outcome_params: dict, seed: int):

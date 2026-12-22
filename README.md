@@ -1,8 +1,12 @@
 # TrueLift: what really works in a 61,000-person incentive experiment
 
+[![Tests](https://github.com/sahiti3636/TrueLift/actions/workflows/tests.yml/badge.svg)](https://github.com/sahiti3636/TrueLift/actions/workflows/tests.yml)
+[![Dashboard](https://img.shields.io/badge/dashboard-live-338ced)](https://sahiti3636.github.io/TrueLift/)
+
 **The programme that looked best in a 53-arm randomised experiment overstates its effect: correcting for the
-winner's curse cuts its expected lift from 21% to 15%. Personalising who gets which programme does not beat giving
-everyone the best one, and almost none of the effect lasts once incentives stop.**
+winner's curse cuts its expected lift from 21% to 15%. There is no evidence that personalising who gets which
+programme beats giving everyone the best one, and once incentives stop, at most about 30% of the average effect
+lasts (the point estimate is 4%).**
 
 This repository reanalyses the public data from a gym-attendance megastudy (Milkman et al., *Nature*, 2021). In it,
 61,293 members of a US gym chain were randomly assigned to one of 53 four-week digital programmes or a placebo
@@ -29,10 +33,10 @@ spotlight a single programme across every analysis.
 |---|---|
 | Which programmes work? | 32 of 53 increase weekly visits after Benjamini-Hochberg correction, and 12 after Holm. Adjusting for past attendance cuts variance by 57%. |
 | Is the winner as good as it looks? | No. Rigidity Rewarded a appears to add 0.31 visits per week (+21%). After empirical-Bayes shrinkage we expect 0.22 (+15%), with only a 31% chance that it is truly the best arm. |
-| Does the correction hold on new data? | Yes. Over 1,000 half-splits, the winner picked on one half scored 0.35 there and 0.23 on the other half. Shrinkage cut that bias by 73%. |
-| Should people get different programmes? | No evidence they should. No test detects differences in who benefits, and a personalised policy adds -0.06 visits per week against the best single arm (95% CI -0.22 to +0.11). |
+| Does the correction hold on new data? | Yes. Over 1,000 half-splits, the winner picked on one half scored 0.35 there and 0.23 on the other half. Shrinkage cut that bias by 73% and slightly over-corrects: on average it understates the winner by 0.03 visits. |
+| Should people get different programmes? | No evidence they should. No test detects differences in who benefits, and a personalised policy adds -0.06 visits per week against the best single arm (95% CI -0.22 to +0.11). The effect models never beat a constant in cross-validation, so this test could not have found a gain; a post hoc check that falls back to a constant gives the same answer. |
 | What gives the most visits per dollar? | A $0.22-per-visit arm (Loss-Framed Micro-Incentives): 0.53 extra visits per dollar, against 0.08 for the best arm, which costs about $12.50 per person. |
-| Does it last? | Barely. The average effect falls from 0.13 visits per week during the programme to 0.005 (95% CI -0.028 to 0.038) in the four weeks after. No arm's lasting effect survives correction. |
+| Does it last? | Barely. The average effect falls from 0.13 visits per week during the programme to 0.005 (95% CI -0.028 to 0.038) in the four weeks after. The upper limit, 0.038, is 29% of the effect during the programme, so more than about 30% lasting is ruled out. No arm's lasting effect survives correction. |
 
 ### The winner, before and after correction
 
@@ -46,6 +50,12 @@ spotlight a single programme across every analysis.
 
 Extra weekly gym visits against placebo control (1.48 visits per week), weeks 1-4. With the paper's own estimates,
 shrinkage changes which programme comes out on top. The paper's winner drops from +27% to +15%.
+
+**Why this ranking differs from the paper's.** The replication is exact: rerunning the authors' regression
+reproduces all 53 published estimates (correlation above 0.9999). The difference is weighting. The paper weights
+cohorts by recruitment length; this analysis weights them by number of people, a choice fixed in the analysis plan
+before any new result. The two sets of estimates correlate at only 0.51 and the top arm moves (the paper's winner
+ranks 16th here), which is itself a reason not to trust any single winner.
 
 ### Policies, valued on held-out people
 
@@ -99,7 +109,7 @@ git clone https://github.com/sahiti3636/TrueLift.git
 cd TrueLift
 make setup    # virtual environment and pinned packages
 make all      # download data, run every phase, rebuild notebooks and dashboard (about 9 minutes on a laptop once the data is downloaded)
-make test     # 56 tests: estimators on simulated data, plus a check that the dashboard matches results/
+make test     # 58 tests: estimators on simulated data, plus a check that the dashboard matches results/
 make serve    # dashboard at http://localhost:8000 (or open dashboard/index.html directly)
 ```
 

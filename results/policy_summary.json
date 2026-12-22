@@ -16,43 +16,82 @@
   "main_comparison_personalised_minus_best_single": {
     "estimate": -0.0574459724947578,
     "ci_95": [
-      -0.2223038287256719,
-      0.10858483901696284
+      -0.22230382872567425,
+      0.10858483901697237
     ],
     "gain_claimed": false,
     "ipw_estimate": -0.019725968575846187,
     "ipw_ci_95": [
-      -0.2970484300835682,
-      0.2648838898185744
+      -0.2970484300835686,
+      0.26488388981857247
     ]
   },
   "personalised_minus_one_arm_same_budget": {
     "0.50": {
       "estimate": 0.0839763820520254,
       "ci_95": [
-        -0.0035049643117826433,
-        0.17130387954824325
+        -0.0035049643117801175,
+        0.17130387954824028
       ]
     },
     "1.08": {
       "estimate": -0.06042776661473104,
       "ci_95": [
-        -0.17403310748967502,
-        0.05523321427175911
+        -0.17403310748968975,
+        0.05523321427174365
       ]
     },
     "2.00": {
       "estimate": 0.012401753646104074,
       "ci_95": [
-        -0.12491660508396726,
-        0.14773057218112604
+        -0.12491660508395197,
+        0.14773057218113902
       ]
     },
     "5.00": {
       "estimate": 0.019736826776799,
       "ci_95": [
-        -0.12539601353414406,
-        0.16781468264575353
+        -0.12539601353413465,
+        0.167814682645761
+      ]
+    }
+  },
+  "post_hoc_constant_fallback": {
+    "cv_gain_over_constant": {
+      "Higher Incentives a": -0.006218060681438153,
+      "Rigidity Rewarded a": -0.004276646617086932,
+      "Asked Questions about Workouts": -0.002443163987515762,
+      "Loss-Framed Micro-Incentives": -0.00652827385034116
+    },
+    "falls_back_to_constant": {
+      "Higher Incentives a": true,
+      "Rigidity Rewarded a": true,
+      "Asked Questions about Workouts": true,
+      "Loss-Framed Micro-Incentives": true
+    },
+    "training_average_effect": {
+      "Higher Incentives a": 0.3257182577041391,
+      "Rigidity Rewarded a": 0.33575096174398933,
+      "Asked Questions about Workouts": 0.32646511265928874,
+      "Loss-Framed Micro-Incentives": 0.3539355873899825
+    },
+    "option_shares": {
+      "Placebo Control": 0.0,
+      "Higher Incentives a": 0.0,
+      "Rigidity Rewarded a": 0.0,
+      "Asked Questions about Workouts": 0.0,
+      "Loss-Framed Micro-Incentives": 1.0
+    },
+    "minus_best_single": {
+      "estimate": -0.06649484864355659,
+      "ci_95": [
+        -0.23844566902618164,
+        0.10595464272585642
+      ],
+      "ipw_estimate": 0.009632284983365214,
+      "ipw_ci_95": [
+        -0.24344389857559506,
+        0.25594784302988843
       ]
     }
   },

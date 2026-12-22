@@ -136,6 +136,9 @@ def build() -> dict:
         "main": policy["main_comparison_personalised_minus_best_single"],
         "same_budget": policy["personalised_minus_one_arm_same_budget"],
         "control_mean": policy["control_mean_visits_evaluation"],
+        "fallback": {"minus_best_single": policy["post_hoc_constant_fallback"]["minus_best_single"],
+                     "assigned": max(policy["post_hoc_constant_fallback"]["option_shares"].items(), key=lambda kv: kv[1])[0],
+                     "all_fall_back": all(policy["post_hoc_constant_fallback"]["falls_back_to_constant"].values())},
         "budget_rules": {b: {"one_arm": r["one_arm"], "one_arm_share": r["one_arm_share"]}
                          for b, r in policy["budget_rules"]["high"].items()},
     }

@@ -112,6 +112,23 @@ to $5.08 (0.16 per $). At $1.08 the budgeted policy gains 0.01. The conclusions 
 Loss-Framed Micro-Incentives is still the best value. Redemption rates for the other arms are not published, so
 their costs may be overstated too.
 
+**Constant fallback (post hoc, added after seeing results).** None of the four effect models beats predicting a
+constant in training cross-validation (gain over a constant from -0.002 to -0.007), yet their predictions still
+spread across people. The smallest boosting setting in the grid (100 trees at learning rate 0.03) cannot get close
+to a constant, so the spread is mostly noise. In this check, a model whose cross-validated gain is not positive
+predicts its training average effect for everyone instead.
+
+- All four models fall back, so the "personalised" rule gives everyone the same arm: Loss-Framed
+  Micro-Incentives, whose raw training average (0.354) is the highest of the four (0.326 to 0.354).
+- Against the best single arm it scores -0.066 visits per week (95% CI -0.238 to +0.106); IPW +0.010
+  (-0.243 to +0.256). Its value is identical to the "Everyone: Loss-Framed Micro-Incentives" row.
+- The planned result (-0.057, CI -0.222 to +0.109) is unchanged and remains the main comparison.
+
+So the noisy models do not explain the null. Without them, the rule picks among four arms whose effects are nearly
+tied, and choosing on raw training averages repeats the winner's curse (the planned best single arm was chosen on
+shrunken ones). The test could not have shown a gain from targeting, because there is no detectable heterogeneity
+to target (Phase 4). The right reading is "no evidence that personalising helps", not "personalising is worse".
+
 ## What a company should do
 
 - **Do not personalise with this data.** The gain is not distinguishable from zero, and it adds model risk.

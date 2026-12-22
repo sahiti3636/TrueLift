@@ -18,7 +18,7 @@ from src.data.covariates import mean_visits, pre_period_covariates
 from src.effects.ate import estimate_effects
 from src.effects.multitest import holm
 from src.hte.evaluate import blp, characteristics, gates, rate
-from src.hte.models import FEATURES, fit_causal_forest, fit_dr_learner, stratified_folds
+from src.hte.models import FEATURES, cv_gain_over_constant, fit_causal_forest, fit_dr_learner, stratified_folds
 from src.viz.hte import plot_gates, plot_toc
 from src.winners.shrinkage import shrink
 from src.winners.validate import half_split
@@ -164,9 +164,7 @@ def main() -> None:
         "chosen_arms_training_posterior_mean": chosen.to_dict(),
         "heterogeneity_detected": main_model["detected"].to_dict(),
         "dr_learner": main_model.drop(columns=["model"]).to_dict(orient="index"),
-        "effect_model_cv_gain_over_constant": {
-            name: 1 - min(r["cv_mse"] for r in model.tuning["effect"]) / model.tuning["effect"][0]["cv_mse_constant"]
-            for name, model in fitted.items()},
+        "effect_model_cv_gain_over_constant": {name: cv_gain_over_constant(model) for name, model in fitted.items()},
         "tuned_settings": {name: model.params for name, model in fitted.items()},
         "repeated_splits": {
             "splits": int(h["repeated_splits"]),

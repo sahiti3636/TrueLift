@@ -256,7 +256,7 @@
       { accent: "var(--s3)", label: "Personalised vs best single programme", value: `<span class="cu" data-to="${pm.estimate}" data-d="2" data-sign="1">0</span><small>visits/wk</small>`,
         detail: `95% CI ${signed(pm.ci_95[0])} to ${signed(pm.ci_95[1])} · no gain claimed` },
       { accent: "var(--ink-2)", label: "Share of the effect that lasts", value: `<span class="cu" data-to="${lt.share_of_average_effect_lasting * 100}" data-suffix="%">0</span>`,
-        detail: `average programme ${num(lt.mean_effect_during, 3)} during → ${num(lt.mean_effect_after, 3)} in weeks 5–8 (CI ${ci(...lt.mean_effect_after_95, 3)})` },
+        detail: `average programme ${num(lt.mean_effect_during, 3)} during → ${num(lt.mean_effect_after, 3)} in weeks 5–8; upper 95% limit ${pct(lt.mean_effect_after_95[1] / lt.mean_effect_during)} of the in-programme effect` },
     ];
     $("#kpis").innerHTML = kpis.map(k => `<div class="kpi" style="--accent:${k.accent}"><div class="label">${k.label}</div><div class="value">${k.value}</div><div class="detail">${k.detail}</div></div>`).join("");
     for (const el of $$(".cu", $("#kpis"))) {
@@ -681,7 +681,8 @@
   /* ================================================================== 04 POLICY */
   const best = D.policy.summary.best_single_arm;
   function policyRows() {
-    return D.policy.values.filter(r => r.scenario === state.cost && r.policy !== "Best single arm").map(r => {
+    // "Best single arm" duplicates its Everyone row; the post hoc fallback row duplicates the arm it assigns.
+    return D.policy.values.filter(r => r.scenario === state.cost && r.policy !== "Best single arm" && !r.policy.includes("fallback")).map(r => {
       let kind, label, budget = null;
       if (r.policy === "Control for everyone") { kind = "bench"; label = "Control for everyone"; }
       else if (r.policy === "Random arm") { kind = "bench"; label = "Random programme"; }
@@ -744,7 +745,7 @@
     rows: policyRows().sort((a, b) => a.spend - b.spend).map(r => [r.policy, signed(r.gain, 3), r.gain_lo != null ? ci(r.gain_lo, r.gain_hi, 3) : "—", money(r.spend), r.per_dollar != null ? `${num(r.per_dollar)} (${ci(r.per_dollar_lo, r.per_dollar_hi)})` : "—"]) });
 
   function renderVersus() {
-    const m = D.policy.summary.main;
+    const m = D.policy.summary.main, fb = D.policy.summary.fallback;
     const W = 300, H = 44;
     const lo = Math.min(m.ci_95[0], m.ipw_ci_95[0]) - 0.02, hi = Math.max(m.ci_95[1], m.ipw_ci_95[1]) + 0.02;
     $("#versus-card").innerHTML = `
@@ -754,8 +755,9 @@
         <div class="big">${signed(m.estimate)}</div>
         <div class="ci">visits/week · 95% CI ${signed(m.ci_95[0])} to ${signed(m.ci_95[1])}</div>
         <div id="versus-svg" style="margin-top:12px"></div>
-        <span class="verdict-chip">No gain claimed: the interval includes zero</span>
+        <span class="verdict-chip">No evidence of a gain: the interval includes zero</span>
         <p>Inverse-probability weighting agrees: ${signed(m.ipw_estimate)} (${signed(m.ipw_ci_95[0])} to ${signed(m.ipw_ci_95[1])}).</p>
+        <p>Post hoc check: the effect models never beat a constant in cross-validation. Falling back to a constant makes the rule give everyone ${fb.assigned}: ${signed(fb.minus_best_single.estimate)} (${signed(fb.minus_best_single.ci_95[0])} to ${signed(fb.minus_best_single.ci_95[1])}). No evidence either way that targeting helps.</p>
       </div>`;
     const box = $("#versus-svg"), w = box.clientWidth || W;
     const svg = svgIn(box, w, H + 16, "Interval for personalised minus best single");

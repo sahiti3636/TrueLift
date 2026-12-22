@@ -29,15 +29,19 @@ def test_matches_brute_force_dummy_regression():
     columns = [(rows["arm"].eq(arm) & rows["week"].between(*span)).to_numpy(float)
                for span in periods.values() for arm in ["a", "b"]]
     people = pd.get_dummies(rows["participant_id"]).to_numpy(float)
-    weeks = pd.get_dummies(rows["cohort"] + rows["week"].astype(str)).to_numpy(float)
+    # Person dummies span each cohort's week dummies, so drop one week per cohort. The design then has full
+    # rank and an exact inverse; pinv on the rank-deficient version depends on how NumPy treats tiny singular values.
+    labels = rows["cohort"].astype(str) + "_" + rows["week"].astype(str)
+    weeks = pd.get_dummies(labels).drop(columns=labels.groupby(rows["cohort"]).first().to_numpy()).to_numpy(float)
     x = np.column_stack([*columns, people, weeks])
+    assert np.linalg.matrix_rank(x) == x.shape[1]
     y, w = rows["y"].to_numpy(), authors_weight(rows).to_numpy()
-    bread = np.linalg.pinv(x.T @ (w[:, None] * x))
+    bread = np.linalg.inv(x.T @ (w[:, None] * x))
     beta = bread @ x.T @ (w * y)
     scores = pd.DataFrame(x * (w * (y - x @ beta))[:, None]).groupby(rows["participant_id"]).sum().to_numpy()
     sandwich = bread @ scores.T @ scores @ bread
     n, g = len(rows), rows["participant_id"].nunique()
-    n_week_effects = weeks.shape[1] - 2  # one dropped per cohort
+    n_week_effects = weeks.shape[1]  # one already dropped per cohort
     factor = g / (g - 1) * (n - 1) / (n - 4 - n_week_effects)
 
     np.testing.assert_allclose(result.estimate, beta[:4], atol=1e-8)

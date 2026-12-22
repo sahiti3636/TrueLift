@@ -14,13 +14,16 @@ import pandas as pd
 
 from src.config import load_config
 from src.hte.analyse import choose_arms, comparison, load_data
-from src.hte.models import fit_dr_learner, stratified_folds
+from src.hte.models import cv_gain_over_constant, fit_dr_learner, stratified_folds, with_constant_fallback
 from src.policy.evaluate import bootstrap_means, contributions, per_person
 from src.policy.learn import (assign_with_price, everyone, mixed, one_hot, personalised, predicted_spend,
                               random_arms, uniform_within_budget, within_budget)
 from src.viz.policy import plot_policies
 
 CONTROL_LABEL = "Control for everyone"
+# Post hoc (logged in docs/analysis_plan.md): effect models that do not beat a constant in training
+# cross-validation predict their training average effect for everyone.
+FALLBACK_LABEL = "Personalised, constant fallback (post hoc)"
 
 
 def fit_arm_models(data: dict, train: np.ndarray, arms: list[str], cfg: dict) -> dict:
@@ -131,6 +134,9 @@ def main() -> None:
     models = fit_arm_models(data, train, arms, cfg)
     effect_tr, visits_tr = predictions(models, arms, data["x"][train])
     effect_ev, visits_ev = predictions(models, arms, data["x"][ev])
+    fallback = {name: with_constant_fallback(model) for name, model in models.items()}
+    effect_ev_fallback, _ = predictions(fallback, arms, data["x"][ev])
+    fallback_policy = personalised(effect_ev_fallback)
 
     # Evaluation half: what each person received, and the chance of each option in their cohort.
     received = pd.Series(data["arm"][ev]).map({name: k for k, name in enumerate(options)}).fillna(-1).astype(int).to_numpy()
@@ -151,6 +157,7 @@ def main() -> None:
         rate, flat = cost_rates(options, spec, weeks)
         policies, meta[scenario] = build_policies(effect_tr, visits_tr, effect_ev, visits_ev, chosen.to_numpy(),
                                                   rate, flat, weeks, pol["budget_grid"], best, arms)
+        policies[FALLBACK_LABEL] = fallback_policy
         for name, policy in policies.items():
             spend_terms = weeks * per_person(policy * rate, g_dr) + policy @ flat
             columns += [per_person(policy, g_dr), per_person(policy, g_ipw), spend_terms]
@@ -193,6 +200,20 @@ def main() -> None:
             "ipw_ci_95": [headline["gain_vs_best_single_ipw_low"], headline["gain_vs_best_single_ipw_high"]],
         },
         "personalised_minus_one_arm_same_budget": same_budget,
+        "post_hoc_constant_fallback": {
+            "cv_gain_over_constant": {name: cv_gain_over_constant(model) for name, model in models.items()},
+            "falls_back_to_constant": {name: bool(model.constant) for name, model in fallback.items()},
+            "training_average_effect": {name: model.effect_mean for name, model in models.items()},
+            "option_shares": {option: float(share) for option, share in zip(options, fallback_policy.mean(axis=0))},
+            "minus_best_single": {
+                "estimate": main_table.loc[FALLBACK_LABEL, "gain_vs_best_single"],
+                "ci_95": [main_table.loc[FALLBACK_LABEL, "gain_vs_best_single_low"],
+                          main_table.loc[FALLBACK_LABEL, "gain_vs_best_single_high"]],
+                "ipw_estimate": main_table.loc[FALLBACK_LABEL, "gain_vs_best_single_ipw"],
+                "ipw_ci_95": [main_table.loc[FALLBACK_LABEL, "gain_vs_best_single_ipw_low"],
+                              main_table.loc[FALLBACK_LABEL, "gain_vs_best_single_ipw_high"]],
+            },
+        },
         "control_mean_visits_evaluation": float(main_table.loc[CONTROL_LABEL, "value"]),
         "budget_rules": {scenario: {f"{b:.2f}": {**m, "one_arm": options[m["one_arm_option"]]}
                                     for b, m in rule.items()} for scenario, rule in meta.items()},

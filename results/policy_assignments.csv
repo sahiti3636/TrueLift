@@ -15,6 +15,7 @@ high,Personalised within $2.00,0.023408423114593537,0.015279138099902057,0.05922
 high,One arm within $2.00,0.0,0.0,0.0,1.0,0.0
 high,Personalised within $5.00,0.0,0.12464903689193602,0.2257917074763304,0.28805093046033303,0.3615083251714006
 high,One arm within $5.00,0.0,0.0,0.0,1.0,0.0
+high,"Personalised, constant fallback (post hoc)",0.0,0.0,0.0,0.0,1.0
 low,Control for everyone,1.0,0.0,0.0,0.0,0.0
 low,Random arm,0.0,0.25,0.25,0.25,0.25
 low,Best single arm,0.0,1.0,0.0,0.0,0.0
@@ -31,6 +32,7 @@ low,Personalised within $2.00,0.024812275546849494,0.007574273587985635,0.120502
 low,One arm within $2.00,0.0,0.0,0.0,1.0,0.0
 low,Personalised within $5.00,0.0,0.17492654260528892,0.31351616062683646,0.2336598106431603,0.2778974861247143
 low,One arm within $5.00,0.0,0.0,0.0,1.0,0.0
+low,"Personalised, constant fallback (post hoc)",0.0,0.0,0.0,0.0,1.0
 table_s6,Control for everyone,1.0,0.0,0.0,0.0,0.0
 table_s6,Random arm,0.0,0.25,0.25,0.25,0.25
 table_s6,Best single arm,0.0,1.0,0.0,0.0,0.0
@@ -47,3 +49,4 @@ table_s6,Personalised within $2.00,0.030754162585700295,0.07952987267384917,0.03
 table_s6,One arm within $2.00,0.0,0.0,0.0,1.0,0.0
 table_s6,Personalised within $5.00,0.0,0.1961475677440418,0.263728370878224,0.24603330068560236,0.2940907606921319
 table_s6,One arm within $5.00,0.047619047619037964,0.9523809523814057,0.0,0.0,0.0
+table_s6,"Personalised, constant fallback (post hoc)",0.0,0.0,0.0,0.0,1.0
