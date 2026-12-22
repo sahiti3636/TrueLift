@@ -15,6 +15,14 @@ control. It asks the questions a product team would ask before launching one:
 
 Every number below is produced by code in this repository (`make all`).
 
+### Interactive dashboard
+
+**[Open the dashboard →](https://sahiti3636.github.io/TrueLift/)** Explore all 53 effects under five estimators,
+replay the shrinkage, draw any of the 1,000 held-out splits, compare policies under three cost assumptions, and
+spotlight a single programme across every analysis.
+
+[![TrueLift dashboard](dashboard/preview.png)](https://sahiti3636.github.io/TrueLift/)
+
 ## Key results
 
 | Question | Answer |
@@ -90,8 +98,9 @@ from the authors' OSF project (the view-only link in the paper) and checks every
 git clone https://github.com/sahiti3636/TrueLift.git
 cd TrueLift
 make setup    # virtual environment and pinned packages
-make all      # download data, run every phase, rebuild notebooks (about 9 minutes on a laptop once the data is downloaded)
-make test     # 51 tests of the estimators on simulated data
+make all      # download data, run every phase, rebuild notebooks and dashboard (about 9 minutes on a laptop once the data is downloaded)
+make test     # 56 tests: estimators on simulated data, plus a check that the dashboard matches results/
+make serve    # dashboard at http://localhost:8000 (or open dashboard/index.html directly)
 ```
 
 Without `make`, run `python -m src.pipeline` after installing `requirements.txt`. Single phases have their own
@@ -103,6 +112,7 @@ configs/     settings, published odds, arm costs, published estimates
 docs/        data dictionary, analysis plan, notes for each phase, report
 src/         all code (data, effects, winners, hte, policy, longterm, viz)
 notebooks/   one thin notebook per phase
+dashboard/   static interactive dashboard (plain JS + SVG); data.js is generated from results/
 results/     every headline number (csv/json) and figure
 tests/       estimator tests on simulated data
 ```

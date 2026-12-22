@@ -20,6 +20,7 @@ STEPS = [
     ("policy", ["src.policy.analyse"]),
     ("longterm", ["src.longterm.analyse"]),
     ("notebooks", ["src.notebooks"]),
+    ("dashboard", ["src.dashboard"]),
 ]
 
 

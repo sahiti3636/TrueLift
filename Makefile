@@ -1,6 +1,6 @@
 PY ?= .venv/bin/python
 
-.PHONY: setup data audit replicate split design effects winners hte policy longterm notebooks test all
+.PHONY: setup data audit replicate split design effects winners hte policy longterm notebooks dashboard serve test all
 
 setup:
 	python3.12 -m venv .venv
@@ -41,7 +41,13 @@ longterm:
 notebooks:
 	$(PY) -m src.notebooks
 
+dashboard:
+	$(PY) -m src.dashboard
+
+serve:
+	$(PY) -m http.server 8000 --directory dashboard
+
 test:
 	$(PY) -m pytest -q
 
-all: data audit replicate split design effects winners hte policy longterm notebooks
+all: data audit replicate split design effects winners hte policy longterm notebooks dashboard

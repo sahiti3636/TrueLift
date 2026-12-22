@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrueLift — what really works in a 61,000-person incentive experiment</title>
+  <meta name="description" content="Interactive reanalysis of the 24 Hour Fitness megastudy: per-arm effects, the winner's curse, personalisation and lasting effects.">
+  <meta property="og:title" content="TrueLift — what really works in a 61,000-person incentive experiment">
+  <meta property="og:description" content="Per-arm effects, the winner's curse, personalisation and lasting effects in the 24 Hour Fitness megastudy.">
+  <meta property="og:image" content="https://sahiti3636.github.io/TrueLift/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 18 L9 12 L13 15 L21 6' fill='none' stroke='%23338ced' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='21' cy='6' r='2.4' fill='%23e76624'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply a saved theme before first paint, so there is no flash.
+    // ?theme=light|dark in the URL wins over the saved choice.
+    try {
+      const q = new URLSearchParams(location.search).get("theme");
+      const t = q || localStorage.getItem("truelift-theme");
+      if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#effects">Skip to the results</a>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="TrueLift, back to top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 L9 12 L13 15 L21 6" /><circle cx="21" cy="6" r="2.2" /></svg>
+      <span>TrueLift</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#effects" data-section="effects"><i>01</i>Effects</a>
+      <a href="#winners" data-section="winners"><i>02</i>Winner's curse</a>
+      <a href="#hte" data-section="hte"><i>03</i>Who benefits</a>
+      <a href="#policy" data-section="policy"><i>04</i>Policy</a>
+      <a href="#lasting" data-section="lasting"><i>05</i>Lasting</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="search" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="search-list">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16 L20.5 20.5"/></svg>
+        <input id="search" type="text" placeholder="Spotlight a programme…" autocomplete="off" aria-autocomplete="list" aria-controls="search-list">
+        <kbd>/</kbd>
+        <ul id="search-list" role="listbox" hidden></ul>
+      </div>
+      <button class="icon-btn" id="theme" aria-label="Switch between light and dark">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <canvas id="hero-field" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow"><span class="pulse"></span> Reanalysis · Milkman et al., <em>Nature</em> 2021</p>
+            <h1>53 ways to get people to the gym.<br><span class="grad">Which ones really work?</span></h1>
+            <p class="lede" id="hero-lede"></p>
+          </div>
+          <figure class="hero-viz" aria-label="Every programme's estimate, raw and after shrinkage">
+            <figcaption>
+              <div><span class="hv-title">53 programme estimates</span><span class="hv-sub" id="hv-sub"></span></div>
+              <div class="seg small" id="hero-seg" role="radiogroup" aria-label="Raw or shrunk"></div>
+            </figcaption>
+            <div id="hero-chart"></div>
+          </figure>
+        </div>
+        <div class="kpis" id="kpis"></div>
+        <div class="hero-foot">
+          <a class="btn primary" href="#effects">Explore the results <span aria-hidden="true">↓</span></a>
+          <a class="btn ghost" href="https://github.com/sahiti3636/TrueLift">Code on GitHub</a>
+          <a class="btn ghost" href="https://github.com/sahiti3636/TrueLift/blob/main/docs/report.md">Read the report</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 EFFECTS -->
+    <section class="chapter" id="effects">
+      <div class="chapter-head reveal">
+        <p class="kicker"><i>01</i> Treatment effects</p>
+        <h2>Most programmes help a little. <span class="dim">None hurt.</span></h2>
+        <p class="sub" id="effects-sub"></p>
+      </div>
+      <div class="toolbar reveal" role="group" aria-label="Effect explorer filters">
+        <div class="seg" id="method-seg" role="radiogroup" aria-label="Estimator"></div>
+        <div class="seg small" id="test-seg" role="radiogroup" aria-label="Multiple-testing correction"></div>
+        <div class="seg small" id="sort-seg" role="radiogroup" aria-label="Sort"></div>
+      </div>
+      <div class="grid-2-1">
+        <figure class="card reveal" id="forest-card">
+          <figcaption class="card-head">
+            <div><h3>Extra gym visits per week, by programme</h3><p class="note">Dot = estimate vs placebo control · line = 95% CI</p></div>
+            <button class="table-toggle" data-chart="forest">Table</button>
+          </figcaption>
+          <div class="legend" id="forest-legend"></div>
+          <div class="chart" id="forest"></div>
+        </figure>
+        <aside class="stack">
+          <div class="card reveal" id="method-stats"></div>
+          <div class="card reveal">
+            <div class="card-head"><div><h3>Variance removed by adjusting for past visits</h3><p class="note">Median across arms · bar spans the range</p></div></div>
+            <div class="chart" id="variance"></div>
+            <p class="foot" id="variance-foot"></p>
+          </div>
+          <div class="card reveal callout" id="weights-callout"></div>
+          <div class="card reveal" id="replication-card"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 02 WINNERS -->
+    <section class="chapter" id="winners">
+      <div class="chapter-head reveal">
+        <p class="kicker"><i>02</i> The winner's curse</p>
+        <h2>The best-looking programme <span class="grad-warm">got lucky.</span></h2>
+        <p class="sub" id="winners-sub"></p>
+      </div>
+      <div class="toolbar reveal">
+        <div class="seg" id="analysis-seg" role="radiogroup" aria-label="Which estimates"></div>
+        <button class="btn ghost sm" id="replay-shrink">↻ Replay shrinkage</button>
+      </div>
+      <div class="grid-1-1">
+        <figure class="card reveal">
+          <figcaption class="card-head">
+            <div><h3>Raw estimate → after empirical-Bayes shrinkage</h3><p class="note">Each line is one programme · noisier estimates move further</p></div>
+            <button class="table-toggle" data-chart="slope">Table</button>
+          </figcaption>
+          <div class="legend" id="slope-legend"></div>
+          <div class="chart" id="slope"></div>
+          <p class="foot" id="slope-foot"></p>
+        </figure>
+        <div class="stack">
+          <figure class="card reveal">
+            <figcaption class="card-head">
+              <div><h3>1,000 held-out checks</h3><p class="note">Pick the winner on one half, measure it on the other. Overstatement = first half − second half.</p></div>
+              <button class="table-toggle" data-chart="hist">Table</button>
+            </figcaption>
+            <div class="legend" id="hist-legend"></div>
+            <div class="chart" id="hist"></div>
+          </figure>
+          <div class="card reveal draw" id="draw-card">
+            <div class="card-head">
+              <div><h3>Draw one of the real splits</h3><p class="note">Recorded in <code>results/winners_splits.csv</code></p></div>
+              <button class="btn primary sm" id="draw-btn">Draw a split</button>
+            </div>
+            <div id="draw-body"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 HTE -->
+    <section class="chapter" id="hte">
+      <div class="chapter-head reveal">
+        <p class="kicker"><i>03</i> Heterogeneous effects</p>
+        <h2>We looked for people who benefit more. <span class="dim">The data can't tell them apart.</span></h2>
+        <p class="sub" id="hte-sub"></p>
+      </div>
+      <div class="grid-1-1">
+        <figure class="card reveal">
+          <figcaption class="card-head">
+            <div><h3>Calibration test on the held-out half</h3><p class="note">Slope 1 = predicted differences are real · 0 = no signal. Click a row for its groups.</p></div>
+            <button class="table-toggle" data-chart="calib">Table</button>
+          </figcaption>
+          <div class="legend" id="calib-legend"></div>
+          <div class="chart" id="calib"></div>
+        </figure>
+        <figure class="card reveal">
+          <figcaption class="card-head">
+            <div><h3 id="gates-title">Effect by predicted-benefit fifth</h3><p class="note">GATES: if targeting worked, bars would climb from left to right</p></div>
+            <button class="table-toggle" data-chart="gates">Table</button>
+          </figcaption>
+          <div class="legend" id="gates-legend"></div>
+          <div class="chart" id="gates"></div>
+          <p class="foot" id="gates-foot"></p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 04 POLICY -->
+    <section class="chapter" id="policy">
+      <div class="chapter-head reveal">
+        <p class="kicker"><i>04</i> Budget-constrained policy</p>
+        <h2>Targeting doesn't pay. <span class="grad">Cost does.</span></h2>
+        <p class="sub" id="policy-sub"></p>
+      </div>
+      <div class="toolbar reveal">
+        <div class="seg" id="cost-seg" role="radiogroup" aria-label="Cost assumption"></div>
+      </div>
+      <div class="grid-2-1">
+        <figure class="card reveal">
+          <figcaption class="card-head">
+            <div><h3>Extra visits per week vs spend per person</h3><p class="note">Evaluation half · doubly robust estimates · 95% bootstrap CI</p></div>
+            <button class="table-toggle" data-chart="frontier">Table</button>
+          </figcaption>
+          <div class="legend" id="frontier-legend"></div>
+          <div class="chart" id="frontier"></div>
+        </figure>
+        <aside class="stack">
+          <div class="card reveal" id="versus-card"></div>
+          <figure class="card reveal">
+            <figcaption class="card-head">
+              <div><h3>Extra visits per dollar</h3><p class="note">Everyone gets one programme</p></div>
+              <button class="table-toggle" data-chart="perdollar">Table</button>
+            </figcaption>
+            <div class="chart" id="perdollar"></div>
+          </figure>
+        </aside>
+      </div>
+      <div class="card reveal budget">
+        <div class="card-head">
+          <div><h3>Same budget, two strategies</h3><p class="note">Personalised minus one cheap arm given to a random share · high-cost bound</p></div>
+        </div>
+        <div class="budget-row">
+          <div class="budget-slider">
+            <label for="budget">Budget per person</label>
+            <input type="range" id="budget" min="0" max="3" step="1" value="1">
+            <div class="ticks" id="budget-ticks"></div>
+          </div>
+          <div class="chart" id="budget-chart"></div>
+          <div class="budget-text" id="budget-text"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 LASTING -->
+    <section class="chapter" id="lasting">
+      <div class="chapter-head reveal">
+        <p class="kicker"><i>05</i> After the incentives stop</p>
+        <h2>The lift <span class="grad-warm">switches off</span> with the rewards.</h2>
+        <p class="sub" id="lasting-sub"></p>
+      </div>
+      <div class="toolbar reveal">
+        <div class="seg" id="window-seg" role="radiogroup" aria-label="Follow-up window"></div>
+      </div>
+      <div class="grid-2-1">
+        <figure class="card reveal">
+          <figcaption class="card-head">
+            <div><h3>Effect during the programme vs after it</h3><p class="note">Each dot is a programme · diagonal = the effect fully lasts</p></div>
+            <button class="table-toggle" data-chart="scatter">Table</button>
+          </figcaption>
+          <div class="legend" id="scatter-legend"></div>
+          <div class="chart" id="scatter"></div>
+        </figure>
+        <aside class="stack">
+          <figure class="card reveal">
+            <figcaption class="card-head"><div><h3>Average programme</h3><p class="note">Mean effect, extra visits per week</p></div></figcaption>
+            <div class="chart" id="decay"></div>
+          </figure>
+          <div class="card reveal" id="rank-card"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="chapter closing" id="takeaways">
+      <div class="chapter-head reveal">
+        <p class="kicker"><i>→</i> What a company should do</p>
+        <h2>Four decisions, backed by the numbers above.</h2>
+      </div>
+      <ol class="takeaways" id="takeaways-list"></ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>TrueLift</strong> · Sahiti Potini · Data: Milkman et al., “Megastudies improve the impact of applied behavioural science”, <em>Nature</em> 600, 478–483 (2021).
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/sahiti3636/TrueLift">GitHub</a>
+      <a href="https://github.com/sahiti3636/TrueLift/blob/main/docs/report.md">Report</a>
+      <a href="https://github.com/sahiti3636/TrueLift/blob/main/docs/analysis_plan.md">Analysis plan</a>
+    </div>
+    <p class="fine">Every number on this page is generated by <code>python -m src.dashboard</code> from the repository's <code>results/</code>.</p>
+  </footer>
+
+  <!-- Arm spotlight drawer -->
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="drawer-title">
+    <button class="icon-btn close" id="drawer-close" aria-label="Close spotlight">✕</button>
+    <div id="drawer-body"></div>
+  </aside>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
