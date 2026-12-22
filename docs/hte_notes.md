@@ -92,9 +92,9 @@ Intervals come from 1,000 bootstrap draws within arm x cohort cells.
 |---|---|---|---|
 | Any programme | 0.56, p = 0.07 | **0.32, p = 0.015** | 0.23, p = 0.76 |
 | Higher Incentives a | -0.02, p = 0.95 | -0.03, p = 0.90 | 0.20, p = 0.87 |
-| Rigidity Rewarded a | 0.14, p = 0.53 | 0.16, p = 0.50 | 0.24, p = 0.87 |
+| Rigidity Rewarded a | 0.14, p = 0.53 | 0.16, p = 0.50 | 0.26, p = 0.86 |
 | Asked Questions about Workouts | 0.12, p = 0.60 | -0.31, p = 0.07 | 1.47, p = 0.21 |
-| Loss-Framed Micro-Incentives | 0.15, p = 0.59 | 0.08, p = 0.71 | 0.80, p = 0.43 |
+| Loss-Framed Micro-Incentives | 0.15, p = 0.59 | 0.08, p = 0.71 | 0.81, p = 0.42 |
 
 For the pooled comparison, the T-learner also has a significant top-minus-bottom gap (0.20, p = 0.008) and
 ranking curve (AUTOC p = 0.025). The plan names the DR-learner as the deciding model before any results, so the
@@ -142,7 +142,9 @@ a younger age.
   a 5% false-positive rate.
 - **Causal forest:** estimates the chance of treatment itself (logistic regression with cohort indicators),
   because econml cannot use known probabilities. It is the most cautious model: its predicted effects vary least
-  (SD 0.03 to 0.07, against 0.08 to 0.31 for the DR-learner).
+  (SD 0.03 to 0.07, against 0.08 to 0.31 for the DR-learner). Its results can change in the second or third
+  decimal on another machine or operating-system version: tiny floating-point differences change its tree
+  splits. All other results reproduce to about 1e-13.
 - **Repeated splits:** use the DR-learner and calibration test only, as logged in the plan.
 - **Saved predictions:** DR-learner predictions for the evaluation half are in
   `data/processed/hte_predictions.parquet`, which is git-ignored.

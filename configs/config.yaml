@@ -82,3 +82,5 @@ policy:
   budget_grid: [0.50, 1.08, 2.00, 5.00]
   cost_bound: high           # primary; "low" is the sensitivity check
   bootstrap_draws: 2000
+  table_s6_cost_per_person:  # sensitivity: redeemed incentives per person, supplement Table S6
+    Higher Incentives a: 5.25  # the only chosen arm in Table S6

@@ -1,23 +1,23 @@
 {
   "control_mean_visits": 1.478114983974359,
   "main": {
-    "mean_effect_mu": 0.13051260399343054,
-    "mean_effect_se": 0.017417929306476006,
-    "spread_tau": 0.04976809479949729,
+    "mean_effect_mu": 0.13051260399343045,
+    "mean_effect_se": 0.017417929306476027,
+    "spread_tau": 0.049768094799497585,
     "spread_tau_95": [
-      0.03171308358404304,
-      0.07053941824517411
+      0.03171308358404352,
+      0.0705394182451743
     ],
     "winner": "Rigidity Rewarded a",
-    "winner_raw": 0.31459248872643997,
-    "winner_shrunk": 0.22142545055441493,
+    "winner_raw": 0.31459248872644013,
+    "winner_shrunk": 0.2214254505544155,
     "winner_shrunk_95": [
-      0.14581009771841696,
-      0.2970408033904129
+      0.14581009771841735,
+      0.29704080339041367
     ],
-    "winner_raw_lift": 0.21283356987598012,
-    "winner_shrunk_lift": 0.14980258840150965,
-    "share_of_raw_effect_removed": 0.29615150237436294,
+    "winner_raw_lift": 0.21283356987598023,
+    "winner_shrunk_lift": 0.14980258840151003,
+    "share_of_raw_effect_removed": 0.2961515023743615,
     "winner_after_shrinkage": "Rigidity Rewarded a",
     "chance_winner_is_truly_best": 0.30642,
     "top_five_raw": [
@@ -38,30 +38,30 @@
     "simulation": {
       "mean_overstatement": 0.08156682359421738,
       "simulation_error": 0.00013514236407636027,
-      "mean_winning_estimate": 0.2911114404063863,
-      "mean_true_effect_of_winner": 0.20954461681216893,
+      "mean_winning_estimate": 0.2911114404063867,
+      "mean_true_effect_of_winner": 0.20954461681216932,
       "chance_winner_is_truly_best": 0.26748,
-      "mean_true_effect_of_best_arm": 0.24363841504962291
+      "mean_true_effect_of_best_arm": 0.2436384150496235
     }
   },
   "main_independent_errors": {
-    "mean_effect_mu": 0.13045838249668237,
-    "mean_effect_se": 0.009615021229411299,
-    "spread_tau": 0.04760510861764004,
+    "mean_effect_mu": 0.130458382496674,
+    "mean_effect_se": 0.009615021229385713,
+    "spread_tau": 0.04760510861737008,
     "spread_tau_95": [
-      0.028196526299383393,
-      0.06903075476316961
+      0.028196526299383982,
+      0.06903075476316975
     ],
     "winner": "Rigidity Rewarded a",
-    "winner_raw": 0.31459248872643997,
-    "winner_shrunk": 0.21364430604382226,
+    "winner_raw": 0.31459248872644013,
+    "winner_shrunk": 0.21364430604330048,
     "winner_shrunk_95": [
-      0.14378976740752358,
-      0.28349884468012093
+      0.14378976740721044,
+      0.2834988446793905
     ],
-    "winner_raw_lift": 0.21283356987598012,
-    "winner_shrunk_lift": 0.14453835348409427,
-    "share_of_raw_effect_removed": 0.32088554654081136,
+    "winner_raw_lift": 0.21283356987598023,
+    "winner_shrunk_lift": 0.14453835348374128,
+    "share_of_raw_effect_removed": 0.32088554654247026,
     "winner_after_shrinkage": "Rigidity Rewarded a",
     "chance_winner_is_truly_best": 0.28172,
     "top_five_raw": [
@@ -82,30 +82,30 @@
     "simulation": {
       "mean_overstatement": 0.08832240402221737,
       "simulation_error": 0.0001284946450612907,
-      "mean_winning_estimate": 0.29107735490154923,
-      "mean_true_effect_of_winner": 0.20275495087933193,
+      "mean_winning_estimate": 0.2910773549011309,
+      "mean_true_effect_of_winner": 0.20275495087891354,
       "chance_winner_is_truly_best": 0.24365,
-      "mean_true_effect_of_best_arm": 0.23866759855136369
+      "mean_true_effect_of_best_arm": 0.23866759855074168
     }
   },
   "paper": {
-    "mean_effect_mu": 0.16286812949785567,
-    "mean_effect_se": 0.029081389219975332,
-    "spread_tau": 0.049769780587553554,
+    "mean_effect_mu": 0.162868129497856,
+    "mean_effect_se": 0.029081389219975277,
+    "spread_tau": 0.04976978058755191,
     "spread_tau_95": [
       0.0,
-      0.08333164030879012
+      0.08333164030878995
     ],
     "winner": "Bonus for Returning after Missed Workouts b",
-    "winner_raw": 0.40275957024663567,
-    "winner_shrunk": 0.2150762300301142,
+    "winner_raw": 0.4027595702466367,
+    "winner_shrunk": 0.21507623003011175,
     "winner_shrunk_95": [
-      0.11293248921552036,
-      0.31721997084470804
+      0.11293248921551961,
+      0.3172199708447039
     ],
-    "winner_raw_lift": 0.27248189390766797,
-    "winner_shrunk_lift": 0.14550710354874877,
-    "share_of_raw_effect_removed": 0.46599349607407425,
+    "winner_raw_lift": 0.2724818939076687,
+    "winner_shrunk_lift": 0.14550710354874713,
+    "share_of_raw_effect_removed": 0.4659934960740818,
     "winner_after_shrinkage": "Choice of Gain- or Loss-Framed Micro-Incentives",
     "chance_winner_is_truly_best": 0.10914,
     "top_five_raw": [
@@ -125,34 +125,34 @@
     "arms_with_interval_above_zero": 53,
     "simulation": {
       "mean_overstatement": 0.17211344907979736,
-      "simulation_error": 0.0002187151524136752,
-      "mean_winning_estimate": 0.38912490035561464,
-      "mean_true_effect_of_winner": 0.2170114512758173,
+      "simulation_error": 0.00021871515241367516,
+      "mean_winning_estimate": 0.3891249003556132,
+      "mean_true_effect_of_winner": 0.21701145127581586,
       "chance_winner_is_truly_best": 0.1371,
-      "mean_true_effect_of_best_arm": 0.27599777244960083
+      "mean_true_effect_of_best_arm": 0.27599777244959744
     }
   },
   "split_sample": {
     "splits": 1000,
-    "mean_first_half_estimate": 0.3489074401005422,
-    "mean_shrunk_estimate": 0.19571930281440314,
+    "mean_first_half_estimate": 0.34890744010054214,
+    "mean_shrunk_estimate": 0.19571930281464756,
     "mean_second_half_estimate": 0.22787892121785586,
     "overstatement_raw": {
-      "mean": 0.1210285188826863,
-      "p10": 0.010154486166765115,
-      "p90": 0.2419698937663848,
+      "mean": 0.12102851888268633,
+      "p10": 0.010154486166765274,
+      "p90": 0.24196989376638464,
       "share_of_splits_positive": 0.917
     },
     "overstatement_shrunk": {
-      "mean": -0.03215961840345274,
-      "p10": -0.13468695405067865,
-      "p90": 0.08138501769981189
+      "mean": -0.03215961840320828,
+      "p10": -0.13468695405139497,
+      "p90": 0.08138501769956807
     },
-    "overstatement_relative_to_second_half": 0.5311088811368434,
-    "reduction_in_absolute_bias": 0.7342806579776023,
-    "reduction_in_mse": 0.562199360549678,
-    "mse_raw": 0.0053415294973397035,
-    "mse_shrunk": 0.0023385250295780793,
+    "overstatement_relative_to_second_half": 0.5311088811368435,
+    "reduction_in_absolute_bias": 0.7342806579796222,
+    "reduction_in_mse": 0.5621993605506496,
+    "mse_raw": 0.005341529497339704,
+    "mse_shrunk": 0.00233852502957289,
     "coverage_winner": {
       "raw": 0.837,
       "shrunk": 0.935
@@ -165,7 +165,7 @@
     "median_rank_of_winner_in_second_half": 6.0,
     "mean_top_five_shared": 1.971,
     "shrinkage_changes_winner": 0.22,
-    "second_half_gain_from_shrunk_pick": 0.006008198867406374,
+    "second_half_gain_from_shrunk_pick": 0.006008198867406392,
     "different_winners": 20,
     "most_common_winners": {
       "Rigidity Rewarded a": 0.424,
@@ -178,10 +178,10 @@
     "model_prediction_for_half_samples": {
       "mean_overstatement": 0.13316671282300643,
       "simulation_error": 0.0001727778848515838,
-      "mean_winning_estimate": 0.3277734170388379,
-      "mean_true_effect_of_winner": 0.19460670421583143,
+      "mean_winning_estimate": 0.32777341703883817,
+      "mean_true_effect_of_winner": 0.1946067042158317,
       "chance_winner_is_truly_best": 0.17712,
-      "mean_true_effect_of_best_arm": 0.24363841504962291
+      "mean_true_effect_of_best_arm": 0.2436384150496235
     }
   }
 }

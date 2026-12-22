@@ -1,0 +1,154 @@
+{
+  "options": [
+    "Placebo Control",
+    "Higher Incentives a",
+    "Rigidity Rewarded a",
+    "Asked Questions about Workouts",
+    "Loss-Framed Micro-Incentives"
+  ],
+  "best_single_arm": "Higher Incentives a",
+  "training_posterior_means": {
+    "Higher Incentives a": 0.19748927802982644,
+    "Rigidity Rewarded a": 0.19465272617182675,
+    "Asked Questions about Workouts": 0.1846775904785485,
+    "Loss-Framed Micro-Incentives": 0.17777930586016544
+  },
+  "main_comparison_personalised_minus_best_single": {
+    "estimate": -0.0574459724947578,
+    "ci_95": [
+      -0.2223038287256719,
+      0.10858483901696284
+    ],
+    "gain_claimed": false,
+    "ipw_estimate": -0.019725968575846187,
+    "ipw_ci_95": [
+      -0.2970484300835682,
+      0.2648838898185744
+    ]
+  },
+  "personalised_minus_one_arm_same_budget": {
+    "0.50": {
+      "estimate": 0.0839763820520254,
+      "ci_95": [
+        -0.0035049643117826433,
+        0.17130387954824325
+      ]
+    },
+    "1.08": {
+      "estimate": -0.06042776661473104,
+      "ci_95": [
+        -0.17403310748967502,
+        0.05523321427175911
+      ]
+    },
+    "2.00": {
+      "estimate": 0.012401753646104074,
+      "ci_95": [
+        -0.12491660508396726,
+        0.14773057218112604
+      ]
+    },
+    "5.00": {
+      "estimate": 0.019736826776799,
+      "ci_95": [
+        -0.12539601353414406,
+        0.16781468264575353
+      ]
+    }
+  },
+  "control_mean_visits_evaluation": 1.4789238741013686,
+  "budget_rules": {
+    "high": {
+      "0.50": {
+        "price": 0.31314530871250257,
+        "predicted_spend_training": 0.4999821462422143,
+        "one_arm_option": 3,
+        "one_arm_share": 0.33938242861205603,
+        "one_arm": "Asked Questions about Workouts"
+      },
+      "1.08": {
+        "price": 0.18695034234688515,
+        "predicted_spend_training": 1.0799465074537067,
+        "one_arm_option": 3,
+        "one_arm_share": 0.733066045802041,
+        "one_arm": "Asked Questions about Workouts"
+      },
+      "2.00": {
+        "price": 0.051538508537931085,
+        "predicted_spend_training": 1.9998808943510527,
+        "one_arm_option": 3,
+        "one_arm_share": 1.0,
+        "one_arm": "Asked Questions about Workouts"
+      },
+      "5.00": {
+        "price": 0.011596294688303165,
+        "predicted_spend_training": 4.999493767622584,
+        "one_arm_option": 3,
+        "one_arm_share": 1.0,
+        "one_arm": "Asked Questions about Workouts"
+      }
+    },
+    "low": {
+      "0.50": {
+        "price": 0.31444894072907453,
+        "predicted_spend_training": 0.4992206413254649,
+        "one_arm_option": 3,
+        "one_arm_share": 0.33938242861205603,
+        "one_arm": "Asked Questions about Workouts"
+      },
+      "1.08": {
+        "price": 0.1930118809328704,
+        "predicted_spend_training": 1.079997848747638,
+        "one_arm_option": 3,
+        "one_arm_share": 0.733066045802041,
+        "one_arm": "Asked Questions about Workouts"
+      },
+      "2.00": {
+        "price": 0.07151435312060289,
+        "predicted_spend_training": 1.9999432117661955,
+        "one_arm_option": 3,
+        "one_arm_share": 1.0,
+        "one_arm": "Asked Questions about Workouts"
+      },
+      "5.00": {
+        "price": 0.002638544759148843,
+        "predicted_spend_training": 4.999551370081799,
+        "one_arm_option": 3,
+        "one_arm_share": 1.0,
+        "one_arm": "Asked Questions about Workouts"
+      }
+    },
+    "table_s6": {
+      "0.50": {
+        "price": 0.31314530871250257,
+        "predicted_spend_training": 0.4999821462422143,
+        "one_arm_option": 3,
+        "one_arm_share": 0.33938242861205603,
+        "one_arm": "Asked Questions about Workouts"
+      },
+      "1.08": {
+        "price": 0.19047515236587617,
+        "predicted_spend_training": 1.0798488670729913,
+        "one_arm_option": 3,
+        "one_arm_share": 0.733066045802041,
+        "one_arm": "Asked Questions about Workouts"
+      },
+      "2.00": {
+        "price": 0.06667371979518075,
+        "predicted_spend_training": 1.9997587333915798,
+        "one_arm_option": 3,
+        "one_arm_share": 1.0,
+        "one_arm": "Asked Questions about Workouts"
+      },
+      "5.00": {
+        "price": 0.00533769622223653,
+        "predicted_spend_training": 4.999695078433217,
+        "one_arm_option": 1,
+        "one_arm_share": 0.9523809523809523,
+        "one_arm": "Higher Incentives a"
+      }
+    }
+  },
+  "evaluation_n": 30630,
+  "bootstrap_draws": 2000
+}

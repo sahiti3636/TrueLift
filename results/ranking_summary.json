@@ -1,7 +1,7 @@
 {
-  "correlation_paper_vs_implied_weight_approximation": 0.9868398211393798,
-  "correlation_paper_vs_ours_length_weights": 0.7910541868039904,
-  "correlation_paper_vs_ours_main": 0.510048682847502,
+  "correlation_paper_vs_implied_weight_approximation": 0.98683982113938,
+  "correlation_paper_vs_ours_length_weights": 0.7910541868039914,
+  "correlation_paper_vs_ours_main": 0.510048682847504,
   "weight_by_history": {
     "none": {
       "share_of_people": 0.08159169888894327,
@@ -26,7 +26,7 @@
       "Rigidity Rewarded a",
       "Bonus for Returning after Missed Workouts b"
     ],
-    "difference": 0.15246131304141572,
+    "difference": 0.15246131304141602,
     "se": 0.07002160206823559
   },
   "our_top_minus_our_second": {
@@ -34,7 +34,7 @@
       "Rigidity Rewarded a",
       "Higher Incentives a"
     ],
-    "difference": 0.018809187689547424,
+    "difference": 0.01880918768954748,
     "se": 0.07032165943746747
   },
   "paper_top_five_our_ranks": {

@@ -1,9 +1,9 @@
 {
   "tables": {
     "ED6_visits_weeks_1_4": {
-      "largest_gap_estimate": 0.0013618484210971976,
-      "largest_gap_se": 0.0004946622583094501,
-      "correlation": 0.9999934202865759,
+      "largest_gap_estimate": 0.001361848421096462,
+      "largest_gap_se": 0.0004946622583094779,
+      "correlation": 0.9999934202865755,
       "significant_and_positive": 24,
       "significance_disagreements": 0,
       "rows": 2397729,
@@ -11,9 +11,9 @@
       "r_squared_adjusted": 0.5736619854302132
     },
     "ED7_any_visit_weeks_1_4": {
-      "largest_gap_estimate": 0.0004932044884405976,
-      "largest_gap_se": 0.0004931352656716501,
-      "correlation": 0.9999555501609234,
+      "largest_gap_estimate": 0.0004932044884397233,
+      "largest_gap_se": 0.000493135265671605,
+      "correlation": 0.9999555501609231,
       "significant_and_positive": 18,
       "significance_disagreements": 0,
       "rows": 2397729,
@@ -21,8 +21,8 @@
       "r_squared_adjusted": 0.4445598574871429
     },
     "ED9_visits_weeks_5_8": {
-      "largest_gap_estimate": 0.0008998044236530195,
-      "largest_gap_se": 0.0005098849658349419,
+      "largest_gap_estimate": 0.0008998044236514374,
+      "largest_gap_se": 0.0005098849658351501,
       "correlation": 0.9999947604565474,
       "significant_and_positive": 4,
       "significance_disagreements": 0,
@@ -31,9 +31,9 @@
       "r_squared_adjusted": 0.5527395060420202
     },
     "S7_intended_arm": {
-      "largest_gap_estimate": 0.000476970297163426,
-      "largest_gap_se": 0.01036890047246082,
-      "correlation": 0.9999962738701914,
+      "largest_gap_estimate": 0.00047697029716181616,
+      "largest_gap_se": 0.010368900472460668,
+      "correlation": 0.9999962738701911,
       "significant_and_positive": 21,
       "significance_disagreements": 0,
       "rows": 2397729,
@@ -41,7 +41,7 @@
       "r_squared_adjusted": 0.57343166814947
     },
     "S13_including_excluded": {
-      "largest_gap_estimate": 0.1779428535511677,
+      "largest_gap_estimate": 0.17794285355116674,
       "largest_gap_se": 0.04017886317495166,
       "correlation": 0.961137016497833,
       "significant_and_positive": 24,
@@ -54,24 +54,24 @@
   "control_mean_visits": 1.478114983974359,
   "share_significant": 0.4528301886792453,
   "significant_effect_range": [
-    0.13671034126982953,
-    0.40275957024663567
+    0.1367103412698303,
+    0.4027595702466367
   ],
   "significant_effect_range_relative": [
-    0.0924896525317959,
-    0.27248189390766797
+    0.09248965253179643,
+    0.2724818939076687
   ],
-  "smallest_p": 2.40659932052998e-07,
+  "smallest_p": 2.4065993205298917e-07,
   "top_arm": "Bonus for Returning after Missed Workouts b",
   "f_test_effects_equal_weeks_1_4": {
-    "F": 1.436456414112454,
+    "F": 1.436456414112453,
     "df": 52,
-    "p": 0.021307017144401197
+    "p": 0.021307017144400846
   },
   "f_test_no_effects_weeks_5_8": {
-    "F": 1.4168194302776371,
+    "F": 1.416819430277639,
     "df": 53,
-    "p": 0.024664283403219498
+    "p": 0.02466428340321918
   },
   "pre_period_visits": {
     "mean": 1.2709159284094431,

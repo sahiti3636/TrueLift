@@ -114,23 +114,29 @@ def one_repeat(index: int, stream: np.random.SeedSequence, data: dict, cfg: dict
     return tests.assign(repeat=index)
 
 
-def main() -> None:
-    cfg = load_config()
-    h, results, control = cfg["hte"], cfg["paths"]["results"], cfg["control_arm"]
+def load_data(cfg: dict, weeks: tuple[int, int] | None = None) -> tuple[pd.DataFrame, dict, np.ndarray]:
+    """People, model inputs and the locked training mask. weeks: outcome window (default weeks 1-4)."""
     people = pd.read_parquet(cfg["paths"]["participants"])
     panel = pd.read_parquet(cfg["paths"]["panel"])
     split = pd.read_parquet(cfg["paths"]["split"]).set_index("participant_id")["split"]
-
     covariates = pre_period_covariates(people, panel, tuple(cfg["covariates"]["recent_weeks"]))
     features = covariates.assign(cohort_number=people["cohort_number"].to_numpy())[FEATURES]
     arm, cohort = people["arm"].to_numpy(), people["cohort_number"].to_numpy()
     data = {
-        "y": mean_visits(people, panel, tuple(cfg["weeks"]["intervention"])).to_numpy(),
+        "y": mean_visits(people, panel, weeks or tuple(cfg["weeks"]["intervention"])).to_numpy(),
         "x": features.to_numpy(float), "covariates": covariates.to_numpy(float),
         "arm": arm, "cohort": cohort, "cell": pd.MultiIndex.from_arrays([arm, cohort]).factorize()[0],
         "shares": realised_shares(cohort, arm),
     }
     train = split.reindex(people["participant_id"]).eq("train").to_numpy()
+    return people, data, train
+
+
+def main() -> None:
+    cfg = load_config()
+    h, results, control = cfg["hte"], cfg["paths"]["results"], cfg["control_arm"]
+    people, data, train = load_data(cfg)
+    arm, cohort = data["arm"], data["cohort"]
 
     # Arms are chosen with the training half only.
     chosen = choose_arms(data["y"][train], arm[train], cohort[train], data["covariates"][train], control,
